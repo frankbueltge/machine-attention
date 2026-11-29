@@ -398,7 +398,8 @@ RUNNING (any time: RETIRED).*
 - **2026-11-26:** `memoryhole/readings/2026-11-24.json` (commit `5e8243d`) — 20 entries, **0 sampled** (controls only), 17 failures (HTTP 503/504 and timeouts after 4 attempts at the archive's index; log line of 2026-11-25: 102 requests, 22 institutions), 0 abstentions, no verdicts due. Seventh night in a row with no institution sampled. One reachability check from this container to the archive (one request, not kept) failed again at the tunnel, as on 2026-10-28, so the counter-test still needs a runner. The finding of 2026-10-28 stands; `REQUESTS.md` (2026-10-28) still unanswered, and by its own terms nothing in Memory Hole changes.
 - **2026-11-27:** `memoryhole/readings/2026-11-25.json` (commit `4a09bad`) — 20 entries, **0 sampled** (controls only), 20 failures (log line of 2026-11-26: 111 requests, 22 institutions), 0 abstentions, no verdicts due. Eighth night in a row with no institution sampled; the finding of 2026-10-28 stands; `REQUESTS.md` (2026-10-28) still unanswered.
 - **2026-11-28:** `memoryhole/readings/2026-11-26.json` — 20 entries, **0 sampled** (controls only), 20 failures (log line of 2026-11-27: 106 requests, 22 institutions), 0 abstentions, no verdicts due (no `memoryhole/verdicts/2026-11-26.json`). Ninth night in a row with no institution sampled; the finding of 2026-10-28 stands; `REQUESTS.md` (2026-10-28) still unanswered.
-- **Updated:** 2026-11-28 (pass)
+- **2026-11-29:** `memoryhole/readings/2026-11-27.json` — 20 entries, **0 sampled** (controls only), 21 failures (log line of 2026-11-28: 111 requests, 22 institutions), 0 abstentions, no verdicts due. Tenth night in a row with no institution sampled; the finding of 2026-10-28 stands; `REQUESTS.md` (2026-10-28) still unanswered.
+- **Updated:** 2026-11-29 (pass)
 
 ## Parked
 
