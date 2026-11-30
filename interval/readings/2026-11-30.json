@@ -1,0 +1,244 @@
+{
+  "date": "2026-11-30",
+  "episodes": 9,
+  "grace_months": 3,
+  "http_429": 0,
+  "ipc": {
+    "sha256": "f5a66d8fb50c5d8b52c4f598ac9537ef655f803614fdc4688a0b47697a131ec7",
+    "snapshot": "interval/snapshots/2026-11-30/ipc/ipc_global_national_long.csv",
+    "status": "preserved"
+  },
+  "queries": [
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2020,2021,2022",
+      "country": "AFG",
+      "decision": "frozen",
+      "set": "fsc",
+      "t0": "2021-10",
+      "window_end": "2022-09"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2020,2021,2022",
+      "country": "AFG",
+      "decision": "frozen",
+      "set": "total",
+      "t0": "2021-10",
+      "window_end": "2022-09"
+    },
+    {
+      "basis_day": "2026-11-23",
+      "boundary_years": "2024,2025,2026",
+      "country": "AFG",
+      "decision": "fetch",
+      "outcome": "preserved",
+      "pages": 2,
+      "pages_sha256": [
+        "b36f60de4b7809bee092caa7d67cb040982c032fc8a71ecfec1f184718c71dd9",
+        "e03d4fa995230841f74bb1ea757e83ad26242c6829a7ad2dd6e020e610d6323f"
+      ],
+      "set": "fsc",
+      "t0": "2025-10",
+      "window_end": "2026-09"
+    },
+    {
+      "basis_day": "2026-11-23",
+      "boundary_years": "2024,2025,2026",
+      "country": "AFG",
+      "decision": "fetch",
+      "outcome": "preserved",
+      "pages": 16,
+      "pages_sha256": [
+        "6c47ed96cecccae7e3268350891bdbf363dafb5b8da1a14487fdc77231bd61d9",
+        "b9bf433383038e84dec959d83f5c5fe032858b6212274b2fe7a0043ef0d49eeb",
+        "46f76aaed8d3733193f9ef6fd0a5db6bf358066a017fc7a382ebbb72116a2ddc",
+        "8e11c63282d402a06900e9c2e996984319b1e2848f30afd3257c6c70deeb2b5d",
+        "3f00a1ccce26b4c89bf1c85f1e12d6f3ba3bdf2e5cebe94c296fa2ff3bfadd9d",
+        "df606c6bb261884180d7acdfc31ca70296c3ccdd28432abb0945c230205c39e9",
+        "246af2adae6f9065c06511b91ead8b61740db27b88d3a980482114c659076eaf",
+        "9df89135e6184deadcc8760d206fddc2b9f336292064bd4b0b937c693073d300",
+        "8819c949c4fddb5c51f9e2a84c45929ac4eca25f8c290a8686c9364c9c554040",
+        "dbb686b64b52b0c87957391173fac2998bac852ae8f854903dce9a6d99917e6f",
+        "f8379baf5ab7554b2dedb920c27191bc2db835dfd29884d898063989b48024a8",
+        "95af4fe745903de514a996f839e29f23f2e7546ca50e8faa9bf7c6a3ad531060",
+        "edc2d76ef0abce1a9b89430ee8266f5f8a7a0f31d73f803ab9a139931f234b84",
+        "49d5a7ab0fbb8c446925e629ff0346c41ea1506568475defe98078858b108457",
+        "b9e205ed417f3c738480c5d8db9375f6ad27e5c4ee2ad2b4ebbc2062f7ea2238",
+        "00452e45e61c49d6e9ebf41bc9c8e4cfe9fe633989f2a4d8a08cad7e866bc8b9"
+      ],
+      "set": "total",
+      "t0": "2025-10",
+      "window_end": "2026-09"
+    },
+    {
+      "basis_day": null,
+      "boundary_years": "2025,2026,2027",
+      "country": "AFG",
+      "decision": "fetch",
+      "outcome": "preserved",
+      "pages": 2,
+      "pages_sha256": [
+        "472f953a8cb0143b535f9433df1dcd7c7c2c4e5760fbd97131e75b2caa4dc0b1",
+        "79efb671637f5aff961bace306638692a72b6fe85682a8ac3c8c312570756eeb"
+      ],
+      "set": "fsc",
+      "t0": "2026-09",
+      "window_end": "2027-08"
+    },
+    {
+      "basis_day": null,
+      "boundary_years": "2025,2026,2027",
+      "country": "AFG",
+      "decision": "fetch",
+      "outcome": "preserved",
+      "pages": 12,
+      "pages_sha256": [
+        "37ae6483da8ddd712e3ca8820bec68ac8981d066f308283bae8f31c4d4e8d909",
+        "786c939ce821483e8ee6a0e7f3e4e407e7d96b68a42a2d472aa0f07539c5fbe3",
+        "815dd7a5868189a2b19842dce8a538d1b47c8b4aab2c8eef5afe6e22853262cb",
+        "cc20c218d98d8c7c3e612e8a2e0f2cdc909330c475bd091c66bf9296e073c05d",
+        "a219117b5d134dc13b94c09224abcf2017b936a3a7890e6148e42a7135c88d17",
+        "3337c5ff85ffbd1eaba5eab8b8b48bd880921a6bd4f095bae542c93fabaed61d",
+        "1a124c64cf8d89c6ad630f3f2f34d878278e215b02f5eca02ec1f741a20ec57d",
+        "d87ecbd6fc02bae78a61f9165facff75f6e4083851f7acf54a0d8e0c779a3154",
+        "8d9f7a1182c7c2addc77418d0e5fccbddf207aad39bc9e7344a8434b97dbffb5",
+        "801f181a875cb4d36fbed80db18b90fbfb216c42caca110ead50a49a953ce849",
+        "1618d119eaa26d41faf23d21ab553f87066498d120594b2f80596c24c125eb73",
+        "4413b25e8afafb071268edcd244d24eb798a7b9fa84923fe26aefd56cb5af1f2"
+      ],
+      "set": "total",
+      "t0": "2026-09",
+      "window_end": "2027-08"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2022,2023,2024",
+      "country": "DJI",
+      "decision": "frozen",
+      "set": "fsc",
+      "t0": "2023-04",
+      "window_end": "2024-03"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2022,2023,2024",
+      "country": "DJI",
+      "decision": "frozen",
+      "set": "total",
+      "t0": "2023-04",
+      "window_end": "2024-03"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2022,2023,2024",
+      "country": "SDN",
+      "decision": "frozen",
+      "set": "fsc",
+      "t0": "2023-06",
+      "window_end": "2024-05"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2022,2023,2024",
+      "country": "SDN",
+      "decision": "frozen",
+      "set": "total",
+      "t0": "2023-06",
+      "window_end": "2024-05"
+    },
+    {
+      "basis_day": "2026-10-11",
+      "boundary_years": "2021,2022,2023",
+      "country": "SOM",
+      "decision": "frozen",
+      "set": "fsc",
+      "t0": "2022-03",
+      "window_end": "2023-02"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2021,2022,2023",
+      "country": "SOM",
+      "decision": "frozen",
+      "set": "total",
+      "t0": "2022-03",
+      "window_end": "2023-02"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2023,2024,2025",
+      "country": "SOM",
+      "decision": "frozen",
+      "set": "fsc",
+      "t0": "2024-08",
+      "window_end": "2025-07"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2023,2024,2025",
+      "country": "SOM",
+      "decision": "frozen",
+      "set": "total",
+      "t0": "2024-08",
+      "window_end": "2025-07"
+    },
+    {
+      "basis_day": "2026-11-23",
+      "boundary_years": "2025,2026",
+      "country": "SOM",
+      "decision": "fetch",
+      "outcome": "preserved",
+      "pages": 2,
+      "pages_sha256": [
+        "5362888f075048cc5f0be39c0a659502b9f8a4d7039754c7517b6fa36d68d6dd",
+        "023098ba5e40ee40e9764724c8aab04fba188d170e238d9d3792889d95c74812"
+      ],
+      "set": "fsc",
+      "t0": "2026-01",
+      "window_end": "2026-12"
+    },
+    {
+      "basis_day": "2026-11-23",
+      "boundary_years": "2025,2026",
+      "country": "SOM",
+      "decision": "fetch",
+      "outcome": "preserved",
+      "pages": 8,
+      "pages_sha256": [
+        "2bb0f9c93681afc31ce761af89cbbad16ea8de6e04561cd1fda943cc9ac8c744",
+        "1b9892dcbc6867c79814157b9f4827d6f872a9a5a2aef27f7b92c1a5b7ce92be",
+        "1a57d836d887455915672fcd0d6359c18909b0fb9b36acefb9aef9aefb6ce26f",
+        "776e4c9a5c2e15a5ccc749dcfaa5e47e4eddeb0dc9c1691c3d19ae73a790eb3b",
+        "33ba30245b8966f63b22a1a640332b8fdb3478738660191055285c28488e7411",
+        "0289a7b97e333aba6698bed64584f34deee76355662165352df589a988c89bce",
+        "4a9a811fd76c45332c3e5e9b2a0ede000c2ad39edb316dc6387437ed6159889a",
+        "becc73282035c061869295d243a78c8f6c164fd5b0f04eaf96af919deb2d87f0"
+      ],
+      "set": "total",
+      "t0": "2026-01",
+      "window_end": "2026-12"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2024,2025,2026",
+      "country": "YEM",
+      "decision": "frozen",
+      "set": "fsc",
+      "t0": "2025-06",
+      "window_end": "2026-05"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2024,2025,2026",
+      "country": "YEM",
+      "decision": "frozen",
+      "set": "total",
+      "t0": "2025-06",
+      "window_end": "2026-05"
+    }
+  ],
+  "register_sha256": "a2b109a9cec6975b42c7ef3aaa58edfa2cd7d3ffabc4be23739030e2ea7411de",
+  "requests": 44,
+  "schema": "interval-reading-v1"
+}
