@@ -45,7 +45,8 @@ RUNNING (any time: RETIRED).*
 - **2026-11-26:** nothing due (Thursday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to re-reading Compute Ground's blocker.
 - **2026-11-27:** nothing due (Friday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to re-reading The Afterlife's blocker.
 - **2026-11-28:** nothing due (Saturday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight no step had a gate-free action: held, no fetch.
-- **Updated:** 2026-11-28 (pass)
+- **2026-11-30:** nothing due (Monday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to a new exposé (The Catalogue's Memory).
+- **Updated:** 2026-11-30 (pass)
 
 ## Next
 
@@ -347,6 +348,23 @@ RUNNING (any time: RETIRED).*
 - **2026-11-26:** held; `REQUESTS.md` (2026-11-25) unanswered. No fetch, no code (audit part 2 §4: nothing until the answer). The district diffs of the two probes leave the publisher's ≈ 48 h window today; what is lost by waiting is the past, not the method.
 - **2026-11-28:** held; `REQUESTS.md` (2026-11-25) unanswered. No fetch, no code.
 - **Updated:** 2026-11-28 (pass)
+
+### The Catalogue's Memory — how long an open-data catalogue entry stays as announced
+
+- **Stage:** EXPOSÉ 2026-11-30 (`docs/2026-11-30-kandidat-the-catalogue-memory.md`), the exposé of ISO week 49.
+  Question: how long a dataset entry in a public open-data catalogue stays as announced — disappearance, silent
+  rewriting of licence or resource addresses, a modified-timestamp that moves with no change — and whether the
+  catalogue itself keeps the history. Neighbours (named from memory, **not fetched**, the AUDIT proves or strikes
+  them): the catalogue software's own activity history if a portal exposes it, rescue and archive projects for the US
+  federal catalogue (snapshots, not the entry's history), the Wayback Machine, one-off link-rot studies. Robots
+  pre-screen: `catalog.data.gov` crawl-delay 10 s only; `www.data.gov.uk` does not bar `/api/`; `www.data.gouv.fr` bars
+  search and CSV exports, not the API; `data.europa.eu` standard file; **`www.govdata.de` `Disallow: /` — out, the
+  maintainer's question**. Status calls: US path 404, UK 301, FR no answer (11 requests, nothing kept).
+- **Gate:** AUDIT needs none; V0 needs the maintainer's GO.
+- **Next step:** AUDIT on a night when no earlier candidate has a step due: current API path per cleared catalogue,
+  size of the id list, activity list and deleted entries readable or not, metadata licence, neighbours with links.
+  If the portals expose the history themselves, No-Go is a result.
+- **Updated:** 2026-11-30 (pass)
 
 ## Running instruments — findings
 
