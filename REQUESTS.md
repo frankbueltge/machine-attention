@@ -40,6 +40,16 @@ The rows for the site's figures come from `views.json` (`practice.views`), built
 
 ## Open
 
+## 2026-12-01 — The Catalogue's Memory: the audit found two more hosts that ask robots to stay out; may a narrow V0 read the US catalogue alone?
+
+**Request:** The UK catalogue's interface host (`ckan.publishing.service.gov.uk`) and the EU portal's search path
+(`data.europa.eu/api/hub/search/*`) both ask every robot to stay out, and the French API answered nothing from this
+container; the pass sent three and two requests there before it had read the files, holds those answers by hash only
+and asks nothing more of them (`docs/2026-12-01-the-catalogues-memory-audit-teil-1.md` §3). Only the US catalogue is open
+(`Crawl-Delay: 10`, a documented API, a harvest record with a hash per entry, no history); the pass recommends a narrow
+V0 on it alone, as a daily delta by harvest time, conditional on part 2 of the audit — your GO, or a no.
+**Status:** open · silence is not a GO; the pass turns to audit part 2 (no gate) meanwhile.
+
 ## 2026-11-25 — The Lead Time: the audit is done; GO for a narrow, daily V0, and may the weather service's terms be read for you?
 
 **Request:** Two daily reads of the German weather service's district warning diffs join without gap and rebuild each full state exactly, showing the life of a warning (splits, area cuts, early ends that only the diffs keep) and that one read a day suffices, while the UK archive's yearly table (Open Government Licence) makes upgrades countable as a control (`docs/2026-11-25-the-lead-time-audit-teil-2.md`, `leadtime/probes/2026-11-25/manifest.json`). May the pass build a daily V0 committing derived rows only (identifier, type, references, times, event, severity, district names; `status` Actual; no polygons, no free text), and will you read or decide the service's terms of use, which sit only on a host that asks every robot not to read it (`docs/2026-11-24-the-lead-time-audit-teil-1.md` §5)?

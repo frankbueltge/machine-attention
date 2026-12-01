@@ -123,12 +123,14 @@ def test_an_unknown_edition_is_refused():
 
 
 def test_the_preserved_grfc_file_gives_seven_of_eight():
-    """Regression on the committed probe (audit 2026-10-22). Not an entry:
-    interval/drivers.json is untouched until the maintainer's window question
-    is settled (REQUESTS.md, 2026-10-22)."""
+    """Regression on the committed probe (audit 2026-10-22): the eight episodes
+    the register held then keep their value. An episode opened later (AFG 2026-09,
+    first in the reading of 2026-11-30) lies after the file's last reference year
+    2025, so the rule must leave it `unassigned`; the test no longer pins the
+    register to eight episodes, which the readings keep extending."""
     got = {(e["country"], e["t0"]): (e["driver"], e["grfc_edition"])
            for e in drivers.derive(REPO, GRFC)}
-    assert got == {
+    audited = {
         ("AFG", "2021-10"): ("conflict", "2022"),
         ("AFG", "2025-10"): ("economic", "2025 MYU"),
         ("DJI", "2023-04"): ("economic", "2024"),
@@ -138,6 +140,10 @@ def test_the_preserved_grfc_file_gives_seven_of_eight():
         ("SOM", "2026-01"): ("unassigned", None),
         ("YEM", "2025-06"): ("economic", "2025 MYU"),
     }
+    assert {k: v for k, v in got.items() if k in audited} == audited
+    for key, value in got.items():
+        if key not in audited:
+            assert value == ("unassigned", None), key
 
 
 def test_verify_rederives_the_rule_independently():
