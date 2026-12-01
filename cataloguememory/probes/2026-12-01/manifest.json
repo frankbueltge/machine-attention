@@ -1,0 +1,829 @@
+{
+ "date": "2026-12-01",
+ "document": "docs/2026-12-01-the-catalogues-memory-audit-teil-1.md",
+ "entries": [
+  {
+   "bytes": 0,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/html; charset=utf-8",
+   "file": null,
+   "full_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "http_status": 301,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "uk-search-rows0.json",
+   "note": "301 to ckan.publishing.service.gov.uk, empty body, redirect not followed in this request",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "0",
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 07:38:48 GMT",
+    "Location": "https://ckan.publishing.service.gov.uk/api/action/package_search?rows=0"
+   },
+   "retrieved_at": "2026-12-01T07:38:48+00:00",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "source": "uk/redirect",
+   "truncated": false,
+   "url": "https://www.data.gov.uk/api/action/package_search?rows=0"
+  },
+  {
+   "bytes": 0,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/html; charset=utf-8",
+   "file": null,
+   "full_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "http_status": 301,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "uk-status.json",
+   "note": "301 to ckan.publishing.service.gov.uk, empty body, redirect not followed in this request",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "0",
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 07:39:00 GMT",
+    "Location": "https://ckan.publishing.service.gov.uk/api/action/status_show"
+   },
+   "retrieved_at": "2026-12-01T07:38:59+00:00",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "source": "uk/redirect",
+   "truncated": false,
+   "url": "https://www.data.gov.uk/api/action/status_show"
+  },
+  {
+   "bytes": 0,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/html; charset=utf-8",
+   "file": null,
+   "full_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "http_status": 301,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "uk-activity-recent.json",
+   "note": "301 to ckan.publishing.service.gov.uk, empty body, redirect not followed in this request",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "0",
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 07:39:11 GMT",
+    "Location": "https://ckan.publishing.service.gov.uk/api/action/recently_changed_packages_activity_list?limit=2"
+   },
+   "retrieved_at": "2026-12-01T07:39:11+00:00",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "source": "uk/redirect",
+   "truncated": false,
+   "url": "https://www.data.gov.uk/api/action/recently_changed_packages_activity_list?limit=2"
+  },
+  {
+   "bytes": 63,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": null,
+   "file": null,
+   "full_sha256": "a1bdde568f3d8edbfaaf0f30f4aeaa3885319db51b96f8646f5b84194b101d89",
+   "http_status": 0,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "fr-api1-datasets.json",
+   "note": "no answer: connection reset by peer (error text only); path of the API; repeated across batches, see the document §6",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {},
+   "retrieved_at": "2026-12-01T07:39:22+00:00",
+   "sha256": "a1bdde568f3d8edbfaaf0f30f4aeaa3885319db51b96f8646f5b84194b101d89",
+   "source": "fr/datagouv",
+   "truncated": false,
+   "url": "https://www.data.gouv.fr/api/1/datasets/?page_size=1"
+  },
+  {
+   "bytes": 63,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": null,
+   "file": null,
+   "full_sha256": "a1bdde568f3d8edbfaaf0f30f4aeaa3885319db51b96f8646f5b84194b101d89",
+   "http_status": 0,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "fr-api2-datasets.json",
+   "note": "no answer: connection reset by peer (error text only); path of the API; repeated across batches, see the document §6",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {},
+   "retrieved_at": "2026-12-01T07:39:37+00:00",
+   "sha256": "a1bdde568f3d8edbfaaf0f30f4aeaa3885319db51b96f8646f5b84194b101d89",
+   "source": "fr/datagouv",
+   "truncated": false,
+   "url": "https://www.data.gouv.fr/api/2/datasets/?page_size=1"
+  },
+  {
+   "bytes": 230476,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/html; charset=utf-8",
+   "file": null,
+   "full_sha256": "2a5bea081d47831ad377a1b928bcdf69f467c169c30e02ae22b3c20659e9cf20",
+   "http_status": 200,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "us-root.html",
+   "note": "application shell, 230 476 B, no bytes kept",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "230476",
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 07:32:30 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:39:50+00:00",
+   "sha256": "2a5bea081d47831ad377a1b928bcdf69f467c169c30e02ae22b3c20659e9cf20",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/"
+  },
+  {
+   "bytes": 19728,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "file": "cataloguememory/probes/2026-12-01/us/openapi.json",
+   "full_sha256": "a1d72fe2df2567ca5d25eafd6d8c2d04dbf71aa5f61be3f4927bbf72911ce4b0",
+   "http_status": 200,
+   "kept_bytes": 19728,
+   "method": "GET",
+   "name": "us-openapi.json",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "19728",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:40:02 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:40:02+00:00",
+   "sha256": "a1d72fe2df2567ca5d25eafd6d8c2d04dbf71aa5f61be3f4927bbf72911ce4b0",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/openapi.json"
+  },
+  {
+   "bytes": 109124,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/html; charset=utf-8",
+   "file": null,
+   "full_sha256": "ffd27fcdb72e4e9d3bf451876cad6c9f9bc712f448cb58b0b33042d359a2c7a5",
+   "http_status": 404,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "us-api-root.json",
+   "note": "404 error page, 109 124 B, no bytes kept",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "109124",
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 07:40:13 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:40:13+00:00",
+   "sha256": "ffd27fcdb72e4e9d3bf451876cad6c9f9bc712f448cb58b0b33042d359a2c7a5",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/api"
+  },
+  {
+   "bytes": 28,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/plain; charset=utf-8",
+   "file": "cataloguememory/probes/2026-12-01/uk/robots.txt",
+   "full_sha256": "ec684257d7ac2cf78a61b09909c11f3ab2c0c5a8a54c10d3fba4664798285fa3",
+   "http_status": 200,
+   "kept_bytes": 28,
+   "method": "GET",
+   "name": "uk-robots.txt",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "28",
+    "Content-Type": "text/plain; charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 07:40:31 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:40:30+00:00",
+   "sha256": "ec684257d7ac2cf78a61b09909c11f3ab2c0c5a8a54c10d3fba4664798285fa3",
+   "source": "uk/ckan",
+   "truncated": false,
+   "url": "https://ckan.publishing.service.gov.uk/robots.txt"
+  },
+  {
+   "bytes": 234,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json;charset=utf-8",
+   "file": null,
+   "full_sha256": "952382f4689b8f9313dc7df28a601cd9913946562d3994b82eed48c21ce60f70",
+   "http_status": 200,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "uk-search-rows0.json",
+   "note": "sent before robots.txt was weighed; the host's robots.txt is Disallow: / for every agent; answer held by hash only, nothing more asked of this host",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "234",
+    "Content-Type": "application/json;charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 07:40:36 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:40:36+00:00",
+   "sha256": "952382f4689b8f9313dc7df28a601cd9913946562d3994b82eed48c21ce60f70",
+   "source": "uk/ckan",
+   "truncated": false,
+   "url": "https://ckan.publishing.service.gov.uk/api/action/package_search?rows=0"
+  },
+  {
+   "bytes": 146,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/html",
+   "file": null,
+   "full_sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+   "http_status": 403,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "uk-status.json",
+   "note": "403 error page, 146 B, no bytes kept; sent before robots.txt was weighed",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "146",
+    "Content-Type": "text/html",
+    "Date": "Tue, 01 Dec 2026 07:40:42 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:40:41+00:00",
+   "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+   "source": "uk/ckan",
+   "truncated": false,
+   "url": "https://ckan.publishing.service.gov.uk/api/action/status_show"
+  },
+  {
+   "bytes": 146,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/html",
+   "file": null,
+   "full_sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+   "http_status": 403,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "uk-activity-recent.json",
+   "note": "403 error page, 146 B, no bytes kept; sent before robots.txt was weighed",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "146",
+    "Content-Type": "text/html",
+    "Date": "Tue, 01 Dec 2026 07:40:47 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:40:47+00:00",
+   "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+   "source": "uk/ckan",
+   "truncated": false,
+   "url": "https://ckan.publishing.service.gov.uk/api/action/recently_changed_packages_activity_list?limit=2"
+  },
+  {
+   "bytes": 63,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": null,
+   "file": null,
+   "full_sha256": "a1bdde568f3d8edbfaaf0f30f4aeaa3885319db51b96f8646f5b84194b101d89",
+   "http_status": 0,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "fr-robots.txt",
+   "note": "no answer: connection reset by peer (error text only)",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {},
+   "retrieved_at": "2026-12-01T07:40:52+00:00",
+   "sha256": "a1bdde568f3d8edbfaaf0f30f4aeaa3885319db51b96f8646f5b84194b101d89",
+   "source": "fr/datagouv",
+   "truncated": false,
+   "url": "https://www.data.gouv.fr/robots.txt"
+  },
+  {
+   "bytes": 2482,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": null,
+   "file": "cataloguememory/probes/2026-12-01/fr/site.json",
+   "full_sha256": "a1ceba22f630f1af7e7a824e49efa965c0744da0042ee84eb8dad043eaa6dea2",
+   "http_status": 200,
+   "kept_bytes": 2482,
+   "method": "GET",
+   "name": "fr-api1-site.json",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "content-length": "2482",
+    "content-type": "application/json",
+    "date": "Tue, 01 Dec 2026 07:41:05 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:41:04+00:00",
+   "sha256": "a1ceba22f630f1af7e7a824e49efa965c0744da0042ee84eb8dad043eaa6dea2",
+   "source": "fr/datagouv",
+   "truncated": false,
+   "url": "https://www.data.gouv.fr/api/1/site/"
+  },
+  {
+   "bytes": 741,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "file": "cataloguememory/probes/2026-12-01/us/stats.json",
+   "full_sha256": "aa02bc0fc2f0bda1120611ac2370b6498379b0b6b3f2775b4a610a42ccde1aa3",
+   "http_status": 200,
+   "kept_bytes": 741,
+   "method": "GET",
+   "name": "us-stats.json",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "741",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 06:44:20 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:41:26+00:00",
+   "sha256": "aa02bc0fc2f0bda1120611ac2370b6498379b0b6b3f2775b4a610a42ccde1aa3",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/api/v1/stats"
+  },
+  {
+   "bytes": 3941,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "derivation": "derived by allowlist; contactPoint, description, keywords, titles and addresses removed unread-for-keeping (I8, E-2); title as SHA-256 only",
+   "file": "cataloguememory/probes/2026-12-01/us/search-1.derived.json",
+   "full_sha256": "8793a60a4c79952bab4ad87268379c5b0343e44baa1135bbffee3dcc0a797ad5",
+   "http_status": 200,
+   "kept_bytes": 1286,
+   "method": "GET",
+   "name": "us-search-1.json",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "3941",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:41:37 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:41:37+00:00",
+   "sha256": "660fa7d537426e50b61a1a48630b148aed9ea778978d4b3d04ccc3dcb4b8000a",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/api/v1/search?q=&per_page=1"
+  },
+  {
+   "bytes": 19,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "file": "cataloguememory/probes/2026-12-01/us/opensearch-health.json",
+   "full_sha256": "ead32416336080cf8de05d68ecefd44538e03d15bbd04a60f0db9dcf94e77995",
+   "http_status": 200,
+   "kept_bytes": 19,
+   "method": "GET",
+   "name": "us-health.json",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "19",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 06:44:19 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:41:48+00:00",
+   "sha256": "ead32416336080cf8de05d68ecefd44538e03d15bbd04a60f0db9dcf94e77995",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/api/v1/opensearch/health"
+  },
+  {
+   "bytes": 63,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": null,
+   "file": null,
+   "full_sha256": "a1bdde568f3d8edbfaaf0f30f4aeaa3885319db51b96f8646f5b84194b101d89",
+   "http_status": 0,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "fr-api2-datasets.json",
+   "note": "no answer: connection reset by peer (error text only); path of the API; repeated across batches, see the document §6",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {},
+   "retrieved_at": "2026-12-01T07:41:59+00:00",
+   "sha256": "a1bdde568f3d8edbfaaf0f30f4aeaa3885319db51b96f8646f5b84194b101d89",
+   "source": "fr/datagouv",
+   "truncated": false,
+   "url": "https://www.data.gouv.fr/api/2/datasets/?page_size=1"
+  },
+  {
+   "bytes": 63,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": null,
+   "file": null,
+   "full_sha256": "a1bdde568f3d8edbfaaf0f30f4aeaa3885319db51b96f8646f5b84194b101d89",
+   "http_status": 0,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "fr-datasets-1.json",
+   "note": "no answer: connection reset by peer (error text only); path of the API; repeated across batches, see the document §6",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {},
+   "retrieved_at": "2026-12-01T07:42:20+00:00",
+   "sha256": "a1bdde568f3d8edbfaaf0f30f4aeaa3885319db51b96f8646f5b84194b101d89",
+   "source": "fr/datagouv",
+   "truncated": false,
+   "url": "https://www.data.gouv.fr/api/1/datasets/?page_size=1"
+  },
+  {
+   "bytes": 3848,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "derivation": "derived by allowlist; contactPoint, description, keywords, titles and addresses removed unread-for-keeping (I8, E-2); title as SHA-256 only",
+   "file": "cataloguememory/probes/2026-12-01/us/dataset.derived.json",
+   "full_sha256": "599f33efd659c56c23568d8755d99d1a3f88d1f03518c46be0e19d7d849084f1",
+   "http_status": 200,
+   "kept_bytes": 1346,
+   "method": "GET",
+   "name": "us-dataset.json",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "3848",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:43:05 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:43:04+00:00",
+   "sha256": "739b0ab16c91b178d2d2ff259403d6b21297ce33fba62f2f36569d3a70d25540",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/api/v1/dataset/electric-vehicle-population-data"
+  },
+  {
+   "bytes": 36,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "file": "cataloguememory/probes/2026-12-01/us/harvest-record-wrong-id-404.json",
+   "full_sha256": "8645212e2a6dda613ea2084ea24cf62a4e6aac2c3a34c74d1e219337d3a1f609",
+   "http_status": 404,
+   "kept_bytes": 36,
+   "method": "GET",
+   "name": "us-harvest-record.json",
+   "note": "first attempt used the landing-page URL as id; 404, 36 B",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "36",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:43:16 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:43:16+00:00",
+   "sha256": "8645212e2a6dda613ea2084ea24cf62a4e6aac2c3a34c74d1e219337d3a1f609",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/api/v1/harvest_record/https://catalog.data.gov/harvest_record/f4a7070c-11cf-4a29-9cc9-3f1ba610ec0e"
+  },
+  {
+   "bytes": 2764,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "derivation": "source_raw removed (carries contact fields); its key names kept; other fields verbatim",
+   "file": "cataloguememory/probes/2026-12-01/us/harvest-record.derived.json",
+   "full_sha256": "c7720ad05f34a2542374d7c0040b4ac1ae1dceea510520c3f8a4eafb5284520c",
+   "http_status": 200,
+   "kept_bytes": 786,
+   "method": "GET",
+   "name": "us-harvest-record.json",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "2764",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:43:44 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:43:44+00:00",
+   "sha256": "d6a9b8a2db906dd87a5af925c27f4eba02f8b07012990e104992a9194cfdeeeb",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/api/v1/harvest_record/f4a7070c-11cf-4a29-9cc9-3f1ba610ec0e"
+  },
+  {
+   "bytes": 22,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "file": "cataloguememory/probes/2026-12-01/us/harvest-record-transformed-404.json",
+   "full_sha256": "e94cd1ccc01488e99b07a372162ea9e555b6aef0e0911cbb198281f03b975467",
+   "http_status": 404,
+   "kept_bytes": 22,
+   "method": "GET",
+   "name": "us-harvest-record-transformed.json",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "22",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:43:55 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:43:55+00:00",
+   "sha256": "e94cd1ccc01488e99b07a372162ea9e555b6aef0e0911cbb198281f03b975467",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/api/v1/harvest_record/f4a7070c-11cf-4a29-9cc9-3f1ba610ec0e/transformed"
+  },
+  {
+   "bytes": 4589,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "derivation": "derived by allowlist; contactPoint, description, keywords, titles and addresses removed unread-for-keeping (I8, E-2); title as SHA-256 only",
+   "file": "cataloguememory/probes/2026-12-01/us/search-lastharvested.derived.json",
+   "full_sha256": "ce73232b5d02fb3fe374889b1bd9ba97f95ac4fe2e70b0e141c418291c1a45c6",
+   "http_status": 200,
+   "kept_bytes": 1236,
+   "method": "GET",
+   "name": "us-search-lastharvested.json",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "4589",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:44:07 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:44:06+00:00",
+   "sha256": "3ff2cdecfc2470254e694ea9c841054d1628d9fdbb58292286204c804334ac03",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/api/v1/search?q=&per_page=1&sort=last_harvested_date&order=asc"
+  },
+  {
+   "bytes": 21851,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "file": "cataloguememory/probes/2026-12-01/us/organizations.json",
+   "full_sha256": "c36e44478a704eb87dad987a2f44395e1e6bf2ebdf9f8acab118ddea101718dd",
+   "http_status": 200,
+   "kept_bytes": 21851,
+   "method": "GET",
+   "name": "us-organizations.json",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "21851",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:44:19 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:44:18+00:00",
+   "sha256": "c36e44478a704eb87dad987a2f44395e1e6bf2ebdf9f8acab118ddea101718dd",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/api/v1/organizations"
+  },
+  {
+   "bytes": 2984,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/plain",
+   "file": "cataloguememory/probes/2026-12-01/eu/robots.txt",
+   "full_sha256": "be14f279e79d477afd382f21b962a1121b223dba407d482de660c84e9bb751e0",
+   "http_status": 200,
+   "kept_bytes": 2984,
+   "method": "GET",
+   "name": "eu-robots.txt",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "2984",
+    "Content-Type": "text/plain",
+    "Date": "Tue, 01 Dec 2026 07:44:43 GMT",
+    "Last-Modified": "Thu, 26 Nov 2026 18:11:30 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:44:43+00:00",
+   "sha256": "be14f279e79d477afd382f21b962a1121b223dba407d482de660c84e9bb751e0",
+   "source": "eu/portal",
+   "truncated": false,
+   "url": "https://data.europa.eu/robots.txt"
+  },
+  {
+   "bytes": 41,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "file": null,
+   "full_sha256": "4743ac279969bae0e08a45c643f96db311dd3403a42f7c898f0f33a32844ec9a",
+   "http_status": 200,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "eu-search-count.json",
+   "note": "sent before robots.txt was weighed: /api/hub/search/* is Disallow for every agent (eu/robots.txt line 73); count 2 041 262 read in the answer, bytes not kept; nothing more asked of this path",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "41",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:44:55 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:44:54+00:00",
+   "sha256": "4743ac279969bae0e08a45c643f96db311dd3403a42f7c898f0f33a32844ec9a",
+   "source": "eu/portal",
+   "truncated": false,
+   "url": "https://data.europa.eu/api/hub/search/search?limit=0"
+  },
+  {
+   "bytes": 157,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/plain; charset=utf-8",
+   "file": "cataloguememory/probes/2026-12-01/us/robots.txt",
+   "full_sha256": "8c5ed3bd234a802efe10349b17749c514dd58315d5b7c1a8197cd589af93517d",
+   "http_status": 200,
+   "kept_bytes": 157,
+   "method": "GET",
+   "name": "us-robots.txt",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "157",
+    "Content-Type": "text/plain; charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 07:44:55 GMT",
+    "Last-Modified": "Tue, 24 Nov 2026 15:41:30 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:45:06+00:00",
+   "sha256": "8c5ed3bd234a802efe10349b17749c514dd58315d5b7c1a8197cd589af93517d",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/robots.txt"
+  },
+  {
+   "bytes": 268902,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/html; charset=utf-8",
+   "derivation": "text excerpt of the collection page: markup, scripts and navigation removed",
+   "file": "cataloguememory/probes/2026-12-01/neighbours/lil-source-coop-excerpt.txt",
+   "full_sha256": "87ca016ce264aa08f0e8f5a18f9b47cac6e14516d5625985d0ed63a10da49725",
+   "http_status": 200,
+   "kept_bytes": 1501,
+   "method": "GET",
+   "name": "lil-source-coop.html",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Tue, 01 Dec 2026 07:45:17 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:45:17+00:00",
+   "sha256": "03dd249ee4e5c7679a7d28f1ead3d332e903b722bd6376d5efb3b3ecbd09d534",
+   "source": "neighbour/lil",
+   "truncated": false,
+   "url": "https://source.coop/harvard-lil/gov-data"
+  },
+  {
+   "bytes": 290,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "file": "cataloguememory/probes/2026-12-01/neighbours/wayback-available.json",
+   "full_sha256": "725f722d9b1b300c2e4bbd11a3558887ed6da4117c9e54d6e9b8589e47dc1dba",
+   "http_status": 200,
+   "kept_bytes": 290,
+   "method": "GET",
+   "name": "wayback-avail.json",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "290",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:45:33 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:45:29+00:00",
+   "sha256": "725f722d9b1b300c2e4bbd11a3558887ed6da4117c9e54d6e9b8589e47dc1dba",
+   "source": "neighbour/wayback",
+   "truncated": false,
+   "url": "https://archive.org/wayback/available?url=catalog.data.gov/dataset/electric-vehicle-population-data"
+  },
+  {
+   "bytes": 63,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": null,
+   "file": null,
+   "full_sha256": "a1bdde568f3d8edbfaaf0f30f4aeaa3885319db51b96f8646f5b84194b101d89",
+   "http_status": 0,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "fr-datasets-1.json",
+   "note": "no answer: connection reset by peer (error text only); path of the API; repeated across batches, see the document §6",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {},
+   "retrieved_at": "2026-12-01T07:45:44+00:00",
+   "sha256": "a1bdde568f3d8edbfaaf0f30f4aeaa3885319db51b96f8646f5b84194b101d89",
+   "source": "fr/datagouv",
+   "truncated": false,
+   "url": "https://www.data.gouv.fr/api/1/datasets/?page_size=1"
+  },
+  {
+   "bytes": 600000,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "derivation": "answer read to a 600 000-byte cap; only the count, size and the range of last_harvested_date kept",
+   "file": "cataloguememory/probes/2026-12-01/us/search-100-desc.derived.json",
+   "full_sha256": "24811c2ca7351c5d8eabe8fc0f13d6a3f9aa3d0907c2c26bc00dbc9336cfef8b",
+   "http_status": 200,
+   "kept_bytes": 207,
+   "method": "GET",
+   "name": "us-search-100-desc.json",
+   "note": "the read was cut at the cap; full_sha256 is of the read bytes",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "652292",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:46:35 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:46:34+00:00",
+   "sha256": "3243b097edf97e3b7aea5affcbe7ff7aa69c3dd7732d58db2ecc60f2ec364d01",
+   "source": "us/catalog",
+   "truncated": true,
+   "url": "https://catalog.data.gov/api/v1/search?q=&per_page=100&sort=last_harvested_date&order=desc"
+  },
+  {
+   "bytes": 600000,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "file": null,
+   "full_sha256": "f032ae10ee3923f068a77f899e0f799f84987e220b99262c3b8a0ae763161fee",
+   "http_status": 200,
+   "kept_bytes": 0,
+   "method": "GET",
+   "name": "us-search-1000.json",
+   "note": "per_page=1000 accepted; content-length 5 939 913 B (header); read to the 600 000-byte cap, no bytes kept",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "5939913",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:46:46 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:46:46+00:00",
+   "sha256": "f032ae10ee3923f068a77f899e0f799f84987e220b99262c3b8a0ae763161fee",
+   "source": "us/catalog",
+   "truncated": true,
+   "url": "https://catalog.data.gov/api/v1/search?q=&per_page=1000"
+  },
+  {
+   "bytes": 65,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json",
+   "file": "cataloguememory/probes/2026-12-01/us/dataset-missing.json",
+   "full_sha256": "66c7ff000a7b10dd354fc05ae4e3007d67448b440a233dd5ee5fc2d07782b3b0",
+   "http_status": 404,
+   "kept_bytes": 65,
+   "method": "GET",
+   "name": "us-dataset-missing.json",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Content-Length": "65",
+    "Content-Type": "application/json",
+    "Date": "Tue, 01 Dec 2026 07:46:58 GMT"
+   },
+   "retrieved_at": "2026-12-01T07:46:58+00:00",
+   "sha256": "66c7ff000a7b10dd354fc05ae4e3007d67448b440a233dd5ee5fc2d07782b3b0",
+   "source": "us/catalog",
+   "truncated": false,
+   "url": "https://catalog.data.gov/api/v1/dataset/this-slug-does-not-exist-2026-12-01"
+  }
+ ],
+ "project": "cataloguememory",
+ "requests": 34,
+ "stage": "AUDIT part 1"
+}
