@@ -48,7 +48,8 @@ container; the pass sent three and two requests there before it had read the fil
 and asks nothing more of them (`docs/2026-12-01-the-catalogues-memory-audit-teil-1.md` §3). Only the US catalogue is open
 (`Crawl-Delay: 10`, a documented API, a harvest record with a hash per entry, no history); the pass recommends a narrow
 V0 on it alone, as a daily delta by harvest time, conditional on part 2 of the audit — your GO, or a no.
-**Status:** open · silence is not a GO; the pass turns to audit part 2 (no gate) meanwhile.
+**Update 2026-12-02 (audit part 2, `docs/2026-12-02-the-catalogues-memory-audit-teil-2.md`):** two nights of the organisations list show a net fall of 59 entries (one organisation −182), so a disappearance is visible as a count, not as an entry; a day's harvest is at least 3000 entries and its size is unmeasured. The recommendation stands: a narrow V0 on the US catalogue, counts first, capped delta second.
+**Status:** open · silence is not a GO; audit is complete, the candidate now waits on this gate.
 
 ## 2026-11-25 — The Lead Time: the audit is done; GO for a narrow, daily V0, and may the weather service's terms be read for you?
 

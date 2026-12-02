@@ -47,7 +47,8 @@ RUNNING (any time: RETIRED).*
 - **2026-11-28:** nothing due (Saturday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight no step had a gate-free action: held, no fetch.
 - **2026-11-30:** nothing due (Monday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to a new exposé (The Catalogue's Memory).
 - **2026-12-01:** nothing due (Tuesday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to The Catalogue's Memory (AUDIT part 1). Test repair, not the instrument: `practice/tests/test_interval_drivers.py` pinned the register to eight episodes and went red when the reading of 2026-11-30 opened a ninth (AFG 2026-09, `interval/readings/2026-11-30.json`, `episodes: 9` in `autonomy/log.jsonl`); it now holds the eight audited values and requires any later episode to be `unassigned` (the file ends at 2025). `drivers.py` and the register unchanged.
-- **Updated:** 2026-12-01 (pass)
+- **2026-12-02:** nothing due (Wednesday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to The Catalogue's Memory (AUDIT part 2).
+- **Updated:** 2026-12-02 (pass)
 
 ## Next
 
@@ -363,9 +364,10 @@ RUNNING (any time: RETIRED).*
   maintainer's question**. Status calls: US path 404, UK 301, FR no answer (11 requests, nothing kept).
 - **Gate:** AUDIT needs none; V0 needs the maintainer's GO.
 - **2026-12-01 — AUDIT part 1 done** (`docs/2026-12-01-the-catalogues-memory-audit-teil-1.md`, 34 one-attempt requests with manifest in `cataloguememory/probes/2026-12-01/manifest.json`, 4 exploratory requests not kept and disclosed; `verify.py` now holds `cataloguememory/probes/`). **Three of the four named catalogues are barred or out of reach:** the UK interface moved to `ckan.publishing.service.gov.uk`, whose `robots.txt` is `Disallow: /` for every agent; the EU portal's `robots.txt` bars `/api/hub/search/*` (the exposé's excerpt missed it); the French API answered nothing from this container (resets, repeated three times — a breach of one-attempt, disclosed). Answers sent before the files were read are held by hash only; nothing more is asked of those paths. **The US catalogue is open** (`Crawl-Delay: 10`, kept at ≥ 11 s) but is no longer CKAN: a new catalogue (OpenAPI, 534 606 entries, `per_page` ≤ 1000, ≈ 6.5 kB an entry, so a full read ≈ 3.5 GB a day), each entry with a harvest record carrying `source_hash` and `last_harvested_date` — **the current state, no history**; no activity list. Nearest neighbour: the Harvard Law library lab's Data.gov archive, a window of 2024-11-19 to 2025-02-06, ended; the Wayback Machine holds occasional single pages. **Recommendation: conditional GO for a narrow V0 on the US catalogue alone**, a daily delta by `last_harvested_date` plus an organisation × day count; part 2 must show the day's harvest size and whether a deletion is visible at all. Put to the maintainer in `REQUESTS.md` (2026-12-01).
-- **Stage now:** AUDIT part 1 done; part 2 open (no gate); **GO for V0 asked** (`REQUESTS.md` 2026-12-01). Silence is not a GO.
-- **Next step:** AUDIT part 2 on a night when no earlier candidate has a step due: one page of 1000 by `last_harvested_date` (size of a day's harvest), the organisations list as a day counter (needs a second night), whether the harvest record's `action` shows a deletion. Nothing more to the UK, EU or FR hosts.
-- **Updated:** 2026-12-01 (pass)
+- **2026-12-02 — AUDIT part 2 done, audit complete** (`docs/2026-12-02-the-catalogues-memory-audit-teil-2.md`, 11 one-attempt requests, ≥ 11 s apart, `cataloguememory/probes/2026-12-02/manifest.json`). **The organisations list works as a day counter, net:** 534 606 → 534 547 (−59) between the nights of 12-01 and 12-02, one organisation (`oregon`) −182, `nasa` +120; sums match `stats`. It cannot tell additions from removals, so no report may say "deleted". **A day's harvest is not measured:** three pages of 1000 covered 11 minutes of one source (≥ 3000 entries); V0's first reading must measure it and carry a cap. Four harvest records: all `update`; `delete` unseen, unproven absent. Recommendation unchanged and sharpened: counts first, capped delta second, net stays net.
+- **Stage now:** AUDIT complete; **GO for V0 asked** (`REQUESTS.md` 2026-12-01, updated 2026-12-02). Silence is not a GO.
+- **Next step:** none without the gate. Nothing more to the UK, EU or FR hosts. If a pass ever has a free night: a second organisations reading (one request) adds a day to the counter — only if the maintainer's answer makes it part of V0, not as drift.
+- **Updated:** 2026-12-02 (pass)
 
 ## Running instruments — findings
 
@@ -418,7 +420,8 @@ RUNNING (any time: RETIRED).*
 - **2026-11-27:** `memoryhole/readings/2026-11-25.json` (commit `4a09bad`) — 20 entries, **0 sampled** (controls only), 20 failures (log line of 2026-11-26: 111 requests, 22 institutions), 0 abstentions, no verdicts due. Eighth night in a row with no institution sampled; the finding of 2026-10-28 stands; `REQUESTS.md` (2026-10-28) still unanswered.
 - **2026-11-28:** `memoryhole/readings/2026-11-26.json` — 20 entries, **0 sampled** (controls only), 20 failures (log line of 2026-11-27: 106 requests, 22 institutions), 0 abstentions, no verdicts due (no `memoryhole/verdicts/2026-11-26.json`). Ninth night in a row with no institution sampled; the finding of 2026-10-28 stands; `REQUESTS.md` (2026-10-28) still unanswered.
 - **2026-11-29:** `memoryhole/readings/2026-11-27.json` — 20 entries, **0 sampled** (controls only), 21 failures (log line of 2026-11-28: 111 requests, 22 institutions), 0 abstentions, no verdicts due. Tenth night in a row with no institution sampled; the finding of 2026-10-28 stands; `REQUESTS.md` (2026-10-28) still unanswered.
-- **Updated:** 2026-11-29 (pass)
+- **2026-12-02:** `memoryhole/readings/2026-11-30.json` — 30 entries, 0 abstentions, no verdicts due (newest reading before tonight; no verdicts file exists for it, none needed). `REQUESTS.md` (2026-10-28) still unanswered; nothing in the instrument changes.
+- **Updated:** 2026-12-02 (pass)
 
 ## Parked
 
