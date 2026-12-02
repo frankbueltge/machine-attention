@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-02",
+ "document": "docs/2026-12-02-the-catalogues-memory-audit-teil-2.md",
+ "project": "cataloguememory",
+ "stage": "AUDIT part 2",
+ "requests": 11,
+ "entries": [
+  {
+   "name": "us-robots.txt",
+   "url": "https://catalog.data.gov/robots.txt",
+   "source": "us/catalog",
+   "method": "GET",
+   "retrieved_at": "2026-12-02T07:37:58+00:00",
+   "http_status": 200,
+   "bytes": 157,
+   "sha256": "8c5ed3bd234a802efe10349b17749c514dd58315d5b7c1a8197cd589af93517d",
+   "content_type": "text/plain; charset=utf-8",
+   "response_headers": {
+    "Date": "Wed, 02 Dec 2026 07:35:17 GMT",
+    "Content-Type": "text/plain; charset=utf-8",
+    "Content-Length": "157"
+   },
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "client": "standard-library client, one attempt, no retry",
+   "truncated": false,
+   "file": "cataloguememory/probes/2026-12-02/us/robots.txt",
+   "note": "",
+   "kept_bytes": 157,
+   "full_sha256": "8c5ed3bd234a802efe10349b17749c514dd58315d5b7c1a8197cd589af93517d"
+  },
+  {
+   "name": "us-stats.json",
+   "url": "https://catalog.data.gov/api/v1/stats",
+   "source": "us/catalog",
+   "method": "GET",
+   "retrieved_at": "2026-12-02T07:38:10+00:00",
+   "http_status": 200,
+   "bytes": 742,
+   "sha256": "90e43ad1760dec64411e3eab33123a79929bdd7e78d12e8a42c15534032660bd",
+   "content_type": "application/json",
+   "response_headers": {
+    "Date": "Wed, 02 Dec 2026 07:38:11 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "742"
+   },
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "client": "standard-library client, one attempt, no retry",
+   "truncated": false,
+   "file": "cataloguememory/probes/2026-12-02/us/stats.json",
+   "note": "",
+   "kept_bytes": 742,
+   "full_sha256": "90e43ad1760dec64411e3eab33123a79929bdd7e78d12e8a42c15534032660bd"
+  },
+  {
+   "name": "us-organizations.json",
+   "url": "https://catalog.data.gov/api/v1/organizations",
+   "source": "us/catalog",
+   "method": "GET",
+   "retrieved_at": "2026-12-02T07:38:23+00:00",
+   "http_status": 200,
+   "bytes": 21850,
+   "sha256": "b6d9e3671f33b98708550eb119784994c3cb1beb52c8514b1f5d1d4d3c6d9673",
+   "content_type": "application/json",
+   "response_headers": {
+    "Date": "Wed, 02 Dec 2026 07:38:23 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "21850"
+   },
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "client": "standard-library client, one attempt, no retry",
+   "truncated": false,
+   "file": "cataloguememory/probes/2026-12-02/us/organizations.json",
+   "note": "",
+   "kept_bytes": 21850,
+   "full_sha256": "b6d9e3671f33b98708550eb119784994c3cb1beb52c8514b1f5d1d4d3c6d9673"
+  },
+  {
+   "name": "us-search-page1.json",
+   "url": "https://catalog.data.gov/api/v1/search?q=&per_page=1000&sort=last_harvested_date",
+   "source": "us/catalog",
+   "method": "GET",
+   "retrieved_at": "2026-12-02T07:38:35+00:00",
+   "http_status": 200,
+   "bytes": 6391647,
+   "sha256": "e8c26f4eb090f41eac30f2c894e6f4f16fa0a4ac30468bd39a0057b8f71b423a",
+   "content_type": "application/json",
+   "response_headers": {
+    "Date": "Wed, 02 Dec 2026 07:38:35 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "6391647"
+   },
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "client": "standard-library client, one attempt, no retry",
+   "truncated": false,
+   "file": "cataloguememory/probes/2026-12-02/us/harvest-day-page1.derived.json",
+   "note": "read in full; only aggregates kept",
+   "top_level_keys": [
+    "after",
+    "results",
+    "sort"
+   ],
+   "full_sha256": "3db37d3b9b949a5f14adebd5abc09fe588b88698312b5d7220a49e9c27ce7cd6",
+   "derivation": "aggregates only (count, newest, oldest, per-day and per-organisation counts); entries not kept",
+   "kept_bytes": 621
+  },
+  {
+   "name": "us-search-page2.json",
+   "url": "https://catalog.data.gov/api/v1/search?q=&per_page=1000&sort=last_harvested_date&after=WzE3OTYxNzI3MzU2NzQsMS4wLDAsIjM0ODY2MGFhLWRjZGEtNDFlYi1iMmMxLTQ2NmQyNGVlZmQ4OCJd",
+   "source": "us/catalog",
+   "method": "GET",
+   "retrieved_at": "2026-12-02T07:38:47+00:00",
+   "http_status": 200,
+   "bytes": 5360629,
+   "sha256": "60a8e9fde05cfaca1d55b3c004210440e79d05b5faf52eb4468f8d4a2982ad33",
+   "content_type": "application/json",
+   "response_headers": {
+    "Date": "Wed, 02 Dec 2026 07:38:48 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "5360629"
+   },
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "client": "standard-library client, one attempt, no retry",
+   "truncated": false,
+   "file": "cataloguememory/probes/2026-12-02/us/harvest-day-page2.derived.json",
+   "note": "read in full; only aggregates kept",
+   "full_sha256": "564d28e290ee7fa1680b96f48796f58b3730cd267bfcde1aeaf7034bd8bae021",
+   "derivation": "aggregates only (count, newest, oldest, per-day and per-organisation counts); entries not kept",
+   "kept_bytes": 621
+  },
+  {
+   "name": "us-search-page3.json",
+   "url": "https://catalog.data.gov/api/v1/search?q=&per_page=1000&sort=last_harvested_date&after=WzE3OTYxNzI0OTY1MTYsMS4wLDEsIjFkZjg0NjRlLWZiODgtNGExNy1hYWU0LWM0ZGViNDIzYTFjZCJd",
+   "source": "us/catalog",
+   "method": "GET",
+   "retrieved_at": "2026-12-02T07:39:00+00:00",
+   "http_status": 200,
+   "bytes": 5852422,
+   "sha256": "7b6e8af16d4a013167c114f021856890f4c5d98eb7d34987a7d4ac7729d372c5",
+   "content_type": "application/json",
+   "response_headers": {
+    "Date": "Wed, 02 Dec 2026 07:39:01 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "5852422"
+   },
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "client": "standard-library client, one attempt, no retry",
+   "truncated": false,
+   "file": "cataloguememory/probes/2026-12-02/us/harvest-day-page3.derived.json",
+   "note": "read in full; only aggregates kept",
+   "full_sha256": "e06fea908b786f0ac5297895d8b9b845ee97a426c1319cb2a5fe81467c40a95b",
+   "derivation": "aggregates only (count, newest, oldest, per-day and per-organisation counts); entries not kept",
+   "kept_bytes": 621
+  },
+  {
+   "name": "us-harvest-record-1.json",
+   "url": "https://catalog.data.gov/api/v1/harvest_record/5fe44aee-ea49-4e81-912b-54b64cfcc56a",
+   "source": "us/catalog",
+   "method": "GET",
+   "retrieved_at": "2026-12-02T07:39:13+00:00",
+   "http_status": 200,
+   "bytes": 1664,
+   "sha256": "74c50d8acbfd0c3196847f207b05bca12a274c84454008e15fe924ecf6e40931",
+   "content_type": "application/json",
+   "response_headers": {
+    "Date": "Wed, 02 Dec 2026 07:39:13 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "1664"
+   },
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "client": "standard-library client, one attempt, no retry",
+   "truncated": false,
+   "file": "cataloguememory/probes/2026-12-02/us/harvest-record-1.derived.json",
+   "note": "",
+   "derivation": "source_raw removed (contact fields), key names kept",
+   "full_sha256": "ddf4ac9a68ff11498001b326902c91a9ab9d9a4a955eeaf4da753d1ed235d422",
+   "kept_bytes": 805
+  },
+  {
+   "name": "us-harvest-record-1-raw.json",
+   "url": "https://catalog.data.gov/api/v1/harvest_record/5fe44aee-ea49-4e81-912b-54b64cfcc56a/raw",
+   "source": "us/catalog",
+   "method": "GET",
+   "retrieved_at": "2026-12-02T07:39:25+00:00",
+   "http_status": 200,
+   "bytes": 1351,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "content_type": "application/json",
+   "response_headers": {
+    "Date": "Wed, 02 Dec 2026 07:39:25 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "1351"
+   },
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "client": "standard-library client, one attempt, no retry",
+   "truncated": false,
+   "file": null,
+   "note": "status and size only; body not kept (carries contact fields)",
+   "derivation": "body not kept",
+   "full_sha256": "d6b3ec753a684bcadf23727842a33e16176a59d785ac5144304e90e71790c0d9",
+   "kept_bytes": 0
+  },
+  {
+   "name": "us-harvest-record-2.json",
+   "url": "https://catalog.data.gov/api/v1/harvest_record/449fbf52-0bfc-4b59-8e6e-275c87527cfc",
+   "source": "us/catalog",
+   "method": "GET",
+   "retrieved_at": "2026-12-02T07:39:37+00:00",
+   "http_status": 200,
+   "bytes": 4768,
+   "sha256": "1a51c6abecb42c32031853b7bcf13f11f04fd7b2e029b64ccb035ff4c516bbd2",
+   "content_type": "application/json",
+   "response_headers": {
+    "Date": "Wed, 02 Dec 2026 07:39:37 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "4768"
+   },
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "client": "standard-library client, one attempt, no retry",
+   "truncated": false,
+   "file": "cataloguememory/probes/2026-12-02/us/harvest-record-2.derived.json",
+   "note": "",
+   "derivation": "source_raw removed (contact fields), key names kept",
+   "full_sha256": "93c81d1ac1d2ec5591addaeb95af7fee7b2cb688a533fadc9728a06586b51c75",
+   "kept_bytes": 827
+  },
+  {
+   "name": "us-harvest-record-3.json",
+   "url": "https://catalog.data.gov/api/v1/harvest_record/c84232db-5f38-453f-8b5c-999b0e757a7a",
+   "source": "us/catalog",
+   "method": "GET",
+   "retrieved_at": "2026-12-02T07:39:49+00:00",
+   "http_status": 200,
+   "bytes": 4321,
+   "sha256": "9b6baf9ad010ba6e3b11f1cbbf0f1cbd7df31d2ab3cb887c060d54ac59f25f3b",
+   "content_type": "application/json",
+   "response_headers": {
+    "Date": "Wed, 02 Dec 2026 07:39:49 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "4321"
+   },
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "client": "standard-library client, one attempt, no retry",
+   "truncated": false,
+   "file": "cataloguememory/probes/2026-12-02/us/harvest-record-3.derived.json",
+   "note": "",
+   "derivation": "source_raw removed (contact fields), key names kept",
+   "full_sha256": "c47333fe603abe9a843b6a60c577cc9de394e5c3786bf07a65c4057afb840b5e",
+   "kept_bytes": 763
+  },
+  {
+   "name": "us-harvest-record-4.json",
+   "url": "https://catalog.data.gov/api/v1/harvest_record/d2dd7e2c-06ba-4fde-aaae-9074689caccb",
+   "source": "us/catalog",
+   "method": "GET",
+   "retrieved_at": "2026-12-02T07:40:01+00:00",
+   "http_status": 200,
+   "bytes": 4235,
+   "sha256": "622eb6492459d720d5b6797f101dd5d226ee81eefb1e5c4e96e74f70896f83ac",
+   "content_type": "application/json",
+   "response_headers": {
+    "Date": "Wed, 02 Dec 2026 07:40:01 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "4235"
+   },
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "client": "standard-library client, one attempt, no retry",
+   "truncated": false,
+   "file": "cataloguememory/probes/2026-12-02/us/harvest-record-4.derived.json",
+   "note": "",
+   "derivation": "source_raw removed (contact fields), key names kept",
+   "full_sha256": "d7644dcaec89e88184f9059a480be1bbd2ec7567ab198bef9371f89d7f32b3e6",
+   "kept_bytes": 770
+  }
+ ]
+}
