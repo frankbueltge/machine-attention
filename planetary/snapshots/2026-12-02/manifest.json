@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "bytes": 11776,
+      "file": "planetary/snapshots/2026-12-02/GE.RUE.HHZ/20261201T123241.mseed",
+      "http_status": 200,
+      "retrieved_at": "2026-12-02T05:41:52+00:00",
+      "sha256": "870da8307b5e39e5b33eda1db5217ce188100a0f1f9583eb3897ab3128c27e0d",
+      "url": "https://geofon.gfz.de/fdsnws/dataselect/1/query?net=GE&sta=RUE&loc=--&cha=HHZ&start=2026-12-01T00:00:00&end=2026-12-02T00:00:00"
+    },
+    {
+      "bytes": 12288,
+      "file": "planetary/snapshots/2026-12-02/GE.RUE.HHZ/20261201T082907.mseed",
+      "http_status": 200,
+      "retrieved_at": "2026-12-02T05:41:52+00:00",
+      "sha256": "941b36c87c358a6a726b1a1b341bc8dca8d3f7ee3d34bae93adb459615234656",
+      "url": "https://geofon.gfz.de/fdsnws/dataselect/1/query?net=GE&sta=RUE&loc=--&cha=HHZ&start=2026-12-01T00:00:00&end=2026-12-02T00:00:00"
+    },
+    {
+      "bytes": 912,
+      "file": "planetary/snapshots/2026-12-02/GE.RUE.HHZ/extent.txt",
+      "http_status": 200,
+      "retrieved_at": "2026-12-02T05:41:54+00:00",
+      "sha256": "a6fc33cdd86ead97f1f8ad11d16c522201ad268f355cbde267736113306e5ba0",
+      "url": "https://geofon.gfz.de/fdsnws/availability/1/extent?net=GE&sta=RUE&loc=--&cha=HHZ&show=latestupdate&format=text"
+    }
+  ],
+  "run_date": "2026-12-02"
+}
