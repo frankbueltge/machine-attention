@@ -1,0 +1,1522 @@
+{
+  "baseline": {
+    "file": "syntheticflood/baseline/wordlist-v3.json",
+    "sha256": "bf57e258f11cf84e77629a6e83b7b14ccab7ca3664b2a0ea21af5e4a28658e1d"
+  },
+  "cohort": "2026-11",
+  "control_breach": [],
+  "date": "2026-12-04",
+  "derived": [
+    "offering",
+    "aligns",
+    "substantially",
+    "delineates",
+    "advancing",
+    "transformative",
+    "enhances",
+    "substantial",
+    "thereby",
+    "align",
+    "amplify",
+    "leverages",
+    "robust",
+    "versatile",
+    "enduring",
+    "synergy",
+    "profoundly",
+    "navigating",
+    "elevated"
+  ],
+  "lag_months": 1,
+  "reading": {
+    "file": "syntheticflood/readings/2026-11/2026-12-04.json",
+    "sha256": "eae624cb5f0bf1608cce10dc203af62ed95d500cb942e0940b394f60780ccb40"
+  },
+  "rule": {
+    "control_band": 1.5,
+    "id": "excess-v1",
+    "max_words": 20,
+    "min_count": 50,
+    "min_ratio": 2.0
+  },
+  "schema": "syntheticflood-derived-v1",
+  "total": 144992,
+  "value": false,
+  "wordlist": {
+    "file": "syntheticflood/wordlists/wordlist-v3.json",
+    "sha256": "9a1e1890151297597e4c28eaebec391afd9065b46e419a334ca609ce1356ffcc",
+    "version": "wordlist-v3"
+  },
+  "words": [
+    {
+      "count": 4650,
+      "expected": 0.042481317,
+      "list": "fixed",
+      "observed": 0.032070735,
+      "ratio": 0.7549,
+      "status": "measured",
+      "word": "additionally"
+    },
+    {
+      "count": 3,
+      "list": "fixed",
+      "status": "rare",
+      "word": "boasts"
+    },
+    {
+      "count": 5,
+      "expected": 7.3544e-05,
+      "list": "fixed",
+      "observed": 3.4485e-05,
+      "ratio": 0.4689,
+      "status": "measured",
+      "word": "commendable"
+    },
+    {
+      "count": 7224,
+      "expected": 0.043807919,
+      "list": "fixed",
+      "observed": 0.049823439,
+      "ratio": 1.1373,
+      "status": "measured",
+      "word": "comprehensive"
+    },
+    {
+      "count": 3434,
+      "expected": 0.036112781,
+      "list": "fixed",
+      "observed": 0.023684065,
+      "ratio": 0.6558,
+      "status": "measured",
+      "word": "crucial"
+    },
+    {
+      "count": 20,
+      "expected": 0.000336499,
+      "list": "fixed",
+      "observed": 0.000137939,
+      "ratio": 0.4099,
+      "status": "measured",
+      "word": "delve"
+    },
+    {
+      "count": 7,
+      "list": "fixed",
+      "status": "rare",
+      "word": "delved"
+    },
+    {
+      "count": 23,
+      "list": "fixed",
+      "status": "rare",
+      "word": "delves"
+    },
+    {
+      "count": 4,
+      "list": "fixed",
+      "status": "rare",
+      "word": "delving"
+    },
+    {
+      "count": 1949,
+      "expected": 0.010144256,
+      "list": "fixed",
+      "observed": 0.013442121,
+      "ratio": 1.3251,
+      "status": "measured",
+      "word": "elucidate"
+    },
+    {
+      "count": 399,
+      "expected": 0.000987151,
+      "list": "fixed",
+      "observed": 0.002751876,
+      "ratio": 2.7877,
+      "status": "measured",
+      "word": "elucidates"
+    },
+    {
+      "count": 620,
+      "expected": 0.002523685,
+      "list": "fixed",
+      "observed": 0.004276098,
+      "ratio": 1.6944,
+      "status": "measured",
+      "word": "elucidating"
+    },
+    {
+      "count": 1408,
+      "expected": 0.002731378,
+      "list": "fixed",
+      "observed": 0.009710881,
+      "ratio": 3.5553,
+      "status": "measured",
+      "word": "emphasizing"
+    },
+    {
+      "count": 1012,
+      "expected": 0.002056065,
+      "list": "fixed",
+      "observed": 0.006979695,
+      "ratio": 3.3947,
+      "status": "measured",
+      "word": "encompassing"
+    },
+    {
+      "count": 4388,
+      "expected": 0.015874681,
+      "list": "fixed",
+      "observed": 0.030263739,
+      "ratio": 1.9064,
+      "status": "measured",
+      "word": "enhancing"
+    },
+    {
+      "count": 11933,
+      "expected": 0.032448185,
+      "list": "fixed",
+      "observed": 0.082301092,
+      "ratio": 2.5364,
+      "status": "measured",
+      "word": "exhibited"
+    },
+    {
+      "count": 353,
+      "expected": 0.001447574,
+      "list": "fixed",
+      "observed": 0.002434617,
+      "ratio": 1.6819,
+      "status": "measured",
+      "word": "fostering"
+    },
+    {
+      "count": 179,
+      "expected": 0.00085894,
+      "list": "fixed",
+      "observed": 0.001234551,
+      "ratio": 1.4373,
+      "status": "measured",
+      "word": "garnered"
+    },
+    {
+      "count": 26,
+      "expected": 0.000277039,
+      "list": "fixed",
+      "observed": 0.00017932,
+      "ratio": 0.6473,
+      "status": "measured",
+      "word": "groundbreaking"
+    },
+    {
+      "count": 5949,
+      "expected": 0.011095389,
+      "list": "fixed",
+      "observed": 0.04102985,
+      "ratio": 3.6979,
+      "status": "measured",
+      "word": "highlighting"
+    },
+    {
+      "count": 7917,
+      "expected": 0.036912912,
+      "list": "fixed",
+      "observed": 0.054603013,
+      "ratio": 1.4792,
+      "status": "measured",
+      "word": "insights"
+    },
+    {
+      "count": 1304,
+      "expected": 0.005777383,
+      "list": "fixed",
+      "observed": 0.0089936,
+      "ratio": 1.5567,
+      "status": "measured",
+      "word": "interplay"
+    },
+    {
+      "count": 18,
+      "expected": 0.000211624,
+      "list": "fixed",
+      "observed": 0.000124145,
+      "ratio": 0.5866,
+      "status": "measured",
+      "word": "intricacies"
+    },
+    {
+      "count": 266,
+      "expected": 0.001600006,
+      "list": "fixed",
+      "observed": 0.001834584,
+      "ratio": 1.1466,
+      "status": "measured",
+      "word": "intricate"
+    },
+    {
+      "count": 61,
+      "expected": 0.000828923,
+      "list": "fixed",
+      "observed": 0.000420713,
+      "ratio": 0.5075,
+      "status": "measured",
+      "word": "invaluable"
+    },
+    {
+      "count": 1163,
+      "expected": 0.00358164,
+      "list": "fixed",
+      "observed": 0.008021132,
+      "ratio": 2.2395,
+      "status": "measured",
+      "word": "leveraging"
+    },
+    {
+      "count": 142,
+      "expected": 0.000638444,
+      "list": "fixed",
+      "observed": 0.000979364,
+      "ratio": 1.534,
+      "status": "measured",
+      "word": "meticulous"
+    },
+    {
+      "count": 23,
+      "expected": 0.00019349,
+      "list": "fixed",
+      "observed": 0.000158629,
+      "ratio": 0.8198,
+      "status": "measured",
+      "word": "meticulously"
+    },
+    {
+      "count": 538,
+      "expected": 0.003155793,
+      "list": "fixed",
+      "observed": 0.00371055,
+      "ratio": 1.1758,
+      "status": "measured",
+      "word": "multifaceted"
+    },
+    {
+      "count": 4845,
+      "expected": 0.014383661,
+      "list": "fixed",
+      "observed": 0.033415637,
+      "ratio": 2.3232,
+      "status": "measured",
+      "word": "notably"
+    },
+    {
+      "count": 221,
+      "expected": 0.001594898,
+      "list": "fixed",
+      "observed": 0.001524222,
+      "ratio": 0.9557,
+      "status": "measured",
+      "word": "noteworthy"
+    },
+    {
+      "count": 242,
+      "expected": 0.001443132,
+      "list": "fixed",
+      "observed": 0.001669058,
+      "ratio": 1.1566,
+      "status": "measured",
+      "word": "nuanced"
+    },
+    {
+      "count": 1401,
+      "expected": 0.006401542,
+      "list": "fixed",
+      "observed": 0.009662602,
+      "ratio": 1.5094,
+      "status": "measured",
+      "word": "pivotal"
+    },
+    {
+      "count": 45,
+      "expected": 0.000456414,
+      "list": "fixed",
+      "observed": 0.000310362,
+      "ratio": 0.68,
+      "status": "measured",
+      "word": "realm"
+    },
+    {
+      "count": 67,
+      "expected": 0.000271896,
+      "list": "fixed",
+      "observed": 0.000462094,
+      "ratio": 1.6995,
+      "status": "measured",
+      "word": "seamlessly"
+    },
+    {
+      "count": 72,
+      "expected": 0.000915447,
+      "list": "fixed",
+      "observed": 0.000496579,
+      "ratio": 0.5424,
+      "status": "measured",
+      "word": "showcase"
+    },
+    {
+      "count": 18,
+      "expected": 0.000345679,
+      "list": "fixed",
+      "observed": 0.000124145,
+      "ratio": 0.3591,
+      "status": "measured",
+      "word": "showcased"
+    },
+    {
+      "count": 45,
+      "expected": 0.000326755,
+      "list": "fixed",
+      "observed": 0.000310362,
+      "ratio": 0.9498,
+      "status": "measured",
+      "word": "showcases"
+    },
+    {
+      "count": 52,
+      "expected": 0.000268679,
+      "list": "fixed",
+      "observed": 0.00035864,
+      "ratio": 1.3348,
+      "status": "measured",
+      "word": "showcasing"
+    },
+    {
+      "count": 260,
+      "expected": 0.000424939,
+      "list": "fixed",
+      "observed": 0.001793202,
+      "ratio": 4.2199,
+      "status": "measured",
+      "word": "surpassing"
+    },
+    {
+      "count": 0,
+      "list": "fixed",
+      "status": "rare",
+      "word": "tapestry"
+    },
+    {
+      "count": 1714,
+      "expected": 0.001973394,
+      "list": "fixed",
+      "observed": 0.011821342,
+      "ratio": 5.9904,
+      "status": "measured",
+      "word": "underscore"
+    },
+    {
+      "count": 110,
+      "expected": 0.000417086,
+      "list": "fixed",
+      "observed": 0.000758663,
+      "ratio": 1.819,
+      "status": "measured",
+      "word": "underscored"
+    },
+    {
+      "count": 1320,
+      "expected": 0.001147671,
+      "list": "fixed",
+      "observed": 0.009103951,
+      "ratio": 7.9325,
+      "status": "measured",
+      "word": "underscores"
+    },
+    {
+      "count": 1527,
+      "expected": 0.000797147,
+      "list": "fixed",
+      "observed": 0.010531616,
+      "ratio": 13.2116,
+      "status": "measured",
+      "word": "underscoring"
+    },
+    {
+      "count": 199,
+      "expected": 0.000815671,
+      "list": "fixed",
+      "observed": 0.00137249,
+      "ratio": 1.6827,
+      "status": "measured",
+      "word": "unveiling"
+    },
+    {
+      "count": 3,
+      "list": "fixed",
+      "status": "rare",
+      "word": "unwavering"
+    },
+    {
+      "count": 46837,
+      "expected": 0.322217137,
+      "list": "controls",
+      "observed": 0.323031616,
+      "ratio": 1.0025,
+      "status": "measured",
+      "word": "analysis"
+    },
+    {
+      "count": 50498,
+      "expected": 0.244481381,
+      "list": "controls",
+      "observed": 0.348281284,
+      "ratio": 1.4246,
+      "status": "measured",
+      "word": "associated"
+    },
+    {
+      "count": 16393,
+      "expected": 0.102259239,
+      "list": "controls",
+      "observed": 0.11306141,
+      "ratio": 1.1056,
+      "status": "measured",
+      "word": "cells"
+    },
+    {
+      "count": 41487,
+      "expected": 0.238765847,
+      "list": "controls",
+      "observed": 0.286133028,
+      "ratio": 1.1984,
+      "status": "measured",
+      "word": "clinical"
+    },
+    {
+      "count": 27239,
+      "expected": 0.214402555,
+      "list": "controls",
+      "observed": 0.187865537,
+      "ratio": 0.8762,
+      "status": "measured",
+      "word": "compared"
+    },
+    {
+      "count": 34549,
+      "expected": 0.2707247,
+      "list": "controls",
+      "observed": 0.238282112,
+      "ratio": 0.8802,
+      "status": "measured",
+      "word": "data"
+    },
+    {
+      "count": 24980,
+      "expected": 0.163456389,
+      "list": "controls",
+      "observed": 0.172285367,
+      "ratio": 1.054,
+      "status": "measured",
+      "word": "increased"
+    },
+    {
+      "count": 8795,
+      "expected": 0.049710935,
+      "list": "controls",
+      "observed": 0.060658519,
+      "ratio": 1.2202,
+      "status": "measured",
+      "word": "measured"
+    },
+    {
+      "count": 54052,
+      "expected": 0.389532235,
+      "list": "controls",
+      "observed": 0.372792982,
+      "ratio": 0.957,
+      "status": "measured",
+      "word": "methods"
+    },
+    {
+      "count": 27535,
+      "expected": 0.16595255,
+      "list": "controls",
+      "observed": 0.189907029,
+      "ratio": 1.1443,
+      "status": "measured",
+      "word": "model"
+    },
+    {
+      "count": 11255,
+      "expected": 0.06977475,
+      "list": "controls",
+      "observed": 0.077624972,
+      "ratio": 1.1125,
+      "status": "measured",
+      "word": "outcome"
+    },
+    {
+      "count": 36460,
+      "expected": 0.327498776,
+      "list": "controls",
+      "observed": 0.25146215,
+      "ratio": 0.7678,
+      "status": "measured",
+      "word": "patients"
+    },
+    {
+      "count": 69569,
+      "expected": 0.534893563,
+      "list": "controls",
+      "observed": 0.479812679,
+      "ratio": 0.897,
+      "status": "measured",
+      "word": "results"
+    },
+    {
+      "count": 25701,
+      "expected": 0.182168009,
+      "list": "controls",
+      "observed": 0.177258056,
+      "ratio": 0.973,
+      "status": "measured",
+      "word": "risk"
+    },
+    {
+      "count": 29653,
+      "expected": 0.230847246,
+      "list": "controls",
+      "observed": 0.204514732,
+      "ratio": 0.8859,
+      "status": "measured",
+      "word": "treatment"
+    },
+    {
+      "count": 20500,
+      "expected": 0.173807539,
+      "list": "controls",
+      "observed": 0.141387111,
+      "ratio": 0.8135,
+      "status": "measured",
+      "word": "years"
+    },
+    {
+      "count": 8577,
+      "expected": 0.064375585,
+      "list": "controls",
+      "observed": 0.059154988,
+      "ratio": 0.9189,
+      "status": "measured",
+      "word": "samples"
+    },
+    {
+      "count": 15974,
+      "expected": 0.126777419,
+      "list": "controls",
+      "observed": 0.110171596,
+      "ratio": 0.869,
+      "status": "measured",
+      "word": "groups"
+    },
+    {
+      "count": 9440,
+      "expected": 0.085276591,
+      "list": "controls",
+      "observed": 0.06510704,
+      "ratio": 0.7635,
+      "status": "measured",
+      "word": "cases"
+    },
+    {
+      "count": 17419,
+      "expected": 0.148833102,
+      "list": "controls",
+      "observed": 0.120137663,
+      "ratio": 0.8072,
+      "status": "measured",
+      "word": "performed"
+    },
+    {
+      "count": 16,
+      "expected": 7.5419e-05,
+      "list": "pool",
+      "observed": 0.000110351,
+      "ratio": 1.4632,
+      "status": "measured",
+      "word": "adept"
+    },
+    {
+      "count": 580,
+      "expected": 0.004952842,
+      "list": "pool",
+      "observed": 0.004000221,
+      "ratio": 0.8077,
+      "status": "measured",
+      "word": "advancements"
+    },
+    {
+      "count": 1587,
+      "expected": 0.003126147,
+      "list": "pool",
+      "observed": 0.010945431,
+      "ratio": 3.5013,
+      "status": "measured",
+      "word": "advancing"
+    },
+    {
+      "count": 709,
+      "expected": 0.001887345,
+      "list": "pool",
+      "observed": 0.004889925,
+      "ratio": 2.5909,
+      "status": "measured",
+      "word": "align"
+    },
+    {
+      "count": 321,
+      "expected": 0.000517355,
+      "list": "pool",
+      "observed": 0.002213915,
+      "ratio": 4.2793,
+      "status": "measured",
+      "word": "aligns"
+    },
+    {
+      "count": 416,
+      "expected": 0.001109372,
+      "list": "pool",
+      "observed": 0.002869124,
+      "ratio": 2.5863,
+      "status": "measured",
+      "word": "amplify"
+    },
+    {
+      "count": 50,
+      "expected": 0.000510042,
+      "list": "pool",
+      "observed": 0.000344847,
+      "ratio": 0.6761,
+      "status": "measured",
+      "word": "bolster"
+    },
+    {
+      "count": 23,
+      "expected": 0.000164988,
+      "list": "pool",
+      "observed": 0.000158629,
+      "ratio": 0.9615,
+      "status": "measured",
+      "word": "bolstering"
+    },
+    {
+      "count": 1,
+      "list": "pool",
+      "status": "rare",
+      "word": "captivating"
+    },
+    {
+      "count": 184,
+      "expected": 0.001169924,
+      "list": "pool",
+      "observed": 0.001269036,
+      "ratio": 1.0847,
+      "status": "measured",
+      "word": "catalyze"
+    },
+    {
+      "count": 1047,
+      "expected": 0.008766357,
+      "list": "pool",
+      "observed": 0.007221088,
+      "ratio": 0.8237,
+      "status": "measured",
+      "word": "comprehensively"
+    },
+    {
+      "count": 2123,
+      "expected": 0.011040436,
+      "list": "pool",
+      "observed": 0.014642187,
+      "ratio": 1.3262,
+      "status": "measured",
+      "word": "consequently"
+    },
+    {
+      "count": 3131,
+      "expected": 0.011149866,
+      "list": "pool",
+      "observed": 0.021594295,
+      "ratio": 1.9367,
+      "status": "measured",
+      "word": "critically"
+    },
+    {
+      "count": 49,
+      "expected": 0.000647256,
+      "list": "pool",
+      "observed": 0.00033795,
+      "ratio": 0.5221,
+      "status": "measured",
+      "word": "cultivate"
+    },
+    {
+      "count": 360,
+      "expected": 0.002806609,
+      "list": "pool",
+      "observed": 0.002482896,
+      "ratio": 0.8847,
+      "status": "measured",
+      "word": "cutting"
+    },
+    {
+      "count": 434,
+      "expected": 0.002052102,
+      "list": "pool",
+      "observed": 0.002993269,
+      "ratio": 1.4586,
+      "status": "measured",
+      "word": "delineate"
+    },
+    {
+      "count": 189,
+      "expected": 0.000341032,
+      "list": "pool",
+      "observed": 0.00130352,
+      "ratio": 3.8223,
+      "status": "measured",
+      "word": "delineates"
+    },
+    {
+      "count": 6254,
+      "expected": 0.028341252,
+      "list": "pool",
+      "observed": 0.043133414,
+      "ratio": 1.5219,
+      "status": "measured",
+      "word": "diverse"
+    },
+    {
+      "count": 6263,
+      "expected": 0.026013353,
+      "list": "pool",
+      "observed": 0.043195487,
+      "ratio": 1.6605,
+      "status": "measured",
+      "word": "dynamic"
+    },
+    {
+      "count": 137,
+      "expected": 0.000955393,
+      "list": "pool",
+      "observed": 0.00094488,
+      "ratio": 0.989,
+      "status": "measured",
+      "word": "elevate"
+    },
+    {
+      "count": 7235,
+      "expected": 0.024524774,
+      "list": "pool",
+      "observed": 0.049899305,
+      "ratio": 2.0346,
+      "status": "measured",
+      "word": "elevated"
+    },
+    {
+      "count": 220,
+      "expected": 0.000853461,
+      "list": "pool",
+      "observed": 0.001517325,
+      "ratio": 1.7778,
+      "status": "measured",
+      "word": "elevating"
+    },
+    {
+      "count": 3,
+      "expected": 6.8632e-05,
+      "list": "pool",
+      "observed": 2.0691e-05,
+      "ratio": 0.3015,
+      "status": "measured",
+      "word": "embark"
+    },
+    {
+      "count": 107,
+      "expected": 0.001046356,
+      "list": "pool",
+      "observed": 0.000737972,
+      "ratio": 0.7053,
+      "status": "measured",
+      "word": "empower"
+    },
+    {
+      "count": 95,
+      "expected": 0.000826421,
+      "list": "pool",
+      "observed": 0.000655209,
+      "ratio": 0.7928,
+      "status": "measured",
+      "word": "empowering"
+    },
+    {
+      "count": 221,
+      "expected": 0.000868144,
+      "list": "pool",
+      "observed": 0.001524222,
+      "ratio": 1.7557,
+      "status": "measured",
+      "word": "encompass"
+    },
+    {
+      "count": 314,
+      "expected": 0.001404593,
+      "list": "pool",
+      "observed": 0.002165637,
+      "ratio": 1.5418,
+      "status": "measured",
+      "word": "encompasses"
+    },
+    {
+      "count": 30,
+      "expected": 0.000502932,
+      "list": "pool",
+      "observed": 0.000206908,
+      "ratio": 0.4114,
+      "status": "measured",
+      "word": "endeavor"
+    },
+    {
+      "count": 190,
+      "expected": 0.000586965,
+      "list": "pool",
+      "observed": 0.001310417,
+      "ratio": 2.2325,
+      "status": "measured",
+      "word": "enduring"
+    },
+    {
+      "count": 6328,
+      "expected": 0.029961832,
+      "list": "pool",
+      "observed": 0.043643787,
+      "ratio": 1.4566,
+      "status": "measured",
+      "word": "enhance"
+    },
+    {
+      "count": 3308,
+      "expected": 0.007056387,
+      "list": "pool",
+      "observed": 0.022815052,
+      "ratio": 3.2332,
+      "status": "measured",
+      "word": "enhances"
+    },
+    {
+      "count": 195,
+      "expected": 0.00205993,
+      "list": "pool",
+      "observed": 0.001344902,
+      "ratio": 0.6529,
+      "status": "measured",
+      "word": "enrich"
+    },
+    {
+      "count": 9209,
+      "expected": 0.052835483,
+      "list": "pool",
+      "observed": 0.063513849,
+      "ratio": 1.2021,
+      "status": "measured",
+      "word": "essential"
+    },
+    {
+      "count": 1501,
+      "expected": 0.005558121,
+      "list": "pool",
+      "observed": 0.010352295,
+      "ratio": 1.8626,
+      "status": "measured",
+      "word": "evolving"
+    },
+    {
+      "count": 3328,
+      "expected": 0.022992504,
+      "list": "pool",
+      "observed": 0.022952991,
+      "ratio": 0.9983,
+      "status": "measured",
+      "word": "facilitate"
+    },
+    {
+      "count": 1405,
+      "expected": 0.006124851,
+      "list": "pool",
+      "observed": 0.00969019,
+      "ratio": 1.5821,
+      "status": "measured",
+      "word": "facilitates"
+    },
+    {
+      "count": 1645,
+      "expected": 0.006836059,
+      "list": "pool",
+      "observed": 0.011345454,
+      "ratio": 1.6596,
+      "status": "measured",
+      "word": "facilitating"
+    },
+    {
+      "count": 7894,
+      "expected": 0.070173777,
+      "list": "pool",
+      "observed": 0.054444383,
+      "ratio": 0.7759,
+      "status": "measured",
+      "word": "furthermore"
+    },
+    {
+      "count": 134,
+      "expected": 0.000833033,
+      "list": "pool",
+      "observed": 0.000924189,
+      "ratio": 1.1094,
+      "status": "measured",
+      "word": "harness"
+    },
+    {
+      "count": 256,
+      "expected": 0.001324388,
+      "list": "pool",
+      "observed": 0.001765615,
+      "ratio": 1.3332,
+      "status": "measured",
+      "word": "harnessing"
+    },
+    {
+      "count": 45,
+      "expected": 0.000185254,
+      "list": "pool",
+      "observed": 0.000310362,
+      "ratio": 1.6753,
+      "status": "measured",
+      "word": "heighten"
+    },
+    {
+      "count": 487,
+      "expected": 0.004407644,
+      "list": "pool",
+      "observed": 0.003358806,
+      "ratio": 0.762,
+      "status": "measured",
+      "word": "holistic"
+    },
+    {
+      "count": 117,
+      "expected": 0.000845303,
+      "list": "pool",
+      "observed": 0.000806941,
+      "ratio": 0.9546,
+      "status": "measured",
+      "word": "illuminate"
+    },
+    {
+      "count": 45,
+      "expected": 0.000315208,
+      "list": "pool",
+      "observed": 0.000310362,
+      "ratio": 0.9846,
+      "status": "measured",
+      "word": "illuminates"
+    },
+    {
+      "count": 44,
+      "expected": 0.000280375,
+      "list": "pool",
+      "observed": 0.000303465,
+      "ratio": 1.0824,
+      "status": "measured",
+      "word": "illuminating"
+    },
+    {
+      "count": 106,
+      "expected": 0.001191319,
+      "list": "pool",
+      "observed": 0.000731075,
+      "ratio": 0.6137,
+      "status": "measured",
+      "word": "impactful"
+    },
+    {
+      "count": 2062,
+      "expected": 0.012154552,
+      "list": "pool",
+      "observed": 0.014221474,
+      "ratio": 1.1701,
+      "status": "measured",
+      "word": "importantly"
+    },
+    {
+      "count": 1210,
+      "expected": 0.004482516,
+      "list": "pool",
+      "observed": 0.008345288,
+      "ratio": 1.8617,
+      "status": "measured",
+      "word": "inherent"
+    },
+    {
+      "count": 1149,
+      "expected": 0.011716704,
+      "list": "pool",
+      "observed": 0.007924575,
+      "ratio": 0.6763,
+      "status": "measured",
+      "word": "innovative"
+    },
+    {
+      "count": 27,
+      "expected": 0.000508735,
+      "list": "pool",
+      "observed": 0.000186217,
+      "ratio": 0.366,
+      "status": "measured",
+      "word": "insightful"
+    },
+    {
+      "count": 448,
+      "expected": 0.003643754,
+      "list": "pool",
+      "observed": 0.003089826,
+      "ratio": 0.848,
+      "status": "measured",
+      "word": "integral"
+    },
+    {
+      "count": 86,
+      "expected": 0.001355583,
+      "list": "pool",
+      "observed": 0.000593136,
+      "ratio": 0.4376,
+      "status": "measured",
+      "word": "intriguing"
+    },
+    {
+      "count": 2247,
+      "expected": 0.009524191,
+      "list": "pool",
+      "observed": 0.015497407,
+      "ratio": 1.6272,
+      "status": "measured",
+      "word": "landscape"
+    },
+    {
+      "count": 372,
+      "expected": 0.002845617,
+      "list": "pool",
+      "observed": 0.002565659,
+      "ratio": 0.9016,
+      "status": "measured",
+      "word": "leverage"
+    },
+    {
+      "count": 345,
+      "expected": 0.00095119,
+      "list": "pool",
+      "observed": 0.002379442,
+      "ratio": 2.5015,
+      "status": "measured",
+      "word": "leverages"
+    },
+    {
+      "count": 3992,
+      "expected": 0.072655769,
+      "list": "pool",
+      "observed": 0.027532554,
+      "ratio": 0.3789,
+      "status": "measured",
+      "word": "moreover"
+    },
+    {
+      "count": 351,
+      "expected": 0.001805345,
+      "list": "pool",
+      "observed": 0.002420823,
+      "ratio": 1.3409,
+      "status": "measured",
+      "word": "navigate"
+    },
+    {
+      "count": 453,
+      "expected": 0.001504961,
+      "list": "pool",
+      "observed": 0.00312431,
+      "ratio": 2.076,
+      "status": "measured",
+      "word": "navigating"
+    },
+    {
+      "count": 29,
+      "expected": 0.000200434,
+      "list": "pool",
+      "observed": 0.000200011,
+      "ratio": 0.9979,
+      "status": "measured",
+      "word": "nuance"
+    },
+    {
+      "count": 71,
+      "expected": 0.00074393,
+      "list": "pool",
+      "observed": 0.000489682,
+      "ratio": 0.6582,
+      "status": "measured",
+      "word": "nuances"
+    },
+    {
+      "count": 3464,
+      "expected": 0.004807593,
+      "list": "pool",
+      "observed": 0.023890973,
+      "ratio": 4.9694,
+      "status": "measured",
+      "word": "offering"
+    },
+    {
+      "count": 144,
+      "expected": 0.002712,
+      "list": "pool",
+      "observed": 0.000993158,
+      "ratio": 0.3662,
+      "status": "measured",
+      "word": "paramount"
+    },
+    {
+      "count": 69,
+      "expected": 0.000613036,
+      "list": "pool",
+      "observed": 0.000475888,
+      "ratio": 0.7763,
+      "status": "measured",
+      "word": "pinpoint"
+    },
+    {
+      "count": 85,
+      "expected": 0.000371815,
+      "list": "pool",
+      "observed": 0.000586239,
+      "ratio": 1.5767,
+      "status": "measured",
+      "word": "poised"
+    },
+    {
+      "count": 900,
+      "expected": 0.004064626,
+      "list": "pool",
+      "observed": 0.006207239,
+      "ratio": 1.5271,
+      "status": "measured",
+      "word": "profound"
+    },
+    {
+      "count": 368,
+      "expected": 0.001191359,
+      "list": "pool",
+      "observed": 0.002538071,
+      "ratio": 2.1304,
+      "status": "measured",
+      "word": "profoundly"
+    },
+    {
+      "count": 11346,
+      "expected": 0.057409174,
+      "list": "pool",
+      "observed": 0.078252593,
+      "ratio": 1.3631,
+      "status": "measured",
+      "word": "promising"
+    },
+    {
+      "count": 15,
+      "expected": 0.000122832,
+      "list": "pool",
+      "observed": 0.000103454,
+      "ratio": 0.8422,
+      "status": "measured",
+      "word": "reaffirm"
+    },
+    {
+      "count": 13,
+      "expected": 0.000147851,
+      "list": "pool",
+      "observed": 8.966e-05,
+      "ratio": 0.6064,
+      "status": "measured",
+      "word": "realms"
+    },
+    {
+      "count": 951,
+      "expected": 0.008305294,
+      "list": "pool",
+      "observed": 0.006558983,
+      "ratio": 0.7897,
+      "status": "measured",
+      "word": "remarkable"
+    },
+    {
+      "count": 548,
+      "expected": 0.005364264,
+      "list": "pool",
+      "observed": 0.003779519,
+      "ratio": 0.7046,
+      "status": "measured",
+      "word": "remarkably"
+    },
+    {
+      "count": 13,
+      "expected": 9.5596e-05,
+      "list": "pool",
+      "observed": 8.966e-05,
+      "ratio": 0.9379,
+      "status": "measured",
+      "word": "resonate"
+    },
+    {
+      "count": 24,
+      "expected": 0.000385747,
+      "list": "pool",
+      "observed": 0.000165526,
+      "ratio": 0.4291,
+      "status": "measured",
+      "word": "revolutionize"
+    },
+    {
+      "count": 33,
+      "expected": 0.000232652,
+      "list": "pool",
+      "observed": 0.000227599,
+      "ratio": 0.9783,
+      "status": "measured",
+      "word": "revolutionizing"
+    },
+    {
+      "count": 7609,
+      "expected": 0.022133704,
+      "list": "pool",
+      "observed": 0.052478757,
+      "ratio": 2.371,
+      "status": "measured",
+      "word": "robust"
+    },
+    {
+      "count": 9,
+      "expected": 0.00033313,
+      "list": "pool",
+      "observed": 6.2072e-05,
+      "ratio": 0.1863,
+      "status": "measured",
+      "word": "scrutinize"
+    },
+    {
+      "count": 113,
+      "expected": 0.000431374,
+      "list": "pool",
+      "observed": 0.000779353,
+      "ratio": 1.8067,
+      "status": "measured",
+      "word": "seamless"
+    },
+    {
+      "count": 232,
+      "expected": 0.005867774,
+      "list": "pool",
+      "observed": 0.001600088,
+      "ratio": 0.2727,
+      "status": "measured",
+      "word": "shed"
+    },
+    {
+      "count": 1,
+      "list": "pool",
+      "status": "rare",
+      "word": "spearhead"
+    },
+    {
+      "count": 149,
+      "expected": 0.00055415,
+      "list": "pool",
+      "observed": 0.001027643,
+      "ratio": 1.8545,
+      "status": "measured",
+      "word": "strategically"
+    },
+    {
+      "count": 135,
+      "expected": 0.000573617,
+      "list": "pool",
+      "observed": 0.000931086,
+      "ratio": 1.6232,
+      "status": "measured",
+      "word": "streamline"
+    },
+    {
+      "count": 59,
+      "expected": 0.000319094,
+      "list": "pool",
+      "observed": 0.000406919,
+      "ratio": 1.2752,
+      "status": "measured",
+      "word": "streamlining"
+    },
+    {
+      "count": 8132,
+      "expected": 0.017420602,
+      "list": "pool",
+      "observed": 0.056085853,
+      "ratio": 3.2195,
+      "status": "measured",
+      "word": "substantial"
+    },
+    {
+      "count": 5016,
+      "expected": 0.008717575,
+      "list": "pool",
+      "observed": 0.034595012,
+      "ratio": 3.9684,
+      "status": "measured",
+      "word": "substantially"
+    },
+    {
+      "count": 2808,
+      "expected": 0.009907721,
+      "list": "pool",
+      "observed": 0.019366586,
+      "ratio": 1.9547,
+      "status": "measured",
+      "word": "synergistic"
+    },
+    {
+      "count": 807,
+      "expected": 0.002571287,
+      "list": "pool",
+      "observed": 0.005565824,
+      "ratio": 2.1646,
+      "status": "measured",
+      "word": "synergy"
+    },
+    {
+      "count": 6934,
+      "expected": 0.018097431,
+      "list": "pool",
+      "observed": 0.047823328,
+      "ratio": 2.6425,
+      "status": "measured",
+      "word": "thereby"
+    },
+    {
+      "count": 441,
+      "expected": 0.000876922,
+      "list": "pool",
+      "observed": 0.003041547,
+      "ratio": 3.4684,
+      "status": "measured",
+      "word": "transformative"
+    },
+    {
+      "count": 744,
+      "expected": 0.003896238,
+      "list": "pool",
+      "observed": 0.005131318,
+      "ratio": 1.317,
+      "status": "measured",
+      "word": "uncover"
+    },
+    {
+      "count": 256,
+      "expected": 0.001306235,
+      "list": "pool",
+      "observed": 0.001765615,
+      "ratio": 1.3517,
+      "status": "measured",
+      "word": "uncovering"
+    },
+    {
+      "count": 96,
+      "expected": 0.000467081,
+      "list": "pool",
+      "observed": 0.000662105,
+      "ratio": 1.4175,
+      "status": "measured",
+      "word": "unlock"
+    },
+    {
+      "count": 22,
+      "expected": 0.000318655,
+      "list": "pool",
+      "observed": 0.000151733,
+      "ratio": 0.4762,
+      "status": "measured",
+      "word": "unparalleled"
+    },
+    {
+      "count": 415,
+      "expected": 0.006406893,
+      "list": "pool",
+      "observed": 0.002862227,
+      "ratio": 0.4467,
+      "status": "measured",
+      "word": "unprecedented"
+    },
+    {
+      "count": 109,
+      "expected": 0.00150513,
+      "list": "pool",
+      "observed": 0.000751766,
+      "ratio": 0.4995,
+      "status": "measured",
+      "word": "unravel"
+    },
+    {
+      "count": 189,
+      "expected": 0.000914382,
+      "list": "pool",
+      "observed": 0.00130352,
+      "ratio": 1.4256,
+      "status": "measured",
+      "word": "unraveling"
+    },
+    {
+      "count": 2750,
+      "expected": 0.019074025,
+      "list": "pool",
+      "observed": 0.018966564,
+      "ratio": 0.9944,
+      "status": "measured",
+      "word": "valuable"
+    },
+    {
+      "count": 1507,
+      "expected": 0.004534018,
+      "list": "pool",
+      "observed": 0.010393677,
+      "ratio": 2.2924,
+      "status": "measured",
+      "word": "versatile"
+    },
+    {
+      "count": 13,
+      "expected": 0.000134146,
+      "list": "pool",
+      "observed": 8.966e-05,
+      "ratio": 0.6684,
+      "status": "measured",
+      "word": "vibrant"
+    },
+    {
+      "count": 1386,
+      "expected": 0.018333437,
+      "list": "pool",
+      "observed": 0.009559148,
+      "ratio": 0.5214,
+      "status": "measured",
+      "word": "vital"
+    }
+  ]
+}

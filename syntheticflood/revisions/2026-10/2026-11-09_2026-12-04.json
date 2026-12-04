@@ -1,0 +1,1324 @@
+{
+  "cohort": "2026-10",
+  "earlier": {
+    "file": "syntheticflood/readings/2026-10/2026-11-09.json",
+    "lag_months": 1,
+    "sha256": "84f39403501787f6cd6354c38d1429a7bc7476d54de53892729443ce1dd26387",
+    "wordlist": "wordlist-v3"
+  },
+  "later": {
+    "file": "syntheticflood/readings/2026-10/2026-12-04.json",
+    "lag_months": 2,
+    "sha256": "f5b38378fd2f86d1e2693f83c66ab61b5b5421188994355b5d5d276f34d4b9c3",
+    "wordlist": "wordlist-v3"
+  },
+  "moved": [],
+  "rule": {
+    "band": 1.1,
+    "id": "revision-v1",
+    "min_count": 50
+  },
+  "schema": "syntheticflood-revision-v1",
+  "total": {
+    "earlier": 154632,
+    "growth": 1.0954,
+    "later": 169383
+  },
+  "words": [
+    {
+      "drift": 0.9901,
+      "earlier": 5510,
+      "later": 5976,
+      "list": "fixed",
+      "status": "held",
+      "word": "additionally"
+    },
+    {
+      "earlier": 5,
+      "later": 5,
+      "list": "fixed",
+      "status": "thin",
+      "word": "boasts"
+    },
+    {
+      "earlier": 12,
+      "later": 14,
+      "list": "fixed",
+      "status": "thin",
+      "word": "commendable"
+    },
+    {
+      "drift": 1.0025,
+      "earlier": 8372,
+      "later": 9194,
+      "list": "fixed",
+      "status": "held",
+      "word": "comprehensive"
+    },
+    {
+      "drift": 0.988,
+      "earlier": 4014,
+      "later": 4344,
+      "list": "fixed",
+      "status": "held",
+      "word": "crucial"
+    },
+    {
+      "earlier": 25,
+      "later": 27,
+      "list": "fixed",
+      "status": "thin",
+      "word": "delve"
+    },
+    {
+      "earlier": 4,
+      "later": 3,
+      "list": "fixed",
+      "status": "thin",
+      "word": "delved"
+    },
+    {
+      "earlier": 37,
+      "later": 42,
+      "list": "fixed",
+      "status": "thin",
+      "word": "delves"
+    },
+    {
+      "earlier": 10,
+      "later": 10,
+      "list": "fixed",
+      "status": "thin",
+      "word": "delving"
+    },
+    {
+      "drift": 0.9626,
+      "earlier": 2260,
+      "later": 2383,
+      "list": "fixed",
+      "status": "held",
+      "word": "elucidate"
+    },
+    {
+      "drift": 0.9449,
+      "earlier": 457,
+      "later": 473,
+      "list": "fixed",
+      "status": "held",
+      "word": "elucidates"
+    },
+    {
+      "drift": 0.9739,
+      "earlier": 763,
+      "later": 814,
+      "list": "fixed",
+      "status": "held",
+      "word": "elucidating"
+    },
+    {
+      "drift": 1.0181,
+      "earlier": 1589,
+      "later": 1772,
+      "list": "fixed",
+      "status": "held",
+      "word": "emphasizing"
+    },
+    {
+      "drift": 1.0112,
+      "earlier": 1096,
+      "later": 1214,
+      "list": "fixed",
+      "status": "held",
+      "word": "encompassing"
+    },
+    {
+      "drift": 0.9721,
+      "earlier": 4963,
+      "later": 5285,
+      "list": "fixed",
+      "status": "held",
+      "word": "enhancing"
+    },
+    {
+      "drift": 0.982,
+      "earlier": 12967,
+      "later": 13949,
+      "list": "fixed",
+      "status": "held",
+      "word": "exhibited"
+    },
+    {
+      "drift": 0.9959,
+      "earlier": 451,
+      "later": 492,
+      "list": "fixed",
+      "status": "held",
+      "word": "fostering"
+    },
+    {
+      "drift": 0.961,
+      "earlier": 228,
+      "later": 240,
+      "list": "fixed",
+      "status": "held",
+      "word": "garnered"
+    },
+    {
+      "earlier": 32,
+      "later": 32,
+      "list": "fixed",
+      "status": "thin",
+      "word": "groundbreaking"
+    },
+    {
+      "drift": 0.9762,
+      "earlier": 6545,
+      "later": 6999,
+      "list": "fixed",
+      "status": "held",
+      "word": "highlighting"
+    },
+    {
+      "drift": 0.9736,
+      "earlier": 8815,
+      "later": 9401,
+      "list": "fixed",
+      "status": "held",
+      "word": "insights"
+    },
+    {
+      "drift": 0.9748,
+      "earlier": 1417,
+      "later": 1513,
+      "list": "fixed",
+      "status": "held",
+      "word": "interplay"
+    },
+    {
+      "earlier": 17,
+      "later": 19,
+      "list": "fixed",
+      "status": "thin",
+      "word": "intricacies"
+    },
+    {
+      "drift": 0.9644,
+      "earlier": 337,
+      "later": 356,
+      "list": "fixed",
+      "status": "held",
+      "word": "intricate"
+    },
+    {
+      "drift": 0.97,
+      "earlier": 64,
+      "later": 68,
+      "list": "fixed",
+      "status": "held",
+      "word": "invaluable"
+    },
+    {
+      "drift": 0.9533,
+      "earlier": 1199,
+      "later": 1252,
+      "list": "fixed",
+      "status": "held",
+      "word": "leveraging"
+    },
+    {
+      "drift": 1.0184,
+      "earlier": 199,
+      "later": 222,
+      "list": "fixed",
+      "status": "held",
+      "word": "meticulous"
+    },
+    {
+      "earlier": 22,
+      "later": 24,
+      "list": "fixed",
+      "status": "thin",
+      "word": "meticulously"
+    },
+    {
+      "drift": 0.9841,
+      "earlier": 628,
+      "later": 677,
+      "list": "fixed",
+      "status": "held",
+      "word": "multifaceted"
+    },
+    {
+      "drift": 0.9672,
+      "earlier": 5620,
+      "later": 5954,
+      "list": "fixed",
+      "status": "held",
+      "word": "notably"
+    },
+    {
+      "drift": 1.0849,
+      "earlier": 276,
+      "later": 328,
+      "list": "fixed",
+      "status": "held",
+      "word": "noteworthy"
+    },
+    {
+      "drift": 0.9876,
+      "earlier": 281,
+      "later": 304,
+      "list": "fixed",
+      "status": "held",
+      "word": "nuanced"
+    },
+    {
+      "drift": 0.9717,
+      "earlier": 1692,
+      "later": 1801,
+      "list": "fixed",
+      "status": "held",
+      "word": "pivotal"
+    },
+    {
+      "earlier": 41,
+      "later": 44,
+      "list": "fixed",
+      "status": "thin",
+      "word": "realm"
+    },
+    {
+      "drift": 0.9499,
+      "earlier": 74,
+      "later": 77,
+      "list": "fixed",
+      "status": "held",
+      "word": "seamlessly"
+    },
+    {
+      "drift": 0.9623,
+      "earlier": 74,
+      "later": 78,
+      "list": "fixed",
+      "status": "held",
+      "word": "showcase"
+    },
+    {
+      "earlier": 24,
+      "later": 25,
+      "list": "fixed",
+      "status": "thin",
+      "word": "showcased"
+    },
+    {
+      "earlier": 43,
+      "later": 45,
+      "list": "fixed",
+      "status": "thin",
+      "word": "showcases"
+    },
+    {
+      "drift": 0.9428,
+      "earlier": 61,
+      "later": 63,
+      "list": "fixed",
+      "status": "held",
+      "word": "showcasing"
+    },
+    {
+      "drift": 0.9651,
+      "earlier": 280,
+      "later": 296,
+      "list": "fixed",
+      "status": "held",
+      "word": "surpassing"
+    },
+    {
+      "earlier": 8,
+      "later": 8,
+      "list": "fixed",
+      "status": "thin",
+      "word": "tapestry"
+    },
+    {
+      "drift": 0.9775,
+      "earlier": 2106,
+      "later": 2255,
+      "list": "fixed",
+      "status": "held",
+      "word": "underscore"
+    },
+    {
+      "drift": 0.9859,
+      "earlier": 125,
+      "later": 135,
+      "list": "fixed",
+      "status": "held",
+      "word": "underscored"
+    },
+    {
+      "drift": 1.0105,
+      "earlier": 1544,
+      "later": 1709,
+      "list": "fixed",
+      "status": "held",
+      "word": "underscores"
+    },
+    {
+      "drift": 0.9871,
+      "earlier": 1772,
+      "later": 1916,
+      "list": "fixed",
+      "status": "held",
+      "word": "underscoring"
+    },
+    {
+      "drift": 0.9538,
+      "earlier": 201,
+      "later": 210,
+      "list": "fixed",
+      "status": "held",
+      "word": "unveiling"
+    },
+    {
+      "earlier": 3,
+      "later": 3,
+      "list": "fixed",
+      "status": "thin",
+      "word": "unwavering"
+    },
+    {
+      "drift": 1.0023,
+      "earlier": 51143,
+      "later": 56151,
+      "list": "controls",
+      "status": "held",
+      "word": "analysis"
+    },
+    {
+      "drift": 1.0107,
+      "earlier": 53342,
+      "later": 59058,
+      "list": "controls",
+      "status": "held",
+      "word": "associated"
+    },
+    {
+      "drift": 0.9814,
+      "earlier": 17358,
+      "later": 18661,
+      "list": "controls",
+      "status": "held",
+      "word": "cells"
+    },
+    {
+      "drift": 1.0208,
+      "earlier": 44627,
+      "later": 49902,
+      "list": "controls",
+      "status": "held",
+      "word": "clinical"
+    },
+    {
+      "drift": 0.9986,
+      "earlier": 29361,
+      "later": 32116,
+      "list": "controls",
+      "status": "held",
+      "word": "compared"
+    },
+    {
+      "drift": 1.004,
+      "earlier": 37878,
+      "later": 41658,
+      "list": "controls",
+      "status": "held",
+      "word": "data"
+    },
+    {
+      "drift": 0.9927,
+      "earlier": 26738,
+      "later": 29076,
+      "list": "controls",
+      "status": "held",
+      "word": "increased"
+    },
+    {
+      "drift": 1.0209,
+      "earlier": 9054,
+      "later": 10125,
+      "list": "controls",
+      "status": "held",
+      "word": "measured"
+    },
+    {
+      "drift": 1.0161,
+      "earlier": 59042,
+      "later": 65718,
+      "list": "controls",
+      "status": "held",
+      "word": "methods"
+    },
+    {
+      "drift": 1.0002,
+      "earlier": 29184,
+      "later": 31975,
+      "list": "controls",
+      "status": "held",
+      "word": "model"
+    },
+    {
+      "drift": 1.0197,
+      "earlier": 11747,
+      "later": 13121,
+      "list": "controls",
+      "status": "held",
+      "word": "outcome"
+    },
+    {
+      "drift": 1.0172,
+      "earlier": 40049,
+      "later": 44626,
+      "list": "controls",
+      "status": "held",
+      "word": "patients"
+    },
+    {
+      "drift": 1.0112,
+      "earlier": 75066,
+      "later": 83147,
+      "list": "controls",
+      "status": "held",
+      "word": "results"
+    },
+    {
+      "drift": 1.0101,
+      "earlier": 27902,
+      "later": 30871,
+      "list": "controls",
+      "status": "held",
+      "word": "risk"
+    },
+    {
+      "drift": 1.0163,
+      "earlier": 31322,
+      "later": 34869,
+      "list": "controls",
+      "status": "held",
+      "word": "treatment"
+    },
+    {
+      "drift": 1.0079,
+      "earlier": 22289,
+      "later": 24608,
+      "list": "controls",
+      "status": "held",
+      "word": "years"
+    },
+    {
+      "drift": 0.9939,
+      "earlier": 8973,
+      "later": 9769,
+      "list": "controls",
+      "status": "held",
+      "word": "samples"
+    },
+    {
+      "drift": 1.0085,
+      "earlier": 17371,
+      "later": 19189,
+      "list": "controls",
+      "status": "held",
+      "word": "groups"
+    },
+    {
+      "drift": 1.0208,
+      "earlier": 10371,
+      "later": 11597,
+      "list": "controls",
+      "status": "held",
+      "word": "cases"
+    },
+    {
+      "drift": 1.0187,
+      "earlier": 19494,
+      "later": 21753,
+      "list": "controls",
+      "status": "held",
+      "word": "performed"
+    },
+    {
+      "earlier": 13,
+      "later": 13,
+      "list": "pool",
+      "status": "thin",
+      "word": "adept"
+    },
+    {
+      "drift": 0.9825,
+      "earlier": 695,
+      "later": 748,
+      "list": "pool",
+      "status": "held",
+      "word": "advancements"
+    },
+    {
+      "drift": 0.9746,
+      "earlier": 1731,
+      "later": 1848,
+      "list": "pool",
+      "status": "held",
+      "word": "advancing"
+    },
+    {
+      "drift": 0.9909,
+      "earlier": 749,
+      "later": 813,
+      "list": "pool",
+      "status": "held",
+      "word": "align"
+    },
+    {
+      "drift": 0.9549,
+      "earlier": 348,
+      "later": 364,
+      "list": "pool",
+      "status": "held",
+      "word": "aligns"
+    },
+    {
+      "drift": 0.9784,
+      "earlier": 432,
+      "later": 463,
+      "list": "pool",
+      "status": "held",
+      "word": "amplify"
+    },
+    {
+      "drift": 0.9859,
+      "earlier": 50,
+      "later": 54,
+      "list": "pool",
+      "status": "held",
+      "word": "bolster"
+    },
+    {
+      "earlier": 22,
+      "later": 24,
+      "list": "pool",
+      "status": "thin",
+      "word": "bolstering"
+    },
+    {
+      "earlier": 4,
+      "later": 4,
+      "list": "pool",
+      "status": "thin",
+      "word": "captivating"
+    },
+    {
+      "drift": 0.9357,
+      "earlier": 200,
+      "later": 205,
+      "list": "pool",
+      "status": "held",
+      "word": "catalyze"
+    },
+    {
+      "drift": 0.9914,
+      "earlier": 1152,
+      "later": 1251,
+      "list": "pool",
+      "status": "held",
+      "word": "comprehensively"
+    },
+    {
+      "drift": 0.9636,
+      "earlier": 2124,
+      "later": 2242,
+      "list": "pool",
+      "status": "held",
+      "word": "consequently"
+    },
+    {
+      "drift": 1.0024,
+      "earlier": 3347,
+      "later": 3675,
+      "list": "pool",
+      "status": "held",
+      "word": "critically"
+    },
+    {
+      "drift": 0.9557,
+      "earlier": 64,
+      "later": 67,
+      "list": "pool",
+      "status": "held",
+      "word": "cultivate"
+    },
+    {
+      "drift": 1.0732,
+      "earlier": 376,
+      "later": 442,
+      "list": "pool",
+      "status": "held",
+      "word": "cutting"
+    },
+    {
+      "drift": 0.9596,
+      "earlier": 469,
+      "later": 493,
+      "list": "pool",
+      "status": "held",
+      "word": "delineate"
+    },
+    {
+      "drift": 0.9853,
+      "earlier": 227,
+      "later": 245,
+      "list": "pool",
+      "status": "held",
+      "word": "delineates"
+    },
+    {
+      "drift": 0.9825,
+      "earlier": 7056,
+      "later": 7594,
+      "list": "pool",
+      "status": "held",
+      "word": "diverse"
+    },
+    {
+      "drift": 0.9844,
+      "earlier": 6642,
+      "later": 7162,
+      "list": "pool",
+      "status": "held",
+      "word": "dynamic"
+    },
+    {
+      "drift": 0.9868,
+      "earlier": 173,
+      "later": 187,
+      "list": "pool",
+      "status": "held",
+      "word": "elevate"
+    },
+    {
+      "drift": 0.9988,
+      "earlier": 7974,
+      "later": 8724,
+      "list": "pool",
+      "status": "held",
+      "word": "elevated"
+    },
+    {
+      "drift": 0.9632,
+      "earlier": 254,
+      "later": 268,
+      "list": "pool",
+      "status": "held",
+      "word": "elevating"
+    },
+    {
+      "earlier": 5,
+      "later": 5,
+      "list": "pool",
+      "status": "thin",
+      "word": "embark"
+    },
+    {
+      "drift": 0.9883,
+      "earlier": 109,
+      "later": 118,
+      "list": "pool",
+      "status": "held",
+      "word": "empower"
+    },
+    {
+      "drift": 1.009,
+      "earlier": 95,
+      "later": 105,
+      "list": "pool",
+      "status": "held",
+      "word": "empowering"
+    },
+    {
+      "drift": 1.0189,
+      "earlier": 267,
+      "later": 298,
+      "list": "pool",
+      "status": "held",
+      "word": "encompass"
+    },
+    {
+      "drift": 1.0516,
+      "earlier": 316,
+      "later": 364,
+      "list": "pool",
+      "status": "held",
+      "word": "encompasses"
+    },
+    {
+      "earlier": 34,
+      "later": 36,
+      "list": "pool",
+      "status": "thin",
+      "word": "endeavor"
+    },
+    {
+      "drift": 1.0071,
+      "earlier": 155,
+      "later": 171,
+      "list": "pool",
+      "status": "held",
+      "word": "enduring"
+    },
+    {
+      "drift": 0.9764,
+      "earlier": 7386,
+      "later": 7900,
+      "list": "pool",
+      "status": "held",
+      "word": "enhance"
+    },
+    {
+      "drift": 0.9618,
+      "earlier": 3641,
+      "later": 3836,
+      "list": "pool",
+      "status": "held",
+      "word": "enhances"
+    },
+    {
+      "drift": 0.9741,
+      "earlier": 194,
+      "later": 207,
+      "list": "pool",
+      "status": "held",
+      "word": "enrich"
+    },
+    {
+      "drift": 1.0033,
+      "earlier": 10109,
+      "later": 11110,
+      "list": "pool",
+      "status": "held",
+      "word": "essential"
+    },
+    {
+      "drift": 1.0205,
+      "earlier": 1545,
+      "later": 1727,
+      "list": "pool",
+      "status": "held",
+      "word": "evolving"
+    },
+    {
+      "drift": 0.9947,
+      "earlier": 3550,
+      "later": 3868,
+      "list": "pool",
+      "status": "held",
+      "word": "facilitate"
+    },
+    {
+      "drift": 0.9493,
+      "earlier": 1506,
+      "later": 1566,
+      "list": "pool",
+      "status": "held",
+      "word": "facilitates"
+    },
+    {
+      "drift": 0.9602,
+      "earlier": 1833,
+      "later": 1928,
+      "list": "pool",
+      "status": "held",
+      "word": "facilitating"
+    },
+    {
+      "drift": 0.9726,
+      "earlier": 8825,
+      "later": 9402,
+      "list": "pool",
+      "status": "held",
+      "word": "furthermore"
+    },
+    {
+      "drift": 0.9625,
+      "earlier": 129,
+      "later": 136,
+      "list": "pool",
+      "status": "held",
+      "word": "harness"
+    },
+    {
+      "drift": 0.953,
+      "earlier": 273,
+      "later": 285,
+      "list": "pool",
+      "status": "held",
+      "word": "harnessing"
+    },
+    {
+      "earlier": 44,
+      "later": 52,
+      "list": "pool",
+      "status": "thin",
+      "word": "heighten"
+    },
+    {
+      "drift": 0.9823,
+      "earlier": 579,
+      "later": 623,
+      "list": "pool",
+      "status": "held",
+      "word": "holistic"
+    },
+    {
+      "drift": 0.9402,
+      "earlier": 134,
+      "later": 138,
+      "list": "pool",
+      "status": "held",
+      "word": "illuminate"
+    },
+    {
+      "earlier": 33,
+      "later": 38,
+      "list": "pool",
+      "status": "thin",
+      "word": "illuminates"
+    },
+    {
+      "earlier": 46,
+      "later": 45,
+      "list": "pool",
+      "status": "thin",
+      "word": "illuminating"
+    },
+    {
+      "drift": 1.0018,
+      "earlier": 113,
+      "later": 124,
+      "list": "pool",
+      "status": "held",
+      "word": "impactful"
+    },
+    {
+      "drift": 0.9685,
+      "earlier": 2218,
+      "later": 2353,
+      "list": "pool",
+      "status": "held",
+      "word": "importantly"
+    },
+    {
+      "drift": 0.9557,
+      "earlier": 1344,
+      "later": 1407,
+      "list": "pool",
+      "status": "held",
+      "word": "inherent"
+    },
+    {
+      "drift": 0.9665,
+      "earlier": 1347,
+      "later": 1426,
+      "list": "pool",
+      "status": "held",
+      "word": "innovative"
+    },
+    {
+      "earlier": 32,
+      "later": 36,
+      "list": "pool",
+      "status": "thin",
+      "word": "insightful"
+    },
+    {
+      "drift": 1.0033,
+      "earlier": 505,
+      "later": 555,
+      "list": "pool",
+      "status": "held",
+      "word": "integral"
+    },
+    {
+      "drift": 0.9898,
+      "earlier": 95,
+      "later": 103,
+      "list": "pool",
+      "status": "held",
+      "word": "intriguing"
+    },
+    {
+      "drift": 0.991,
+      "earlier": 2408,
+      "later": 2614,
+      "list": "pool",
+      "status": "held",
+      "word": "landscape"
+    },
+    {
+      "drift": 0.9585,
+      "earlier": 421,
+      "later": 442,
+      "list": "pool",
+      "status": "held",
+      "word": "leverage"
+    },
+    {
+      "drift": 0.9329,
+      "earlier": 412,
+      "later": 421,
+      "list": "pool",
+      "status": "held",
+      "word": "leverages"
+    },
+    {
+      "drift": 0.967,
+      "earlier": 4374,
+      "later": 4633,
+      "list": "pool",
+      "status": "held",
+      "word": "moreover"
+    },
+    {
+      "drift": 0.9756,
+      "earlier": 422,
+      "later": 451,
+      "list": "pool",
+      "status": "held",
+      "word": "navigate"
+    },
+    {
+      "drift": 0.9984,
+      "earlier": 502,
+      "later": 549,
+      "list": "pool",
+      "status": "held",
+      "word": "navigating"
+    },
+    {
+      "earlier": 32,
+      "later": 36,
+      "list": "pool",
+      "status": "thin",
+      "word": "nuance"
+    },
+    {
+      "drift": 1.0825,
+      "earlier": 70,
+      "later": 83,
+      "list": "pool",
+      "status": "held",
+      "word": "nuances"
+    },
+    {
+      "drift": 0.9703,
+      "earlier": 3866,
+      "later": 4109,
+      "list": "pool",
+      "status": "held",
+      "word": "offering"
+    },
+    {
+      "drift": 1.0029,
+      "earlier": 142,
+      "later": 156,
+      "list": "pool",
+      "status": "held",
+      "word": "paramount"
+    },
+    {
+      "drift": 0.9394,
+      "earlier": 69,
+      "later": 71,
+      "list": "pool",
+      "status": "held",
+      "word": "pinpoint"
+    },
+    {
+      "drift": 0.9615,
+      "earlier": 94,
+      "later": 99,
+      "list": "pool",
+      "status": "held",
+      "word": "poised"
+    },
+    {
+      "drift": 1.0158,
+      "earlier": 985,
+      "later": 1096,
+      "list": "pool",
+      "status": "held",
+      "word": "profound"
+    },
+    {
+      "drift": 0.9671,
+      "earlier": 421,
+      "later": 446,
+      "list": "pool",
+      "status": "held",
+      "word": "profoundly"
+    },
+    {
+      "drift": 0.9703,
+      "earlier": 12349,
+      "later": 13125,
+      "list": "pool",
+      "status": "held",
+      "word": "promising"
+    },
+    {
+      "earlier": 13,
+      "later": 14,
+      "list": "pool",
+      "status": "thin",
+      "word": "reaffirm"
+    },
+    {
+      "earlier": 13,
+      "later": 14,
+      "list": "pool",
+      "status": "thin",
+      "word": "realms"
+    },
+    {
+      "drift": 0.9568,
+      "earlier": 1019,
+      "later": 1068,
+      "list": "pool",
+      "status": "held",
+      "word": "remarkable"
+    },
+    {
+      "drift": 0.9749,
+      "earlier": 633,
+      "later": 676,
+      "list": "pool",
+      "status": "held",
+      "word": "remarkably"
+    },
+    {
+      "earlier": 13,
+      "later": 15,
+      "list": "pool",
+      "status": "thin",
+      "word": "resonate"
+    },
+    {
+      "earlier": 32,
+      "later": 33,
+      "list": "pool",
+      "status": "thin",
+      "word": "revolutionize"
+    },
+    {
+      "earlier": 34,
+      "later": 37,
+      "list": "pool",
+      "status": "thin",
+      "word": "revolutionizing"
+    },
+    {
+      "drift": 0.9768,
+      "earlier": 8298,
+      "later": 8879,
+      "list": "pool",
+      "status": "held",
+      "word": "robust"
+    },
+    {
+      "earlier": 14,
+      "later": 16,
+      "list": "pool",
+      "status": "thin",
+      "word": "scrutinize"
+    },
+    {
+      "drift": 0.9533,
+      "earlier": 113,
+      "later": 118,
+      "list": "pool",
+      "status": "held",
+      "word": "seamless"
+    },
+    {
+      "drift": 0.9567,
+      "earlier": 250,
+      "later": 262,
+      "list": "pool",
+      "status": "held",
+      "word": "shed"
+    },
+    {
+      "earlier": 0,
+      "later": 0,
+      "list": "pool",
+      "status": "thin",
+      "word": "spearhead"
+    },
+    {
+      "drift": 0.992,
+      "earlier": 150,
+      "later": 163,
+      "list": "pool",
+      "status": "held",
+      "word": "strategically"
+    },
+    {
+      "drift": 0.961,
+      "earlier": 152,
+      "later": 160,
+      "list": "pool",
+      "status": "held",
+      "word": "streamline"
+    },
+    {
+      "drift": 0.9489,
+      "earlier": 76,
+      "later": 79,
+      "list": "pool",
+      "status": "held",
+      "word": "streamlining"
+    },
+    {
+      "drift": 1.0249,
+      "earlier": 8280,
+      "later": 9296,
+      "list": "pool",
+      "status": "held",
+      "word": "substantial"
+    },
+    {
+      "drift": 1.007,
+      "earlier": 5006,
+      "later": 5522,
+      "list": "pool",
+      "status": "held",
+      "word": "substantially"
+    },
+    {
+      "drift": 0.9529,
+      "earlier": 3011,
+      "later": 3143,
+      "list": "pool",
+      "status": "held",
+      "word": "synergistic"
+    },
+    {
+      "drift": 0.953,
+      "earlier": 889,
+      "later": 928,
+      "list": "pool",
+      "status": "held",
+      "word": "synergy"
+    },
+    {
+      "drift": 0.9695,
+      "earlier": 7504,
+      "later": 7969,
+      "list": "pool",
+      "status": "held",
+      "word": "thereby"
+    },
+    {
+      "drift": 0.9634,
+      "earlier": 542,
+      "later": 572,
+      "list": "pool",
+      "status": "held",
+      "word": "transformative"
+    },
+    {
+      "drift": 0.9628,
+      "earlier": 787,
+      "later": 830,
+      "list": "pool",
+      "status": "held",
+      "word": "uncover"
+    },
+    {
+      "drift": 0.9827,
+      "earlier": 301,
+      "later": 324,
+      "list": "pool",
+      "status": "held",
+      "word": "uncovering"
+    },
+    {
+      "drift": 0.9359,
+      "earlier": 119,
+      "later": 122,
+      "list": "pool",
+      "status": "held",
+      "word": "unlock"
+    },
+    {
+      "earlier": 40,
+      "later": 42,
+      "list": "pool",
+      "status": "thin",
+      "word": "unparalleled"
+    },
+    {
+      "drift": 0.9453,
+      "earlier": 479,
+      "later": 496,
+      "list": "pool",
+      "status": "held",
+      "word": "unprecedented"
+    },
+    {
+      "drift": 0.9831,
+      "earlier": 117,
+      "later": 126,
+      "list": "pool",
+      "status": "held",
+      "word": "unravel"
+    },
+    {
+      "drift": 0.9921,
+      "earlier": 196,
+      "later": 213,
+      "list": "pool",
+      "status": "held",
+      "word": "unraveling"
+    },
+    {
+      "drift": 0.9961,
+      "earlier": 3205,
+      "later": 3497,
+      "list": "pool",
+      "status": "held",
+      "word": "valuable"
+    },
+    {
+      "drift": 0.9384,
+      "earlier": 1470,
+      "later": 1511,
+      "list": "pool",
+      "status": "held",
+      "word": "versatile"
+    },
+    {
+      "earlier": 12,
+      "later": 13,
+      "list": "pool",
+      "status": "thin",
+      "word": "vibrant"
+    },
+    {
+      "drift": 0.9951,
+      "earlier": 1467,
+      "later": 1599,
+      "list": "pool",
+      "status": "held",
+      "word": "vital"
+    }
+  ]
+}
