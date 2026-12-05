@@ -44,9 +44,11 @@ def test_month_minus_crosses_the_year():
 def test_due_tonight_on_the_committed_tree():
     """On the committed record: 2026-09 has its M+2 on wordlist-v3
     (2026-11-08), 2026-08 lies before the first cohort, so only 2026-10 at
-    M+1 is due in November; in December all three lags fall due."""
+    M+1 is due in November. The December run of 2026-12-04 has read all
+    three lags (`syntheticflood/readings/*/2026-12-04.json`), so nothing is
+    due again in that month — the test used to pin the night before it."""
     assert monthly.due(ROOT, "2026-11-09") in (["2026-10"], [])
-    assert monthly.due(ROOT, "2026-12-03")[:1] == ["2026-09"]
+    assert monthly.due(ROOT, "2026-12-03") == []
 
 
 def test_due_skips_baseline_years_and_cohorts_before_the_first(tmp_path):
