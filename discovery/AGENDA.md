@@ -50,7 +50,8 @@ RUNNING (any time: RETIRED).*
 - **2026-12-02:** nothing due (Wednesday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to The Catalogue's Memory (AUDIT part 2).
 - **2026-12-04:** nothing due (Friday; no pass ran on 2026-12-03); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight no step had a gate-free action: held, no fetch. The focus waits on the review, The Catalogue's Memory on its GO (`REQUESTS.md` 2026-12-01), every other candidate on its own request; ISO week 49's exposé went to The Catalogue's Memory on 2026-11-30, so the next new exposé is open from Monday 2026-12-07. The Synthetic Flood monthly workflow (4th of the month, 03:17 UTC) had landed no reading at pass time (no `syntheticflood/readings/2026-10/` or `2026-11/` file newer than 2026-11-09); a delay of hours is the platform's norm, so it is noted, not asked.
 - **2026-12-05:** nothing due (Saturday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to The Synthetic Flood (first value read, M+3); the next new exposé is open from Monday 2026-12-07.
-- **Updated:** 2026-12-05 (pass)
+- **2026-12-06:** nothing due (Sunday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight no step had a gate-free action: held, no fetch. Newest memory-hole reading (2026-12-04): 29 entries, 0 abstentions, no verdicts due. This ISO week's exposé was used on 2026-11-30; the next new exposé is open from Monday 2026-12-07.
+- **Updated:** 2026-12-06 (pass)
 
 ## Next
 
