@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "bytes": 260,
+      "file": "planetary/snapshots/2026-12-07/GE.RUE.HHZ/availability-2026-12-06.txt",
+      "http_status": 200,
+      "retrieved_at": "2026-12-07T21:47:02+00:00",
+      "sha256": "64746a97e9f19e3785e6e0090de8453a9811392483541887b040946323571791",
+      "url": "https://geofon.gfz.de/fdsnws/availability/1/query?net=GE&sta=RUE&loc=--&cha=HHZ&start=2026-12-06T00:00:00&end=2026-12-07T00:00:00&show=latestupdate&format=text"
+    },
+    {
+      "bytes": 912,
+      "file": "planetary/snapshots/2026-12-07/GE.RUE.HHZ/extent.txt",
+      "http_status": 200,
+      "retrieved_at": "2026-12-07T21:47:04+00:00",
+      "sha256": "f887b404670853f36e68277a5c370d355aa8394d1f7dc6330e1a0e318848faf6",
+      "url": "https://geofon.gfz.de/fdsnws/availability/1/extent?net=GE&sta=RUE&loc=--&cha=HHZ&show=latestupdate&format=text"
+    },
+    {
+      "bytes": 701,
+      "file": "planetary/snapshots/2026-12-07/GE.RUE.HHZ/wfcatalog-2026-12-06.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-07T21:47:05+00:00",
+      "sha256": "8704d861a67f98f929ffca7c72d146ba5fce527fd73cd730e208fe410758c75b",
+      "url": "https://geofon.gfz.de/eidaws/wfcatalog/1/query?network=GE&station=RUE&location=--&channel=HHZ&start=2026-12-06&end=2026-12-07&include=sample"
+    }
+  ],
+  "run_date": "2026-12-07"
+}
