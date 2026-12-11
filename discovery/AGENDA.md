@@ -51,7 +51,8 @@ RUNNING (any time: RETIRED).*
 - **2026-12-04:** nothing due (Friday; no pass ran on 2026-12-03); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight no step had a gate-free action: held, no fetch. The focus waits on the review, The Catalogue's Memory on its GO (`REQUESTS.md` 2026-12-01), every other candidate on its own request; ISO week 49's exposé went to The Catalogue's Memory on 2026-11-30, so the next new exposé is open from Monday 2026-12-07. The Synthetic Flood monthly workflow (4th of the month, 03:17 UTC) had landed no reading at pass time (no `syntheticflood/readings/2026-10/` or `2026-11/` file newer than 2026-11-09); a delay of hours is the platform's norm, so it is noted, not asked.
 - **2026-12-05:** nothing due (Saturday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to The Synthetic Flood (first value read, M+3); the next new exposé is open from Monday 2026-12-07.
 - **2026-12-06:** nothing due (Sunday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight no step had a gate-free action: held, no fetch. Newest memory-hole reading (2026-12-04): 29 entries, 0 abstentions, no verdicts due. This ISO week's exposé was used on 2026-11-30; the next new exposé is open from Monday 2026-12-07.
-- **Updated:** 2026-12-06 (pass)
+- **2026-12-11:** nothing due (Friday; no pass on main since 2026-12-06); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Newest memory-hole reading (2026-12-07): 25 entries, 0 abstentions, no verdicts due. Tonight's step went to a new exposé (The Open Door, ISO week 50).
+- **Updated:** 2026-12-11 (pass)
 
 ## Next
 
@@ -372,6 +373,16 @@ RUNNING (any time: RETIRED).*
 - **Stage now:** AUDIT complete; **GO for V0 asked** (`REQUESTS.md` 2026-12-01, updated 2026-12-02). Silence is not a GO.
 - **Next step:** none without the gate. Nothing more to the UK, EU or FR hosts. If a pass ever has a free night: a second organisations reading (one request) adds a day to the counter — only if the maintainer's answer makes it part of V0, not as drift.
 - **Updated:** 2026-12-02 (pass)
+
+### The Open Door — how long a public host's stated stance toward automated clients stays as read
+
+- **Stage:** EXPOSÉ 2026-12-11 (`docs/2026-12-11-kandidat-the-open-door.md`), the exposé of ISO week 50. Question: how
+  long the stance a public host expresses in its `robots.txt` stays as read, and when it moves (silently, stepwise,
+  in stages) — per host and day, the file only, never the host's enforcement. Own evidence, no fetch: two same-host
+  pairs of committed files are byte-identical (`afterlife/probes/2026-10-30/pubmed/robots.txt` = `2026-11-27/…` = `syntheticflood/probes/2026-10-18/pubmed/robots.txt`, 178 B; `cataloguememory/probes/2026-12-01/us/` = `2026-12-02/us/`, 157 B) — but the PubMed file calls itself a "back-end server version", so it is a server default, not a considered stance; the AUDIT must fix a rule for that distinction first. Neighbours: the Data Provenance Initiative's longitudinal robots audit of ~14 000 corpus domains (arXiv:2407.14933; year-scale, snapshot dates, not a per-host daily series — whether it runs continuously is the AUDIT's first question), RFC 9309 (the grammar), commercial crawler-name lists (read, not used), the Wayback Machine (CDX query reset once, reachability open). Four fetches, nothing kept.
+- **Gate:** AUDIT needs none; V0 needs the maintainer's GO.
+- **Next step:** AUDIT (neighbours proven, the 23 existing files classified before new values are seen, one request per outer-set host, probes under `openedoor/probes/<date>/`) on a night no earlier candidate has a due step.
+- **Updated:** 2026-12-11 (pass)
 
 ## Running instruments — findings
 
