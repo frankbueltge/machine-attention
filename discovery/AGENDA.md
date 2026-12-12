@@ -51,7 +51,8 @@ RUNNING (any time: RETIRED).*
 - **2026-12-04:** nothing due (Friday; no pass ran on 2026-12-03); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight no step had a gate-free action: held, no fetch. The focus waits on the review, The Catalogue's Memory on its GO (`REQUESTS.md` 2026-12-01), every other candidate on its own request; ISO week 49's exposé went to The Catalogue's Memory on 2026-11-30, so the next new exposé is open from Monday 2026-12-07. The Synthetic Flood monthly workflow (4th of the month, 03:17 UTC) had landed no reading at pass time (no `syntheticflood/readings/2026-10/` or `2026-11/` file newer than 2026-11-09); a delay of hours is the platform's norm, so it is noted, not asked.
 - **2026-12-05:** nothing due (Saturday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to The Synthetic Flood (first value read, M+3); the next new exposé is open from Monday 2026-12-07.
 - **2026-12-06:** nothing due (Sunday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight no step had a gate-free action: held, no fetch. Newest memory-hole reading (2026-12-04): 29 entries, 0 abstentions, no verdicts due. This ISO week's exposé was used on 2026-11-30; the next new exposé is open from Monday 2026-12-07.
-- **Updated:** 2026-12-06 (pass)
+- **2026-12-12:** nothing due (Saturday; no pass ran 2026-12-07 to 2026-12-11); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to a new exposé (The First Magnitude, ISO week 50).
+- **Updated:** 2026-12-12 (pass)
 
 ## Next
 
@@ -372,6 +373,22 @@ RUNNING (any time: RETIRED).*
 - **Stage now:** AUDIT complete; **GO for V0 asked** (`REQUESTS.md` 2026-12-01, updated 2026-12-02). Silence is not a GO.
 - **Next step:** none without the gate. Nothing more to the UK, EU or FR hosts. If a pass ever has a free night: a second organisations reading (one request) adds a day to the counter — only if the maintainer's answer makes it part of V0, not as drift.
 - **Updated:** 2026-12-02 (pass)
+
+### The First Magnitude — how far the first published magnitude lies from the one the catalogue keeps
+
+- **Stage:** EXPOSÉ 2026-12-12 (`docs/2026-12-12-kandidat-the-first-magnitude.md`), the exposé of ISO week 50.
+  Question: the distance from the first public magnitude of an earthquake to the catalogue's last one, the time it
+  takes to settle, the `automatic` → `reviewed` change, disappearance, and magnitude-type changes, per catalogue ×
+  class × month. **First question of the AUDIT:** whether the source's detail view already carries earlier solutions
+  with their numbers — then no daylight remains and the answer is No-Go. Robots pre-screen (7 requests, nothing kept):
+  the US catalogue host has no `robots.txt` (404), its 2.5-day summary feed answered 200 (24 514 B, 34 entries);
+  **the European portal bars its event interface** (`/fdsnws/event/1/query*`, `count*`) for every agent — not read;
+  the other European centre bars only image and doc paths. Disclosed: one count request went to an interface whose
+  terms had not yet been read. Neighbours named from memory, not fetched.
+- **Gate:** AUDIT needs none; V0 needs the maintainer's GO.
+- **Next step:** AUDIT on a night when no earlier candidate has a step due — terms and licence first, then two
+  detail views (one `automatic`, one `reviewed`), feed size and cadence, neighbours with links.
+- **Updated:** 2026-12-12 (pass)
 
 ## Running instruments — findings
 
