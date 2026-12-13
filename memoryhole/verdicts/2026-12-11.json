@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-11",
+  "source_reading": "memoryhole/readings/2026-12-11.json",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "memoryhole-classify-routine-v1",
+  "cap": 40,
+  "estimated": true,
+  "unclassified_at_cap": 0,
+  "verdicts": [
+    {
+      "before_sha256": "b42a3b5bb7623bcbd271e61f92e87c82b9469de6b2ad70146ac365fe3889c654",
+      "type": "none_of_these",
+      "confidence": "high",
+      "estimated": true
+    },
+    {
+      "before_sha256": "ce92d47a974dad26ec63e2a0dd9b7eee213e6f3ddbbfff99fe1d0f78daf90e8c",
+      "type": "none_of_these",
+      "confidence": "high",
+      "estimated": true
+    },
+    {
+      "before_sha256": "149f68372a15019e28fa5110433abd5b8fba1e19ced40ac129a171e56370b380",
+      "type": "none_of_these",
+      "confidence": "high",
+      "estimated": true
+    },
+    {
+      "before_sha256": "2d07203e50278411f9ac151e7653130926998db74520f2224a2cc429e1309bea",
+      "type": "none_of_these",
+      "confidence": "high",
+      "estimated": true
+    },
+    {
+      "before_sha256": "e1bdbbe6adb65cfe779671176375f0a783f9da5628eec60280c03ac4a75386c8",
+      "type": "none_of_these",
+      "confidence": "high",
+      "estimated": true
+    },
+    {
+      "before_sha256": "f67d01051e2643043a41bef27f426653b253c53156129590fe8e51faace223af",
+      "type": "none_of_these",
+      "confidence": "high",
+      "estimated": true
+    }
+  ]
+}

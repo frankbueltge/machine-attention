@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-13",
+ "document": "docs/2026-12-13-the-first-magnitude-audit.md",
+ "entries": [
+  {
+   "bytes": 88994,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/html; charset=utf-8",
+   "file": "firstmagnitude/probes/2026-12-13/usgs/usgs-copyrights.html",
+   "full_sha256": "64bbc06ab451ffd862ec2676c0a6cca9584bfb30b22db92c18607fd33623705f",
+   "http_status": 200,
+   "kept_bytes": 88994,
+   "method": "GET",
+   "name": "usgs-copyrights.html",
+   "note": "Copyrights and credits page: USGS-authored data are U.S. Public Domain",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Cache-Control": "max-age=600, public",
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Sun, 13 Dec 2026 07:32:24 GMT",
+    "Expires": "Sun, 19 Nov 1978 05:00:00 GMT",
+    "Last-Modified": "Sun, 13 Dec 2026 07:32:22 GMT"
+   },
+   "retrieved_at": "2026-12-13T07:32:22+00:00",
+   "sha256": "64bbc06ab451ffd862ec2676c0a6cca9584bfb30b22db92c18607fd33623705f",
+   "source": "usgs",
+   "truncated": false,
+   "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+  },
+  {
+   "bytes": 12984,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "firstmagnitude/probes/2026-12-13/usgs/feed-doc.html",
+   "full_sha256": "35ed455a1de0b9178ed59db2c73b59b98e59d03ff0c957e2de7894c9c26a2322",
+   "http_status": 200,
+   "kept_bytes": 12984,
+   "method": "GET",
+   "name": "feed-doc.html",
+   "note": "Feed documentation: fields, 'Updated every minute'",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Age": "80821",
+    "Cache-Control": "max-age=86400",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Date": "Sat, 12 Dec 2026 09:05:23 GMT",
+    "Expires": "Sun, 13 Dec 2026 09:05:23 GMT"
+   },
+   "retrieved_at": "2026-12-13T07:32:24+00:00",
+   "sha256": "35ed455a1de0b9178ed59db2c73b59b98e59d03ff0c957e2de7894c9c26a2322",
+   "source": "usgs",
+   "truncated": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php"
+  },
+  {
+   "bytes": 36735,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "firstmagnitude/probes/2026-12-13/usgs/fdsn-event-doc.html",
+   "full_sha256": "82a66b5e710128fb7b09b5965781966af3c60a045c307cc5232cff6d224f093e",
+   "http_status": 200,
+   "kept_bytes": 36735,
+   "method": "GET",
+   "name": "fdsn-event-doc.html",
+   "note": "Event interface documentation: includesuperseded, updatedafter, limit 20000, reviewstatus",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Cache-Control": "public, max-age=60",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Date": "Sun, 13 Dec 2026 07:32:25 GMT",
+    "Expires": "Sun, 13 Dec 2026 07:33:25 GMT",
+    "Last-Modified": "Sun, 13 Dec 2026 07:32:25 GMT"
+   },
+   "retrieved_at": "2026-12-13T07:32:24+00:00",
+   "sha256": "82a66b5e710128fb7b09b5965781966af3c60a045c307cc5232cff6d224f093e",
+   "source": "usgs",
+   "truncated": false,
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/"
+  },
+  {
+   "bytes": 43278,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json; charset=utf-8",
+   "file": "firstmagnitude/probes/2026-12-13/usgs/summary-2.5_day.geojson",
+   "full_sha256": "3956bf2b7bce1490134a0e0a712ea82b64251465321597dc55b1d4e52fdb932b",
+   "http_status": 200,
+   "kept_bytes": 43278,
+   "method": "GET",
+   "name": "summary-2.5_day.geojson",
+   "note": "61 entries at 2026-12-13 ~07:51 UTC; the expos\u00e9's feed was 34 entries on 2026-12-12",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Age": "56",
+    "Cache-Control": "public, max-age=60",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Sun, 13 Dec 2026 07:31:38 GMT",
+    "Expires": "Sun, 13 Dec 2026 07:32:38 GMT",
+    "Last-Modified": "Sun, 13 Dec 2026 07:31:38 GMT"
+   },
+   "retrieved_at": "2026-12-13T07:32:34+00:00",
+   "sha256": "3956bf2b7bce1490134a0e0a712ea82b64251465321597dc55b1d4e52fdb932b",
+   "source": "usgs",
+   "truncated": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson"
+  },
+  {
+   "bytes": 23893,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json; charset=utf-8",
+   "file": "firstmagnitude/probes/2026-12-13/usgs/detail-automatic-nc75477451.geojson",
+   "full_sha256": "cf7301fdfe84282addf4bbf9ad9f4382f641ba9a6b242423169ba82fad4f7b14",
+   "http_status": 200,
+   "kept_bytes": 23893,
+   "method": "GET",
+   "name": "detail-automatic-nc75477451.geojson",
+   "note": "detail feed, event with status automatic; current products only",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Cache-Control": "public, max-age=60",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Sun, 13 Dec 2026 07:32:41 GMT",
+    "Expires": "Sun, 13 Dec 2026 07:33:41 GMT",
+    "Last-Modified": "Sun, 13 Dec 2026 07:32:41 GMT"
+   },
+   "retrieved_at": "2026-12-13T07:32:41+00:00",
+   "sha256": "cf7301fdfe84282addf4bbf9ad9f4382f641ba9a6b242423169ba82fad4f7b14",
+   "source": "usgs",
+   "truncated": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477451.geojson"
+  },
+  {
+   "bytes": 4606,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json; charset=utf-8",
+   "file": "firstmagnitude/probes/2026-12-13/usgs/detail-reviewed-us7000u5ti.geojson",
+   "full_sha256": "2643e4d9006c5db77be6ac7ce77fd0d686366ec63afe1b696179ee1e6e37867d",
+   "http_status": 200,
+   "kept_bytes": 4606,
+   "method": "GET",
+   "name": "detail-reviewed-us7000u5ti.geojson",
+   "note": "detail feed, event with status reviewed",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Cache-Control": "public, max-age=60",
+    "Content-Length": "4606",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Sun, 13 Dec 2026 07:32:41 GMT",
+    "Expires": "Sun, 13 Dec 2026 07:33:41 GMT",
+    "Last-Modified": "Sun, 13 Dec 2026 07:32:41 GMT"
+   },
+   "retrieved_at": "2026-12-13T07:32:41+00:00",
+   "sha256": "2643e4d9006c5db77be6ac7ce77fd0d686366ec63afe1b696179ee1e6e37867d",
+   "source": "usgs",
+   "truncated": false,
+   "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5ti.geojson"
+  },
+  {
+   "bytes": 4484,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json; charset=utf-8",
+   "file": "firstmagnitude/probes/2026-12-13/usgs/fdsn-superseded-us7000u5ti.geojson",
+   "full_sha256": "b839c23feaf398ad3d78279f5d38318e9758aa915a65f2f83fb5607bd7e4a104",
+   "http_status": 200,
+   "kept_bytes": 4484,
+   "method": "GET",
+   "name": "fdsn-superseded-us7000u5ti.geojson",
+   "note": "event interface, includesuperseded=true; identical products to the detail feed (one contributor, no superseded version)",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Cache-Control": "public, max-age=60",
+    "Content-Length": "4484",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Sun, 13 Dec 2026 07:32:42 GMT",
+    "Expires": "Sun, 13 Dec 2026 07:33:42 GMT",
+    "Last-Modified": "Sun, 13 Dec 2026 07:32:42 GMT"
+   },
+   "retrieved_at": "2026-12-13T07:32:41+00:00",
+   "sha256": "b839c23feaf398ad3d78279f5d38318e9758aa915a65f2f83fb5607bd7e4a104",
+   "source": "usgs",
+   "truncated": false,
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ti&format=geojson&includesuperseded=true"
+  },
+  {
+   "bytes": 34045,
+   "client": "standard-library client, one attempt, no retry",
+   "content_type": "application/json; charset=utf-8",
+   "file": "firstmagnitude/probes/2026-12-13/usgs/fdsn-superseded-nc75477451.geojson",
+   "full_sha256": "8705fc1a56663e0e2404e0b5b3b96bd036a3158f8fea142d744ed186408c27c3",
+   "http_status": 200,
+   "kept_bytes": 34045,
+   "method": "GET",
+   "name": "fdsn-superseded-nc75477451.geojson",
+   "note": "event interface, includesuperseded=true; carries a superseded automatic solution of one contributor (2.97) that the detail feed does not",
+   "request_headers": {
+    "User-Agent": "machine-attention/0.1 (https://github.com/frankbueltge/machine-attention; public research practice)"
+   },
+   "response_headers": {
+    "Cache-Control": "public, max-age=60",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Sun, 13 Dec 2026 07:32:48 GMT",
+    "Expires": "Sun, 13 Dec 2026 07:33:48 GMT",
+    "Last-Modified": "Sun, 13 Dec 2026 07:32:48 GMT"
+   },
+   "retrieved_at": "2026-12-13T07:32:47+00:00",
+   "sha256": "8705fc1a56663e0e2404e0b5b3b96bd036a3158f8fea142d744ed186408c27c3",
+   "source": "usgs",
+   "truncated": false,
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75477451&format=geojson&includesuperseded=true"
+  }
+ ],
+ "project": "firstmagnitude",
+ "requests": 8,
+ "stage": "AUDIT"
+}
