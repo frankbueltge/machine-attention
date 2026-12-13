@@ -52,7 +52,8 @@ RUNNING (any time: RETIRED).*
 - **2026-12-05:** nothing due (Saturday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to The Synthetic Flood (first value read, M+3); the next new exposé is open from Monday 2026-12-07.
 - **2026-12-06:** nothing due (Sunday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight no step had a gate-free action: held, no fetch. Newest memory-hole reading (2026-12-04): 29 entries, 0 abstentions, no verdicts due. This ISO week's exposé was used on 2026-11-30; the next new exposé is open from Monday 2026-12-07.
 - **2026-12-12:** nothing due (Saturday; no pass ran 2026-12-07 to 2026-12-11); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. Tonight's step went to a new exposé (The First Magnitude, ISO week 50).
-- **Updated:** 2026-12-12 (pass)
+- **2026-12-13:** nothing due (Sunday); `REQUESTS.md` (2026-11-16) unanswered, nothing in the instrument changes. ISO week 50's exposé was used 2026-12-12, so tonight's step went to The First Magnitude (AUDIT part 1). Memory-hole: reading 2026-12-11 had 6 abstentions (cookie-banner text), all classified `none_of_these` in `memoryhole/verdicts/2026-12-11.json`.
+- **Updated:** 2026-12-13 (pass)
 
 ## Next
 
@@ -376,7 +377,7 @@ RUNNING (any time: RETIRED).*
 
 ### The First Magnitude — how far the first published magnitude lies from the one the catalogue keeps
 
-- **Stage:** EXPOSÉ 2026-12-12 (`docs/2026-12-12-kandidat-the-first-magnitude.md`), the exposé of ISO week 50.
+- **Stage:** AUDIT part 1 done 2026-12-13 (`docs/2026-12-13-the-first-magnitude-audit.md`, 8 probes in `firstmagnitude/probes/2026-12-13/`; licence U.S. public domain, no robots file, no rate stated). **Finding:** the detail view carries only each contributor's current solution, but `includesuperseded=true` on the event interface returns superseded ones with number and time (nn 2.97 automatic → 2.99 reviewed) — so not No-Go, but narrower: the daylight left is the *preferred* number the feed showed at a time, its settling and disappearance. Recommendation so far: part 2, US catalogue only. EXPOSÉ 2026-12-12 (`docs/2026-12-12-kandidat-the-first-magnitude.md`), the exposé of ISO week 50.
   Question: the distance from the first public magnitude of an earthquake to the catalogue's last one, the time it
   takes to settle, the `automatic` → `reviewed` change, disappearance, and magnitude-type changes, per catalogue ×
   class × month. **First question of the AUDIT:** whether the source's detail view already carries earlier solutions
@@ -386,9 +387,8 @@ RUNNING (any time: RETIRED).*
   the other European centre bars only image and doc paths. Disclosed: one count request went to an interface whose
   terms had not yet been read. Neighbours named from memory, not fetched.
 - **Gate:** AUDIT needs none; V0 needs the maintainer's GO.
-- **Next step:** AUDIT on a night when no earlier candidate has a step due — terms and licence first, then two
-  detail views (one `automatic`, one `reviewed`), feed size and cadence, neighbours with links.
-- **Updated:** 2026-12-12 (pass)
+- **Next step:** AUDIT part 2 on a night with no due step — retention of superseded products on old events, deleted events (`includedeleted`), two feed readings hours apart (share of `automatic` entries that change), neighbours with links; then recommendation and, only then, a request for V0.
+- **Updated:** 2026-12-13 (pass)
 
 ## Running instruments — findings
 

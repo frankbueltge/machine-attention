@@ -2703,6 +2703,7 @@ def check(root: Path) -> list[str]:
     check_snapshots(root, "computeground/probes", problems, registry_files, False)
     check_snapshots(root, "afterlife/probes", problems, registry_files, False)
     check_snapshots(root, "cataloguememory/probes", problems, registry_files, False)
+    check_snapshots(root, "firstmagnitude/probes", problems, registry_files, False)
 
     check_retired(root, problems)
 
