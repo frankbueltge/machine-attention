@@ -167,7 +167,7 @@
       },
       "money": {
         "fsc": {
-          "as_of": "2026-11",
+          "as_of": "2026-12",
           "boundary_years": "2024,2025,2026",
           "cells": [
             {
@@ -211,15 +211,15 @@
               "t1": null
             }
           ],
-          "flows": 365,
-          "flows_counted": 286,
+          "flows": 366,
+          "flows_counted": 287,
           "pages": [
-            "interval/snapshots/2026-11-30/fts/AFG/fsc-2024_2025_2026-p001.json",
-            "interval/snapshots/2026-11-30/fts/AFG/fsc-2024_2025_2026-p002.json"
+            "interval/snapshots/2026-12-14/fts/AFG/fsc-2024_2025_2026-p001.json",
+            "interval/snapshots/2026-12-14/fts/AFG/fsc-2024_2025_2026-p002.json"
           ],
           "pages_sha256": [
-            "b36f60de4b7809bee092caa7d67cb040982c032fc8a71ecfec1f184718c71dd9",
-            "e03d4fa995230841f74bb1ea757e83ad26242c6829a7ad2dd6e020e610d6323f"
+            "cbdd8468aee833a7edb9eb3d8d3619a81b2a66a370e95df9f2a8ea349d93d59d",
+            "998e2502690f399e4c0693adb360ac31f3609b38c78cef9bc0412ead02669dda"
           ],
           "status": "read"
         },
@@ -268,43 +268,43 @@
               "t1": null
             }
           ],
-          "flows": 3071,
-          "flows_counted": 2286,
+          "flows": 3081,
+          "flows_counted": 2296,
           "pages": [
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p001.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p002.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p003.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p004.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p005.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p006.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p007.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p008.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p009.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p010.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p011.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p012.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p013.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p014.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p015.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2024_2025_2026-p016.json"
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p001.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p002.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p003.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p004.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p005.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p006.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p007.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p008.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p009.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p010.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p011.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p012.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p013.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p014.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p015.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2024_2025_2026-p016.json"
           ],
           "pages_sha256": [
-            "411affec5a4bb57d3b6412241825d6856156e772ec93dbf6f03725b0194fd959",
-            "5d2f99424886e8c22b5096f65f55c80fe789d41e684db8e84c0863fa6c07ab6c",
-            "10c4aba40fbd0701b9557d4ee816db89a687c4c084a124ebd7faa43918ddaa04",
-            "70a41dbf9613f64a4603298861d37fd476d1c70195c73d5146fb0c03f6a284f1",
-            "1659cff3ed9748bc758ae00fcc07ee9ce2de5d9dc4689ace4a7032e4182a8c2f",
-            "9c061276baab537b65825f9227877109b784ae55f29ad272d4e1c781327cbb64",
-            "bd287ed6caf1037a97a6ed180925c89847fb4c6efa939aad3579a4ee5b42ea75",
-            "4d0edfb4fdc134fdbdbf64707298fa3fc1bbab9e05a33cd0cfe63715ab36dbea",
-            "5d73689bc3153b76df9948634fba4aca771e7e7d5a517a371acd9a476365869a",
-            "5b0b00fa8307a25ed653e5f260148b45ecc618195d8a324bfb14e1a70e40cb48",
-            "fc76b3252aa26a640660c58e40ce4f69952fde185fe02f92fd3e795e66cc2f5c",
-            "56494a76e847c108f6de8979647614cedb594c48bc53b3c60c59ca075bff7f14",
-            "ba2456e98139f388514ad561ec66c806a3a951b9011f201436e50e4ac3e0f1d7",
-            "8e383b5309039fa4b680942b8c59bd80823b317f9da1f81b250a50fd8fc1f68c",
-            "d2cde3479dc4d71fbeadc4698c139f10df7e923f106f87b7cd57d9819a2599a5",
-            "cd7a10a9f130ed08fc3b895a5a4afd90250eeeafd0ff507558c160b8609b91b8"
+            "53483abba2d00ff6fe8dfec0bc22ffdd2b5a69ed98e605f2c9ea95f0cb21cf20",
+            "5dde26dccc0cb1499be4d7789054dcf7d783b74f4db88d4600dbb7c3a1e1baa5",
+            "bda664da14fa82140204d309b84215635ff79b6ff3595364cf7a8b1145a2e663",
+            "81ded18ee3e360de59f16aa698b0fb6882b34a3a02382ad3ef743f51e1012276",
+            "8a067035ab3799beeb03df01dfb5bc8a0ec90fed3eb3da01e3a0b40cf1fd525b",
+            "cf4468d9c491ed591a9856a5008a107c75f40d5f0fc1674ec1565dcbdd25b391",
+            "c70e952b711cb0ba2c24d6cb2a656b465067a975188eb6953497f42ca45c77ed",
+            "4db7ae4413062b386f79f553cf3cc69065788514da4436e0a26aa1b9992b0ed3",
+            "1f37ed3ccc52f5f8c4415e5abce102bdb49c4a47978a2a3be3c0e149f32c9a52",
+            "3b3e96bbb11dec89d5b5cb54655288a191b1b1c8b2ca494ccf72e8eeed6f3497",
+            "9871f908aeec11c6b0d39d1568fef033f42611ea01522f52ba6eaf6c14d6d8e8",
+            "20b2702508a326a0204b1d79fdfb5b922569ba959cece903439df85d3246d8e8",
+            "bac6f83cb27ed08f82320c3daad6019c534ea86cb482a4b3734cda923302bb36",
+            "2ed22a52772796bc0abf79698f4ea6be7a3c88dc0eaef2aa45f986ebefd7cb80",
+            "2c9a05b8e4c69aa7a2f54340313bebde1a8b2931f9ca5fbc85a5550b4bf0a73a",
+            "1cd6b076663f0edb87ddb75693fdea6ceab8bac8464e962ef550746d4522134a"
           ],
           "status": "read"
         }
@@ -332,7 +332,7 @@
       },
       "money": {
         "fsc": {
-          "as_of": "2026-11",
+          "as_of": "2026-12",
           "boundary_years": "2025,2026,2027",
           "cells": [
             {
@@ -351,7 +351,7 @@
               "gap_months": null,
               "half_month": null,
               "k": 3,
-              "open_months": 2,
+              "open_months": 3,
               "status": "open",
               "t1": null
             },
@@ -371,20 +371,20 @@
               "gap_months": null,
               "half_month": null,
               "k": 3,
-              "open_months": 2,
+              "open_months": 3,
               "status": "open",
               "t1": null
             }
           ],
-          "flows": 235,
-          "flows_counted": 185,
+          "flows": 236,
+          "flows_counted": 186,
           "pages": [
-            "interval/snapshots/2026-11-30/fts/AFG/fsc-2025_2026_2027-p001.json",
-            "interval/snapshots/2026-11-30/fts/AFG/fsc-2025_2026_2027-p002.json"
+            "interval/snapshots/2026-12-14/fts/AFG/fsc-2025_2026_2027-p001.json",
+            "interval/snapshots/2026-12-14/fts/AFG/fsc-2025_2026_2027-p002.json"
           ],
           "pages_sha256": [
-            "472f953a8cb0143b535f9433df1dcd7c7c2c4e5760fbd97131e75b2caa4dc0b1",
-            "79efb671637f5aff961bace306638692a72b6fe85682a8ac3c8c312570756eeb"
+            "49086ac0ac75d647084f249382145463edbafe2b3fc1a3fc2b8fb053cee41d7b",
+            "6277043d9aba440fb1ce99e2b5760737e07144042e1af78ff9b22918b44bd9f9"
           ],
           "status": "read"
         },
@@ -433,35 +433,35 @@
               "t1": null
             }
           ],
-          "flows": 2285,
-          "flows_counted": 1750,
+          "flows": 2297,
+          "flows_counted": 1762,
           "pages": [
-            "interval/snapshots/2026-12-07/fts/AFG/total-2025_2026_2027-p001.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2025_2026_2027-p002.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2025_2026_2027-p003.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2025_2026_2027-p004.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2025_2026_2027-p005.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2025_2026_2027-p006.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2025_2026_2027-p007.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2025_2026_2027-p008.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2025_2026_2027-p009.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2025_2026_2027-p010.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2025_2026_2027-p011.json",
-            "interval/snapshots/2026-12-07/fts/AFG/total-2025_2026_2027-p012.json"
+            "interval/snapshots/2026-12-14/fts/AFG/total-2025_2026_2027-p001.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2025_2026_2027-p002.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2025_2026_2027-p003.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2025_2026_2027-p004.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2025_2026_2027-p005.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2025_2026_2027-p006.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2025_2026_2027-p007.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2025_2026_2027-p008.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2025_2026_2027-p009.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2025_2026_2027-p010.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2025_2026_2027-p011.json",
+            "interval/snapshots/2026-12-14/fts/AFG/total-2025_2026_2027-p012.json"
           ],
           "pages_sha256": [
-            "6d44c46c9770a045871bb30b26a93b1e384057051050e9dad168c84303c064ff",
-            "8ab217d420a2ba0c0f77353a8c7e17561f0029982c38b55e616ae454e1c268dd",
-            "31c40899a4145b9dbd367834a224ede7a44b3bf6e27b9070d04f1db2d1cedb1c",
-            "afb4f6fa1f4c04b63d8aae3971198bf33908545bcef790819b08935c57b04162",
-            "c181a219cc39744a81a12f589908140867bbada0d11d5f077b87bd702689aa16",
-            "3211a7688e0a19514979422f974157d3341f31b6f6b064f5d6f015ac7db8d8b8",
-            "f3660124d5e6929a1bd1e3740aca8db9d698389e892b2cb22825c30c5118cdfa",
-            "845198bd721b8001e5966898f21adf7561ba5f6c7d2ca3f23918bb1d7f5b928c",
-            "61c73a2e85bacee8e6c70b5eca2fe34e029328d56bac0142af3174e44154a923",
-            "8f62c506656d93fed9b803a5a3ea0e14f64e7829b60697085daaacaded0439db",
-            "f63c0cdd3ad0f5fe95bc6111209479838b15193873e26d650c12ae53300f9feb",
-            "23f8cbd56a0ac3fdc0002f7f2063d01aa94899816fdb60aadf4d39215481b2a4"
+            "5969eeb680240e9c7659925605b4ac7cf95bd6e50b667996778b79fb6e99c8c4",
+            "46f35512b35406de22fb2e26a179a3e1a99395e6298312ef3f53127678cc7742",
+            "18cdce2cbf93b4f5d5b7ad83c339a837e6ef2aa984c2bd9d8a2fc5e0ac1827f3",
+            "f15f5e21bb09b188a6fff3efd87a33c8f11b5d4285183c3a00efb059ddb5ec3f",
+            "1029a3bc5954af012f2353bbe332bdc4e715812075ad9775039686e707e198d2",
+            "4c6ebe155ce1813fa61a1c3874cefb31698162004102b35f2e5a7c7c4e7f4ebc",
+            "e773e73c087f4bc3f485d8733a2ad04ce8cc0889ac46c9e1148c7d46e4457957",
+            "3db3b7995bdd2301bae07aefddf15ee8da23e922f5deeaa64e8b83e7f9fae225",
+            "1a1deb2e7c13aea0317e327c2d9eac35ef559812ce32ca8c147e50481b89bdb2",
+            "c9b06136d537831af20aff5a05ce12d7e003b6dfb01128f42d244e197bc854ff",
+            "23e620a284a771705a90d4671aa7e9b3e45e071c8ab861075ba80d4d0a414a19",
+            "2dec133f6bd2d6db997642f8754efde4834a7998a82444bbd2fd2ce00a9a4eab"
           ],
           "status": "read"
         }
@@ -1160,15 +1160,15 @@
               "t1": "2026-01"
             }
           ],
-          "flows": 287,
-          "flows_counted": 193,
+          "flows": 286,
+          "flows_counted": 192,
           "pages": [
-            "interval/snapshots/2026-12-07/fts/SOM/fsc-2025_2026-p001.json",
-            "interval/snapshots/2026-12-07/fts/SOM/fsc-2025_2026-p002.json"
+            "interval/snapshots/2026-12-14/fts/SOM/fsc-2025_2026-p001.json",
+            "interval/snapshots/2026-12-14/fts/SOM/fsc-2025_2026-p002.json"
           ],
           "pages_sha256": [
-            "5362888f075048cc5f0be39c0a659502b9f8a4d7039754c7517b6fa36d68d6dd",
-            "00c6f722e78f776c72a117209e001b7794291968e2f9682b68a6e0d299e9f2b1"
+            "ba2c48552f7c2a2ecf1dcd4f233860a1aa0da6ecdfc4fdd8991c5f1db4f9f3cb",
+            "0ef900695617e5d15930b1215975df9d5fd6f435de69cf3de3804ecd4476da83"
           ],
           "status": "read"
         },
@@ -1198,7 +1198,7 @@
             },
             {
               "axis": "firstReportedDate",
-              "baseline_usd": 22425043.0,
+              "baseline_usd": 23123565.5,
               "gap_months": 1,
               "half_month": "2026-05",
               "k": 2,
@@ -1208,7 +1208,7 @@
             },
             {
               "axis": "firstReportedDate",
-              "baseline_usd": 22425043.0,
+              "baseline_usd": 23123565.5,
               "gap_months": 3,
               "half_month": "2026-05",
               "k": 3,
@@ -1217,27 +1217,27 @@
               "t1": "2026-04"
             }
           ],
-          "flows": 1582,
-          "flows_counted": 1098,
+          "flows": 1581,
+          "flows_counted": 1097,
           "pages": [
-            "interval/snapshots/2026-12-07/fts/SOM/total-2025_2026-p001.json",
-            "interval/snapshots/2026-12-07/fts/SOM/total-2025_2026-p002.json",
-            "interval/snapshots/2026-12-07/fts/SOM/total-2025_2026-p003.json",
-            "interval/snapshots/2026-12-07/fts/SOM/total-2025_2026-p004.json",
-            "interval/snapshots/2026-12-07/fts/SOM/total-2025_2026-p005.json",
-            "interval/snapshots/2026-12-07/fts/SOM/total-2025_2026-p006.json",
-            "interval/snapshots/2026-12-07/fts/SOM/total-2025_2026-p007.json",
-            "interval/snapshots/2026-12-07/fts/SOM/total-2025_2026-p008.json"
+            "interval/snapshots/2026-12-14/fts/SOM/total-2025_2026-p001.json",
+            "interval/snapshots/2026-12-14/fts/SOM/total-2025_2026-p002.json",
+            "interval/snapshots/2026-12-14/fts/SOM/total-2025_2026-p003.json",
+            "interval/snapshots/2026-12-14/fts/SOM/total-2025_2026-p004.json",
+            "interval/snapshots/2026-12-14/fts/SOM/total-2025_2026-p005.json",
+            "interval/snapshots/2026-12-14/fts/SOM/total-2025_2026-p006.json",
+            "interval/snapshots/2026-12-14/fts/SOM/total-2025_2026-p007.json",
+            "interval/snapshots/2026-12-14/fts/SOM/total-2025_2026-p008.json"
           ],
           "pages_sha256": [
-            "76103e7e11ea60932681d2acc6a7bacfee9629a405a4980c5a4d0f9bb9c719d2",
-            "8fb2cbd61b018bd292bc77d5cef02342ef3c5eac4689b452772eaefaa03dd03d",
-            "90feae22272eee321bb11c68501b4242c268ce15e352c1799f7424e3cf43be07",
-            "c46de181b601a24448790ce358cb31259de1c69d889a83c48e5f6453de81f554",
-            "9c6bdd1b1269fcd5cc52799c074d1b7de8c4b13aa1af07190a1bfb58b4f25bdb",
-            "5ce88e6e3a82c2d08afa66ae20de6b70a47f9cbd44d5d5c6d7b3bfc47d6ff698",
-            "fc50c23eebd5c32968b04305ff5667ee262cf3d3fc9f8d2d958374f3606a4512",
-            "483e7dc09790fc6197c19c75bdeca4e62d4824712f7e22b73acd45ac3d2fdfa3"
+            "2baf24f76cd79bb0707d26ac73c51d3d8ea93be9e4e5fa9dfe6631acc80f2d95",
+            "2330075e4fb93e6d1183f48268c7aa12a3223c7268b4ab528634d2a4a5ed0645",
+            "776e82f8077ef5602705db2cba614d3b085dcba2ac4118c9eb91c8661a69acc9",
+            "1dc56c25399a05c8f0bba3ed7436969f216f106f63f44ffeae30b3806a4d733e",
+            "6e1f11a10b1a2b293e099ea16588667cf68d92f1f523cc54107f411bdeaee37c",
+            "977ca8603089e19ec367039c7c2c7222abac145d06a1ca54561aa53e43efefb2",
+            "04fb242184c6f6b3780c807e1a0ab3313feee5001ffa3f7a24e5f4805893dc12",
+            "650fc5d6fcdf4d6c63791fb4617c9346b1eb13ae2c582eb2d64264ca7062000b"
           ],
           "status": "read"
         }
@@ -1449,8 +1449,8 @@
       "0.25"
     ]
   },
-  "ipc_sha256": "1f181938737e632490269a2a5e34d5cbf99feabdbf336112695acb2bd3f8665b",
-  "ipc_snapshot": "interval/snapshots/2026-12-07/ipc/ipc_global_national_long.csv",
+  "ipc_sha256": "09a9d51b196b7f1d1e086cf5c9704b3b2acf4c4dcf95b3a1ccf53758ec53b074",
+  "ipc_snapshot": "interval/snapshots/2026-12-14/ipc/ipc_global_national_long.csv",
   "left_censored": {
     "0.05": [
       "AFG",
