@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:13:53Z",
+ "generated_at": "2026-12-16T17:16:59Z",
  "what": "OpenTimestamps anchors for the registers' day manifests. Each manifest carries the SHA-256 of every preserved byte of its night, so one anchor covers the night. Proofs are pending until upgraded; a pending proof is a calendar's promise, a complete one stands on a Bitcoin block alone.",
  "proves": "the manifest's bytes existed no later than the attested block — not that they are true, not that they came from the publisher they name, and not that they did not exist earlier",
  "verify": "ots verify -f <manifest> <proof> — the -f is required because the proof is stored apart from the file it commits to. The Bitcoin side needs a Bitcoin node (--bitcoin-node); a block explorer is a third party, which is the trust an anchor exists to remove",
@@ -7,10 +7,10 @@
  "method": "docs/2026-08-09-opentimestamps-examination.md",
  "counts": {
   "manifests": 349,
-  "complete": 345,
+  "complete": 347,
   "pending": 2,
-  "stamped_this_run": 0,
-  "upgraded_this_run": 0,
+  "stamped_this_run": 2,
+  "upgraded_this_run": 2,
   "failures": 0
  },
  "failures": [],
@@ -1194,7 +1194,6 @@
   {
    "manifest": "interval/snapshots/2026-12-14/manifest.json",
    "sha256": "f43c65dea9e16b94efa229350827557b8fe971873b3907479b635a6deb620776",
-   "upgraded_at": "2026-12-16T02:21:26Z",
    "proof": "anchors/interval/snapshots/2026-12-14/manifest.json.ots",
    "state": "complete",
    "evidence": "bitcoin block(s) 980211, 980236, 980252"
@@ -2028,7 +2027,6 @@
   {
    "manifest": "memoryhole/snapshots/2026-12-13/manifest.json",
    "sha256": "69ee731cc3f0635a431a8c60c9eb59d9bd7f94e8cac83f918bb8d8ed1a580a78",
-   "upgraded_at": "2026-12-16T02:21:42Z",
    "proof": "anchors/memoryhole/snapshots/2026-12-13/manifest.json.ots",
    "state": "complete",
    "evidence": "bitcoin block(s) 980211, 980236, 980252"
@@ -2036,15 +2034,18 @@
   {
    "manifest": "memoryhole/snapshots/2026-12-14/manifest.json",
    "sha256": "6a35e0bed0ae1353353c9cbcc1ab45a908e832d91fbe974e933f30b8f87602ff",
-   "stamped_at": "2026-12-16T02:21:47Z",
+   "upgraded_at": "2026-12-16T17:16:37Z",
    "proof": "anchors/memoryhole/snapshots/2026-12-14/manifest.json.ots",
-   "state": "pending",
-   "evidence": "3 calendar promise(s), no block yet"
+   "state": "complete",
+   "evidence": "bitcoin block(s) 980354, 980392"
   },
   {
    "manifest": "memoryhole/snapshots/2026-12-15/manifest.json",
    "sha256": "420ff5aa44847b3e636ae3a6cb938cf65ba210ab2c19c5e0bcf311c07b419a7e",
-   "state": "unstamped"
+   "stamped_at": "2026-12-16T17:16:39Z",
+   "proof": "anchors/memoryhole/snapshots/2026-12-15/manifest.json.ots",
+   "state": "pending",
+   "evidence": "4 calendar promise(s), no block yet"
   },
   {
    "manifest": "planetary/snapshots/2026-10-15/manifest.json",
@@ -2441,7 +2442,6 @@
   {
    "manifest": "planetary/snapshots/2026-12-13/manifest.json",
    "sha256": "878048fcfc29c93ba98263f5033ff14473f97c3eb520d7e50456e11b4434b9c5",
-   "upgraded_at": "2026-12-16T02:21:57Z",
    "proof": "anchors/planetary/snapshots/2026-12-13/manifest.json.ots",
    "state": "complete",
    "evidence": "bitcoin block(s) 980211, 980236, 980252"
@@ -2449,15 +2449,18 @@
   {
    "manifest": "planetary/snapshots/2026-12-15/manifest.json",
    "sha256": "2c1f3e0b61d721d84b3b0fbd9ccc53174ba07175342e8ad0eac428f6e2821f3d",
-   "stamped_at": "2026-12-16T02:21:58Z",
+   "upgraded_at": "2026-12-16T17:16:55Z",
    "proof": "anchors/planetary/snapshots/2026-12-15/manifest.json.ots",
-   "state": "pending",
-   "evidence": "4 calendar promise(s), no block yet"
+   "state": "complete",
+   "evidence": "bitcoin block(s) 980354, 980379, 980392"
   },
   {
    "manifest": "planetary/snapshots/2026-12-16/manifest.json",
    "sha256": "f76be05b6e30e383c584aad48fd2217ad42fb005dfe9eb5ed30aed1cc807f18a",
-   "state": "unstamped"
+   "stamped_at": "2026-12-16T17:16:57Z",
+   "proof": "anchors/planetary/snapshots/2026-12-16/manifest.json.ots",
+   "state": "pending",
+   "evidence": "4 calendar promise(s), no block yet"
   }
  ]
 }
