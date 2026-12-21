@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-21",
+  "episodes": 9,
+  "grace_months": 3,
+  "http_429": 0,
+  "ipc": {
+    "sha256": "588a2e49fbf1f6d5c9ab43a015784d01949cbcf6b0d5563e6cd4d3e8ec3c58ad",
+    "snapshot": "interval/snapshots/2026-12-21/ipc/ipc_global_national_long.csv",
+    "status": "preserved"
+  },
+  "queries": [
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2020,2021,2022",
+      "country": "AFG",
+      "decision": "frozen",
+      "set": "fsc",
+      "t0": "2021-10",
+      "window_end": "2022-09"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2020,2021,2022",
+      "country": "AFG",
+      "decision": "frozen",
+      "set": "total",
+      "t0": "2021-10",
+      "window_end": "2022-09"
+    },
+    {
+      "basis_day": "2026-12-14",
+      "boundary_years": "2024,2025,2026",
+      "country": "AFG",
+      "decision": "fetch",
+      "outcome": "preserved",
+      "pages": 2,
+      "pages_sha256": [
+        "d7d432ec45a0d2f4e1da68a4f0790d8f41a21981ccb7a0f980d1fc912e496849",
+        "66b6c2c5a47da3e965cdc5cbb86e1e070fb7b41a31bd5d325a7457099dd82605"
+      ],
+      "set": "fsc",
+      "t0": "2025-10",
+      "window_end": "2026-09"
+    },
+    {
+      "basis_day": "2026-12-14",
+      "boundary_years": "2024,2025,2026",
+      "country": "AFG",
+      "decision": "fetch",
+      "outcome": "preserved",
+      "pages": 16,
+      "pages_sha256": [
+        "e35e2df615a54efe79e436084fb54849784c603de84b6c00db9db3888c8c2133",
+        "a7a2f3dcebd530d376b817605ce3a37456819c6faeaef90c6f22684f6476bd76",
+        "fdb75be83ce4294262564741b97949df475355526d8284b8e6ebe7f80cf53449",
+        "05aaa20b249547c3c3c713d52fb9ea6262544e026aaae150e5376dceb4571b62",
+        "01dd1bc304d59f500e5fafe710f508a24b9a755bc4d50c95faf24f1a441ba521",
+        "625b8076ff6bcbf305e11c791b3263c1705ef87cf5a99874e3781d9b7ad1657a",
+        "5a562118894768c6c9b7f7b3283b13b1f41e84ff6783b9cde0af2a19d9fcafc4",
+        "844512f3404889898a24424c5cac2e49f6e4bf67d86a5a418d5463f0c039af79",
+        "2396e30e001a66ac962d68fd6d44a4ad4da96b70dc79a8bf0f8eb5920bdc29f6",
+        "e0b96a18e8198d70743cc193ceb23047fbc56d5a80829a157533203e517ad3f7",
+        "57c5360b844af15d39ef604d38ad9fd29b547e75dfc3740f580c5a79576b95a5",
+        "151094489c1c460fbadb03ca380c8e22935254098fcb9ab3b902d5683e2b74c9",
+        "caae2281437649e47d981d1e9222b9b0c64921ddb5dcf1b1d85a18ad54b8c721",
+        "4dc9053cd42408d52dc6c24faa70201f4f94efaca94f8a28dfa74ab30e230ba9",
+        "e13b72723aee4fdcd0d8ea26959eab0c274d36f6edad0cf1fb532a963a518e59",
+        "b53ef82ceb55d753f950535b4c1d5f22de8e935794a3c35168eed1714e8d834b"
+      ],
+      "set": "total",
+      "t0": "2025-10",
+      "window_end": "2026-09"
+    },
+    {
+      "basis_day": "2026-12-14",
+      "boundary_years": "2025,2026,2027",
+      "country": "AFG",
+      "decision": "fetch",
+      "outcome": "preserved",
+      "pages": 2,
+      "pages_sha256": [
+        "780c4fd8071604b3ef81eccb15ac0a637c2139a69756de98499777bea270da54",
+        "5ddc42d81b48b83c39c08ede76aab3be6402763f46da612cbe12031c1f735c23"
+      ],
+      "set": "fsc",
+      "t0": "2026-09",
+      "window_end": "2027-08"
+    },
+    {
+      "basis_day": "2026-12-14",
+      "boundary_years": "2025,2026,2027",
+      "country": "AFG",
+      "decision": "fetch",
+      "outcome": "preserved",
+      "pages": 12,
+      "pages_sha256": [
+        "f77bd7293e69af3bc46dacccc7eab116253a8b7b133b470578e935a94e265a22",
+        "6450fdc0ee03635056ac0df4466b01842f60955bd5d19146a813498c9a9792ad",
+        "6b52d323dbda523a82d65acc1dcd925ffdf4a9a0bfe815328d46e77d0f929374",
+        "7ca8003ae3661b5e0d842d18bc75e237987b244c9219ebcd33855cee291158d2",
+        "1926f3f44a5e318dbee219086a2b42ed72604f471f43820ce476f69a41d75eaf",
+        "e11959f215b46b3ad19999bffc3128a1c2531a085b838167eee17c809a73abff",
+        "1eda103a5818e39cf9ec991c220124126614fdaeae7f4470d54a3e6b62eda792",
+        "89504713aa5a77963bb11415be08c88e034786572f930b1fb9d630a86d0ce3d2",
+        "06e749f04985b569fd64055806fe67a2e0c1811de7dc67a088934c0bc53a128d",
+        "96c23204dc787728261d9d195acffe05ef0018b2477b82e321ba2d34f45d5c44",
+        "1c6a8cdc28747580bf3d392d478504ca9bc2659b1a8c1020a2d414abe0f1358f",
+        "83b7638dbf417b2461ffa42935b01f18a95d238e25d3b4419f25e9753795afda"
+      ],
+      "set": "total",
+      "t0": "2026-09",
+      "window_end": "2027-08"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2022,2023,2024",
+      "country": "DJI",
+      "decision": "frozen",
+      "set": "fsc",
+      "t0": "2023-04",
+      "window_end": "2024-03"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2022,2023,2024",
+      "country": "DJI",
+      "decision": "frozen",
+      "set": "total",
+      "t0": "2023-04",
+      "window_end": "2024-03"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2022,2023,2024",
+      "country": "SDN",
+      "decision": "frozen",
+      "set": "fsc",
+      "t0": "2023-06",
+      "window_end": "2024-05"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2022,2023,2024",
+      "country": "SDN",
+      "decision": "frozen",
+      "set": "total",
+      "t0": "2023-06",
+      "window_end": "2024-05"
+    },
+    {
+      "basis_day": "2026-10-11",
+      "boundary_years": "2021,2022,2023",
+      "country": "SOM",
+      "decision": "frozen",
+      "set": "fsc",
+      "t0": "2022-03",
+      "window_end": "2023-02"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2021,2022,2023",
+      "country": "SOM",
+      "decision": "frozen",
+      "set": "total",
+      "t0": "2022-03",
+      "window_end": "2023-02"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2023,2024,2025",
+      "country": "SOM",
+      "decision": "frozen",
+      "set": "fsc",
+      "t0": "2024-08",
+      "window_end": "2025-07"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2023,2024,2025",
+      "country": "SOM",
+      "decision": "frozen",
+      "set": "total",
+      "t0": "2024-08",
+      "window_end": "2025-07"
+    },
+    {
+      "basis_day": "2026-12-14",
+      "boundary_years": "2025,2026",
+      "country": "SOM",
+      "decision": "fetch",
+      "outcome": "preserved",
+      "pages": 2,
+      "pages_sha256": [
+        "9ceb54b752236b17e531df70637939b7e190ce8563fbf7cd0a858a820e4686e9",
+        "9b22decc3670118819efcf68bd3f80c0898ec17af3663760544e7b9779aa52f4"
+      ],
+      "set": "fsc",
+      "t0": "2026-01",
+      "window_end": "2026-12"
+    },
+    {
+      "basis_day": "2026-12-14",
+      "boundary_years": "2025,2026",
+      "country": "SOM",
+      "decision": "fetch",
+      "outcome": "preserved",
+      "pages": 8,
+      "pages_sha256": [
+        "b91a8b8e035baef671e8974df980a2a7563978bc0a571cef9bb55bae48ff0a08",
+        "7fbf5f509e992c57e7701dfb2d3b5b24ef9623abe410609dbe20579448d5fadf",
+        "06bdadfe788ce4718a4dba6f81f6a08c24d330a1234500e9f6ab6a5938561bb4",
+        "5922db9c689b0b04d8f3c1ea0f13d635447795637ebbd992581ed1891bef982e",
+        "f8d5b83e52e16cb3b2c63fd348dc4686c4e5ad8e3b838fdefdaaffedef7c5a9c",
+        "836e8e0781ee39c0b2cf5da3851cf27328c56ee42ae692662b8cc8987cc6d246",
+        "a5930cbbe76bf795789db3f4b62c328824cb70e05e02a2c074f7caf8e4624b62",
+        "00bd20c0d875819970b06e40ba0a3b862be8eef4cb4639a7dd9210b4ec562788"
+      ],
+      "set": "total",
+      "t0": "2026-01",
+      "window_end": "2026-12"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2024,2025,2026",
+      "country": "YEM",
+      "decision": "frozen",
+      "set": "fsc",
+      "t0": "2025-06",
+      "window_end": "2026-05"
+    },
+    {
+      "basis_day": "2026-10-12",
+      "boundary_years": "2024,2025,2026",
+      "country": "YEM",
+      "decision": "frozen",
+      "set": "total",
+      "t0": "2025-06",
+      "window_end": "2026-05"
+    }
+  ],
+  "register_sha256": "0bafe36bcf3d9b7a1a45a0b6a5b13c2ddd5093610bc8e232eab0e5ea5c8b186a",
+  "requests": 44,
+  "schema": "interval-reading-v1"
+}
