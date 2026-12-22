@@ -1,0 +1,250 @@
+{
+  "catalogues": [
+    {
+      "box": [
+        51.9,
+        52.9,
+        13.2,
+        14.4
+      ],
+      "catalogue": "ISC",
+      "http_status": 204,
+      "rows": 0,
+      "span": [
+        "2026-12-21",
+        "2026-12-22"
+      ]
+    },
+    {
+      "box": [
+        51.9,
+        52.9,
+        13.2,
+        14.4
+      ],
+      "catalogue": "USGS",
+      "http_status": 200,
+      "rows": 0,
+      "span": [
+        "2026-12-21",
+        "2026-12-22"
+      ]
+    }
+  ],
+  "date": "2026-12-22",
+  "day": "2026-12-21",
+  "detector": {
+    "bin_s": 0.25,
+    "lta_s": 60.0,
+    "min_gap_s": 60.0,
+    "sta_s": 1.0,
+    "trigger_off": 1.5,
+    "trigger_on": 5.0,
+    "version": "stalta-v1"
+  },
+  "excerpt_window_s": [
+    30,
+    60
+  ],
+  "max_excerpts_per_station_day": 4,
+  "publisher": {
+    "availability": {
+      "file": "planetary/snapshots/2026-12-22/GE.RUE.HHZ/availability-2026-12-21.txt",
+      "http_status": 200,
+      "rows": [
+        {
+          "Channel": "HHZ",
+          "Earliest": "2026-12-21T00:00:00.000000Z",
+          "Latest": "2026-12-22T00:00:00.000000Z",
+          "Location": "--",
+          "Network": "GE",
+          "Quality": "D",
+          "SampleRate": "100.0",
+          "Station": "RUE",
+          "Updated": "2026-12-22T05:04:16Z"
+        }
+      ]
+    },
+    "extent": {
+      "file": "planetary/snapshots/2026-12-22/GE.RUE.HHZ/extent.txt",
+      "http_status": 200,
+      "rows": [
+        {
+          "Channel": "HHZ",
+          "Earliest": "2000-01-01T00:33:32.363000Z",
+          "Latest": "2000-02-10T11:50:24.042000Z",
+          "Location": "--",
+          "Network": "GE",
+          "Quality": "D",
+          "Restriction": "OPEN",
+          "SampleRate": "100.0",
+          "Station": "RUE",
+          "TimeSpans": "565",
+          "Updated": "2022-07-26T04:22:01Z"
+        },
+        {
+          "Channel": "HHZ",
+          "Earliest": "2000-06-17T21:17:47.540000Z",
+          "Latest": "2000-12-27T12:29:48.378000Z",
+          "Location": "--",
+          "Network": "GE",
+          "Quality": "D",
+          "Restriction": "OPEN",
+          "SampleRate": "80.0",
+          "Station": "RUE",
+          "TimeSpans": "201",
+          "Updated": "2022-07-26T04:27:31Z"
+        },
+        {
+          "Channel": "HHZ",
+          "Earliest": "2001-01-12T05:36:10.790000Z",
+          "Latest": "2001-01-12T06:04:48.830000Z",
+          "Location": "--",
+          "Network": "GE",
+          "Quality": "D",
+          "Restriction": "OPEN",
+          "SampleRate": "100.0",
+          "Station": "RUE",
+          "TimeSpans": "1",
+          "Updated": "2022-07-28T05:00:57Z"
+        },
+        {
+          "Channel": "HHZ",
+          "Earliest": "2001-02-12T08:26:43.428000Z",
+          "Latest": "2012-03-21T08:32:27.976000Z",
+          "Location": "--",
+          "Network": "GE",
+          "Quality": "D",
+          "Restriction": "OPEN",
+          "SampleRate": "80.0",
+          "Station": "RUE",
+          "TimeSpans": "7191",
+          "Updated": "2022-10-12T14:32:13Z"
+        },
+        {
+          "Channel": "HHZ",
+          "Earliest": "2012-03-21T08:32:28.930000Z",
+          "Latest": "2026-12-22T00:00:00.000000Z",
+          "Location": "--",
+          "Network": "GE",
+          "Quality": "D",
+          "Restriction": "OPEN",
+          "SampleRate": "100.0",
+          "Station": "RUE",
+          "TimeSpans": "51",
+          "Updated": "2026-12-22T05:04:16Z"
+        }
+      ]
+    },
+    "wfcatalog": {
+      "day": {
+        "end_time": "2026-12-22T00:00:00.000Z",
+        "num_gaps": 0,
+        "num_overlaps": 0,
+        "num_records": 19041,
+        "percent_availability": 100,
+        "producer_created": "2026-12-22T05:04:16.084Z",
+        "quality": "D",
+        "sample_rms": 1262.3158294924724,
+        "start_time": "2026-12-21T00:00:00.000Z"
+      },
+      "file": "planetary/snapshots/2026-12-22/GE.RUE.HHZ/wfcatalog-2026-12-21.json",
+      "http_status": 200
+    }
+  },
+  "reingestion": {
+    "compared_with": "planetary/readings/2026-12-21.json",
+    "events": []
+  },
+  "requests": [
+    {
+      "bytes": 9748992,
+      "committed": false,
+      "http_status": 200,
+      "retrieved_at": "2026-12-22T15:48:08+00:00",
+      "sha256": "1187276482cc0fa9532dab145802a894dec4e0bf5674eab4d30ee2ae934aba35",
+      "url": "https://geofon.gfz.de/fdsnws/dataselect/1/query?net=GE&sta=RUE&loc=--&cha=HHZ&start=2026-12-21T00:00:00&end=2026-12-22T00:00:00"
+    },
+    {
+      "bytes": 260,
+      "committed": true,
+      "http_status": 200,
+      "retrieved_at": "2026-12-22T15:48:13+00:00",
+      "sha256": "2db7109ac8188c337606bae34a5cafcc8a8d824dc75f4494fb16e0ee4154957f",
+      "url": "https://geofon.gfz.de/fdsnws/availability/1/query?net=GE&sta=RUE&loc=--&cha=HHZ&start=2026-12-21T00:00:00&end=2026-12-22T00:00:00&show=latestupdate&format=text"
+    },
+    {
+      "bytes": 912,
+      "committed": true,
+      "http_status": 200,
+      "retrieved_at": "2026-12-22T15:48:14+00:00",
+      "sha256": "8cf5bcc7c59a3fba8756a5405c076ad9a65035c465971408a0e783581b82cbbc",
+      "url": "https://geofon.gfz.de/fdsnws/availability/1/extent?net=GE&sta=RUE&loc=--&cha=HHZ&show=latestupdate&format=text"
+    },
+    {
+      "bytes": 701,
+      "committed": true,
+      "http_status": 200,
+      "retrieved_at": "2026-12-22T15:48:15+00:00",
+      "sha256": "ca24b9afd5fee1c150bc4749ed0093e4091ab5470f2858a85f4eeb236b13a71e",
+      "url": "https://geofon.gfz.de/eidaws/wfcatalog/1/query?network=GE&station=RUE&location=--&channel=HHZ&start=2026-12-21&end=2026-12-22&include=sample"
+    },
+    {
+      "bytes": 0,
+      "committed": false,
+      "http_status": 204,
+      "retrieved_at": "2026-12-22T15:48:17+00:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://www.isc.ac.uk/fdsnws/event/1/query?starttime=2026-12-21&endtime=2026-12-22&minlatitude=51.9&maxlatitude=52.9&minlongitude=13.2&maxlongitude=14.4&format=text"
+    },
+    {
+      "bytes": 327,
+      "committed": false,
+      "http_status": 200,
+      "retrieved_at": "2026-12-22T15:48:17+00:00",
+      "sha256": "30fc040f827bdd7da4c4d616935f608b83cc1344fa88f5ad8d97aa632a7c3895",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-21&endtime=2026-12-22&minlatitude=51.9&maxlatitude=52.9&minlongitude=13.2&maxlongitude=14.4"
+    }
+  ],
+  "schema": "planetary-reading-v1",
+  "site": "Rüdersdorf",
+  "station": "GE.RUE..HHZ",
+  "station_day": {
+    "day": "2026-12-21",
+    "doi": "10.14470/TR560404",
+    "excerpts": [],
+    "http_status": 200,
+    "licence": "CC-BY-4.0",
+    "outage": false,
+    "request_sha256": "1187276482cc0fa9532dab145802a894dec4e0bf5674eab4d30ee2ae934aba35",
+    "samples": 8640422,
+    "station": "GE.RUE..HHZ",
+    "strong": [],
+    "top": [
+      {
+        "background_rms": 40.4,
+        "duration_s": 47.25,
+        "onset": "2026-12-21T08:01:31.690000+00:00",
+        "peak_ratio": 13.96,
+        "peak_rms": 1353.2
+      },
+      {
+        "background_rms": 73.4,
+        "duration_s": 83.25,
+        "onset": "2026-12-21T11:17:34.190000+00:00",
+        "peak_ratio": 13.67,
+        "peak_rms": 1839.7
+      },
+      {
+        "background_rms": 77.5,
+        "duration_s": 2.5,
+        "onset": "2026-12-21T12:13:10.940000+00:00",
+        "peak_ratio": 8.66,
+        "peak_rms": 1232.9
+      }
+    ],
+    "traces": 1,
+    "triggers": 5
+  },
+  "strong_ratio": 50.0
+}
