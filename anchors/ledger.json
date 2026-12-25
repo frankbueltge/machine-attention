@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:51:58Z",
+ "generated_at": "2026-12-25T13:50:50Z",
  "what": "OpenTimestamps anchors for the registers' day manifests. Each manifest carries the SHA-256 of every preserved byte of its night, so one anchor covers the night. Proofs are pending until upgraded; a pending proof is a calendar's promise, a complete one stands on a Bitcoin block alone.",
  "proves": "the manifest's bytes existed no later than the attested block — not that they are true, not that they came from the publisher they name, and not that they did not exist earlier",
  "verify": "ots verify -f <manifest> <proof> — the -f is required because the proof is stored apart from the file it commits to. The Bitcoin side needs a Bitcoin node (--bitcoin-node); a block explorer is a third party, which is the trust an anchor exists to remove",
@@ -7,10 +7,10 @@
  "method": "docs/2026-08-09-opentimestamps-examination.md",
  "counts": {
   "manifests": 367,
-  "complete": 363,
+  "complete": 365,
   "pending": 2,
-  "stamped_this_run": 0,
-  "upgraded_this_run": 0,
+  "stamped_this_run": 2,
+  "upgraded_this_run": 2,
   "failures": 0
  },
  "failures": [],
@@ -2097,7 +2097,6 @@
   {
    "manifest": "memoryhole/snapshots/2026-12-22/manifest.json",
    "sha256": "9d0de2fbdcf8fb157d9aef680f84bfe624c02cf97ae96dbab8063dc1ae2c1b87",
-   "upgraded_at": "2026-12-24T13:56:14Z",
    "proof": "anchors/memoryhole/snapshots/2026-12-22/manifest.json.ots",
    "state": "complete",
    "evidence": "bitcoin block(s) 981317, 981319, 981332"
@@ -2105,15 +2104,18 @@
   {
    "manifest": "memoryhole/snapshots/2026-12-23/manifest.json",
    "sha256": "a2f897f6218da06a7e68131818fa4264526d1cd9bf94e87586c03d2651a48340",
-   "stamped_at": "2026-12-24T13:56:16Z",
+   "upgraded_at": "2026-12-25T13:50:34Z",
    "proof": "anchors/memoryhole/snapshots/2026-12-23/manifest.json.ots",
-   "state": "pending",
-   "evidence": "4 calendar promise(s), no block yet"
+   "state": "complete",
+   "evidence": "bitcoin block(s) 981442, 981474, 981479"
   },
   {
    "manifest": "memoryhole/snapshots/2026-12-24/manifest.json",
    "sha256": "fa75293ff4f6d6fb9243e4adb20c7e7b6ec7bf01001526a784a6a6cd569f57f1",
-   "state": "unstamped"
+   "stamped_at": "2026-12-25T13:50:36Z",
+   "proof": "anchors/memoryhole/snapshots/2026-12-24/manifest.json.ots",
+   "state": "pending",
+   "evidence": "4 calendar promise(s), no block yet"
   },
   {
    "manifest": "planetary/snapshots/2026-10-15/manifest.json",
@@ -2566,7 +2568,6 @@
   {
    "manifest": "planetary/snapshots/2026-12-22/manifest.json",
    "sha256": "36e89c8d37deb40931954bb4306af6111c685fcec65e162f5fdb832180180f87",
-   "upgraded_at": "2026-12-24T13:56:30Z",
    "proof": "anchors/planetary/snapshots/2026-12-22/manifest.json.ots",
    "state": "complete",
    "evidence": "bitcoin block(s) 981317, 981319, 981332"
@@ -2574,15 +2575,18 @@
   {
    "manifest": "planetary/snapshots/2026-12-23/manifest.json",
    "sha256": "cda701b433f182d170731a9cab5fcab0bffff2655372a6d998fc3ebd666d8c71",
-   "stamped_at": "2026-12-24T13:56:32Z",
+   "upgraded_at": "2026-12-25T13:50:47Z",
    "proof": "anchors/planetary/snapshots/2026-12-23/manifest.json.ots",
-   "state": "pending",
-   "evidence": "4 calendar promise(s), no block yet"
+   "state": "complete",
+   "evidence": "bitcoin block(s) 981442, 981474, 981479"
   },
   {
    "manifest": "planetary/snapshots/2026-12-24/manifest.json",
    "sha256": "01cf999a69dfc244e8699be2c7e56c2e01ed3d7171c13f6a234d6b016c8594d5",
-   "state": "unstamped"
+   "stamped_at": "2026-12-25T13:50:48Z",
+   "proof": "anchors/planetary/snapshots/2026-12-24/manifest.json.ots",
+   "state": "pending",
+   "evidence": "4 calendar promise(s), no block yet"
   }
  ]
 }
