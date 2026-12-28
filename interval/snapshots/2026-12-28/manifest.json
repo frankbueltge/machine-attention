@@ -1,0 +1,357 @@
+{
+  "entries": [
+    {
+      "bytes": 398710,
+      "file": "interval/snapshots/2026-12-28/ipc/package_show.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:11+00:00",
+      "sha256": "31aa4fd2cf7c3472f2bcfb872e8cb34d88692ecf4693ad8e0f8ef1f0be57ccee",
+      "url": "https://data.humdata.org/api/3/action/package_show?id=global-acute-food-insecurity-country-data"
+    },
+    {
+      "bytes": 419287,
+      "file": "interval/snapshots/2026-12-28/ipc/ipc_global_national_long.csv",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:11+00:00",
+      "sha256": "2ae3ed20de37e510d6392b07fc453c28015efde5d9cc1fea6ca1a0e8d0040db8",
+      "url": "https://data.humdata.org/dataset/7a7e7428-b8d7-4d2e-91d3-19100500e016/resource/23d51849-5926-422c-a58a-f9bd68088f20/download/ipc_global_national_long.csv"
+    },
+    {
+      "bytes": 408284,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/fsc-2024_2025_2026-p001.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:13+00:00",
+      "sha256": "3715aa5717a2edf37b16864b917390e3f8f6da6f1fbace593086a5eeea25def3",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&year=2024,2025,2026&limit=200&filterBy=destinationGlobalClusterCode:FSC"
+    },
+    {
+      "bytes": 368134,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/fsc-2024_2025_2026-p002.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:13+00:00",
+      "sha256": "3774921e35c2c9add73e95ec95770ef88d2413283caa5288d4dff1fe07b46bcf",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&filterBy=destinationGlobalClusterCode:FSC&limit=200&year=2024,2025,2026&page=2"
+    },
+    {
+      "bytes": 381423,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p001.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "bc3ad24069fea8b4a7472694cd84e163c5e874154280f46a036cc71fb62038d6",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&year=2024,2025,2026&limit=200"
+    },
+    {
+      "bytes": 395297,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p002.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "6be6183a65e58eb0df7d6c0710ac324a00e5c1b2931c93bebe84efed8ed640c2",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=2"
+    },
+    {
+      "bytes": 387497,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p003.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "df0750f279a5d0a59400bdf51a264f62eb7da292ca5c946e800e197fa32b83f6",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=3"
+    },
+    {
+      "bytes": 429108,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p004.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "8f9b18df7f8736ba5b7b8a2ab6b03341815b13a9c486db46bf4a80f3079070c0",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=4"
+    },
+    {
+      "bytes": 408528,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p005.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "a0c6fa1516eca9e5fe22e42ae239f4c37854846c6f0af94bc4fd4b642b67963a",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=5"
+    },
+    {
+      "bytes": 418805,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p006.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "693384fb47e796c6b18b1143e2af4ba0364bda611b83a1193e81e091076a79ae",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=6"
+    },
+    {
+      "bytes": 400883,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p007.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "3ed01d228d438554b658f6ba4270e974faf28d2363bb30def3bb0747398a6cc4",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=7"
+    },
+    {
+      "bytes": 400995,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p008.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "76509ed1d592036b549c59231dc5f751f1f3969254494edb00e2e286a7661476",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=8"
+    },
+    {
+      "bytes": 391348,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p009.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "ca4f1d099bb121091c333e4e26024f3d0f029cf9ffedd5ced9c1379271be58f3",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=9"
+    },
+    {
+      "bytes": 390911,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p010.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "f5664b55e5e964e9ccb81142209357f78e6a3209de6b33c0a6d14c07d76e2b35",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=10"
+    },
+    {
+      "bytes": 399987,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p011.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "a36b1e2aa870ebd34032f34378940a797b86e7cb75cabe93388fea8f94187e96",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=11"
+    },
+    {
+      "bytes": 378745,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p012.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "48faabfbd25109ad0eabf3ac3847c6a62df805ad7a29438050b71cc9d50bcd26",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=12"
+    },
+    {
+      "bytes": 402575,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p013.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "2826f8d65f72a8d53df2b1199479bc171f298dc1551c72945812be598d71694e",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=13"
+    },
+    {
+      "bytes": 391047,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p014.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "c8f6b12ba93a2895a637405fe097516630ae5c3fa49b94c6e723ed5d55332a25",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=14"
+    },
+    {
+      "bytes": 408430,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p015.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "43596f4178e81a97cba2a6b92e9f8808f91838bd9ad3ba91ed752ef479a2aeef",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=15"
+    },
+    {
+      "bytes": 303865,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2024_2025_2026-p016.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:34+00:00",
+      "sha256": "c7c4a99cdcba9b2fd911b99397be6b868b85edd1fb9597b006a2c0709ec2a16b",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2024,2025,2026&page=16"
+    },
+    {
+      "bytes": 410620,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/fsc-2025_2026_2027-p001.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:36+00:00",
+      "sha256": "2b4d1393a622b3c4cc96ef5df07781c8c0e3e45c30261a6aecf6425c4b837342",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&year=2025,2026,2027&limit=200&filterBy=destinationGlobalClusterCode:FSC"
+    },
+    {
+      "bytes": 105343,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/fsc-2025_2026_2027-p002.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:36+00:00",
+      "sha256": "644bc73bff57c96cd701074096a77879d83646048e5e97b15745920ea58e93c3",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&filterBy=destinationGlobalClusterCode:FSC&limit=200&year=2025,2026,2027&page=2"
+    },
+    {
+      "bytes": 395583,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2025_2026_2027-p001.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:51+00:00",
+      "sha256": "c8592af545dec6302cf2c11f9697b4e8f01efde15be851586d5e5eaeca19f964",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&year=2025,2026,2027&limit=200"
+    },
+    {
+      "bytes": 421086,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2025_2026_2027-p002.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:51+00:00",
+      "sha256": "2c9e1ada389ab1013dfcc5680fcec667fb1b8212335b27b3b3f9e905bc187935",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2025,2026,2027&page=2"
+    },
+    {
+      "bytes": 396886,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2025_2026_2027-p003.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:51+00:00",
+      "sha256": "1ef4ba4738a9cdd7f6a773b799b5982139127d3778ccbb5257487ba2c118bf8e",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2025,2026,2027&page=3"
+    },
+    {
+      "bytes": 401281,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2025_2026_2027-p004.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:51+00:00",
+      "sha256": "4d5608e5b2f4f57d023109c287f9f519111cef501525f3a1832e686f2647e7b7",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2025,2026,2027&page=4"
+    },
+    {
+      "bytes": 385046,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2025_2026_2027-p005.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:51+00:00",
+      "sha256": "af0080610d46168d9d04745c586c11d1e1cde301f94e89c866192d78347cdc73",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2025,2026,2027&page=5"
+    },
+    {
+      "bytes": 397656,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2025_2026_2027-p006.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:51+00:00",
+      "sha256": "5da902080ff9cb5219858f8e843dd47e388d1d03d6d4bbbc5c7690604c008efb",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2025,2026,2027&page=6"
+    },
+    {
+      "bytes": 382347,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2025_2026_2027-p007.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:51+00:00",
+      "sha256": "0313a57424ca43d4a78cc2403ae1d04f49b27ac5362e603479e3092d3b398fcd",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2025,2026,2027&page=7"
+    },
+    {
+      "bytes": 398105,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2025_2026_2027-p008.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:51+00:00",
+      "sha256": "1eb06d938ccfdf24e2a81be67ed9dc0daf3e6e252adb2f4e9a16c564650d9c3f",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2025,2026,2027&page=8"
+    },
+    {
+      "bytes": 381209,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2025_2026_2027-p009.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:51+00:00",
+      "sha256": "cc4166e658d7e608cecd94c70c4f46a70195631b3bd4b144e21b3a092cc5ee89",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2025,2026,2027&page=9"
+    },
+    {
+      "bytes": 383045,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2025_2026_2027-p010.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:51+00:00",
+      "sha256": "3f19f90e90a88d520b483c70f96681bf6a3b128011f921a3201bcba25900da0c",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2025,2026,2027&page=10"
+    },
+    {
+      "bytes": 404306,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2025_2026_2027-p011.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:51+00:00",
+      "sha256": "0b204614de2bd11e317fcf7d3619fcc79cd94131eeaa2d4d7d5cf37e847cdf88",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2025,2026,2027&page=11"
+    },
+    {
+      "bytes": 329277,
+      "file": "interval/snapshots/2026-12-28/fts/AFG/total-2025_2026_2027-p012.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:51+00:00",
+      "sha256": "cc9dd97487086422a3fe5f9b19db41f12d15577000933907f94e35a155b3cc6b",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=AFG&limit=200&year=2025,2026,2027&page=12"
+    },
+    {
+      "bytes": 409897,
+      "file": "interval/snapshots/2026-12-28/fts/SOM/fsc-2025_2026-p001.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:53+00:00",
+      "sha256": "ba5786b19ecaa97fa49bedf03ae4310798d7a32843c55721e34874d096312a2e",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=SOM&year=2025,2026&limit=200&filterBy=destinationGlobalClusterCode:FSC"
+    },
+    {
+      "bytes": 192905,
+      "file": "interval/snapshots/2026-12-28/fts/SOM/fsc-2025_2026-p002.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:44:53+00:00",
+      "sha256": "4a0e148d177a31e8ef5a88cb4d6080b08a43fff7bba85c62d87b53e03434a97b",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=SOM&filterBy=destinationGlobalClusterCode:FSC&limit=200&year=2025,2026&page=2"
+    },
+    {
+      "bytes": 398937,
+      "file": "interval/snapshots/2026-12-28/fts/SOM/total-2025_2026-p001.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:45:05+00:00",
+      "sha256": "d9f22045a07b60dcb5a2bd919c12f65ee84b044180e7ba702b833ed959a62271",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=SOM&year=2025,2026&limit=200"
+    },
+    {
+      "bytes": 392175,
+      "file": "interval/snapshots/2026-12-28/fts/SOM/total-2025_2026-p002.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:45:05+00:00",
+      "sha256": "7198774ed515fe5cd8123e0ff69e34187da131dab2d7b48f738775dba78a320b",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=SOM&limit=200&year=2025,2026&page=2"
+    },
+    {
+      "bytes": 416255,
+      "file": "interval/snapshots/2026-12-28/fts/SOM/total-2025_2026-p003.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:45:05+00:00",
+      "sha256": "4a266809650f83e5828e0f9a97cd83371855563c7f4da48633e05c7480bc8137",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=SOM&limit=200&year=2025,2026&page=3"
+    },
+    {
+      "bytes": 392910,
+      "file": "interval/snapshots/2026-12-28/fts/SOM/total-2025_2026-p004.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:45:05+00:00",
+      "sha256": "247d8e3509a69e279413ca850fe11860fa1fc40d37405dd902287c07080bb583",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=SOM&limit=200&year=2025,2026&page=4"
+    },
+    {
+      "bytes": 408808,
+      "file": "interval/snapshots/2026-12-28/fts/SOM/total-2025_2026-p005.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:45:05+00:00",
+      "sha256": "aa1d576597c57d649babfe0fae79dc094855f7372b9c4e951feba0dd8b47a6fe",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=SOM&limit=200&year=2025,2026&page=5"
+    },
+    {
+      "bytes": 402593,
+      "file": "interval/snapshots/2026-12-28/fts/SOM/total-2025_2026-p006.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:45:05+00:00",
+      "sha256": "8a8ce0a63ab971695c9a3f85b43031f03452da7b7f37224e757e33f1df538e06",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=SOM&limit=200&year=2025,2026&page=6"
+    },
+    {
+      "bytes": 387924,
+      "file": "interval/snapshots/2026-12-28/fts/SOM/total-2025_2026-p007.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:45:05+00:00",
+      "sha256": "c72bb85e6def177e27a9907bae1472923959201ed6e361fd689c9683b259375c",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=SOM&limit=200&year=2025,2026&page=7"
+    },
+    {
+      "bytes": 412449,
+      "file": "interval/snapshots/2026-12-28/fts/SOM/total-2025_2026-p008.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-28T13:45:05+00:00",
+      "sha256": "5d642d23e9d7ffdeb1fed4453b95887b0182d5b5aa47894b599fcf1291321482",
+      "url": "https://api.hpc.tools/v1/public/fts/flow?countryISO3=SOM&limit=200&year=2025,2026&page=8"
+    }
+  ],
+  "run_date": "2026-12-28"
+}
